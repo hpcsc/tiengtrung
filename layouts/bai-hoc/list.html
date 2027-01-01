@@ -1,0 +1,20 @@
+{{ define "main" }}
+<section class="page-header">
+  <p class="eyebrow">Bài học</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+</section>
+
+<div class="lesson-list">
+  {{ range .Pages.ByWeight }}
+  <article class="card lesson-card">
+    <p class="card-label">Bài {{ .Weight }}</p>
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p>{{ .Description }}</p>
+    {{ with .Params.topics }}
+    <p class="meta">{{ delimit . " · " }}</p>
+    {{ end }}
+  </article>
+  {{ end }}
+</div>
+{{ end }}

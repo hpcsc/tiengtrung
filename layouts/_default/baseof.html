@@ -12,6 +12,7 @@
     <a class="site-title" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
     <nav>
       <a href="{{ "/han-viet/" | relURL }}"{{ if eq .Section "han-viet" }} aria-current="page"{{ end }}>Hán-Việt</a>
+      <a href="{{ "/bai-hoc/" | relURL }}"{{ if eq .Section "bai-hoc" }} aria-current="page"{{ end }}>Bài học</a>
     </nav>
   </header>
   <main class="page">

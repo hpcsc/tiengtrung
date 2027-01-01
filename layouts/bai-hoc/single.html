@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="lesson">
+  <p class="eyebrow"><a href="{{ "/bai-hoc/" | relURL }}">Bài học</a></p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+  <div class="lesson-body">
+    {{ .Content }}
+  </div>
+  <p class="lesson-back"><a href="{{ "/bai-hoc/" | relURL }}">← Tất cả bài học</a></p>
+</article>
+{{ end }}
