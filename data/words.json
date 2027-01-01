@@ -31,7 +31,7 @@
     "han_viet": "bát",
     "level": "HSK1",
     "topic": "Số đếm",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -55,7 +55,7 @@
     "han_viet": "ba ba",
     "level": "HSK1",
     "topic": "Gia đình",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -84,7 +84,7 @@
     "han_viet": "bôi tử",
     "level": "HSK1",
     "topic": "Đồ vật",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -224,7 +224,7 @@
     "han_viet": "thái",
     "level": "HSK1",
     "topic": "Ăn uống",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -320,7 +320,7 @@
       "pinyin": "Wǒmen zuò chūzūchē qù.",
       "vi": "Chúng tôi đi taxi."
     },
-    "note": "Hán-Việt \"xuất tô xa\" (xe cho thuê)."
+    "note": "Hán-Việt \"xuất tô xa\" (xe cho thuê). Gợi nhớ theo nghĩa từng chữ."
   },
   {
     "id": "hsk1-013",
@@ -354,7 +354,7 @@
       "pinyin": "Wǒ gěi māma dǎ diànhuà.",
       "vi": "Tôi gọi điện cho mẹ."
     },
-    "note": "\"Điện thoại\" là từ Hán-Việt rất quen thuộc."
+    "note": "Hán-Việt \"đả điện thoại\". \"Điện thoại\" là từ Hán-Việt rất quen thuộc ở tiếng Việt."
   },
   {
     "id": "hsk1-014",
@@ -364,7 +364,7 @@
     "han_viet": "đại",
     "level": "HSK1",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -513,7 +513,7 @@
       "pinyin": "Wǒmen qù kàn diànyǐng ba.",
       "vi": "Chúng ta đi xem phim đi."
     },
-    "note": "Hán-Việt \"điện ảnh\" (bóng hình điện)."
+    "note": "Hán-Việt \"điện ảnh\" — gần với tiếng Việt \"điện ảnh\"."
   },
   {
     "id": "hsk1-020",
@@ -576,7 +576,7 @@
     "han_viet": "độc",
     "level": "HSK1",
     "topic": "Học tập",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -788,7 +788,7 @@
       "pinyin": "Wǒ zuò fēijī qù Běijīng.",
       "vi": "Tôi đi Bắc Kinh bằng máy bay."
     },
-    "note": "Hán-Việt \"phi cơ\"."
+    "note": "Hán-Việt \"phi cơ\". Tiếng Việt cũng có từ \"phi cơ\" (máy bay)."
   },
   {
     "id": "hsk1-030",
@@ -962,7 +962,7 @@
     "han_viet": "hảo",
     "level": "HSK1",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1082,7 +1082,7 @@
     "han_viet": "hậu diện",
     "level": "HSK1",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1111,7 +1111,7 @@
     "han_viet": "hồi",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1183,7 +1183,7 @@
     "han_viet": "gia",
     "level": "HSK1",
     "topic": "Gia đình",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1284,7 +1284,7 @@
     "han_viet": "khai",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1462,7 +1462,7 @@
     "han_viet": "lãnh",
     "level": "HSK1",
     "topic": "Thời tiết",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1534,7 +1534,7 @@
     "han_viet": "ma ma",
     "level": "HSK1",
     "topic": "Gia đình",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -1611,7 +1611,7 @@
     "han_viet": "miêu",
     "level": "HSK1",
     "topic": "Động vật",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -1659,7 +1659,7 @@
       "pinyin": "Méi guānxi.",
       "vi": "Không sao."
     },
-    "note": "Hán-Việt \"một quan hệ\"; cụm này mang nghĩa \"không sao\"."
+    "note": "Hán-Việt \"một quan hệ\". Cụm này mang nghĩa \"không sao/không vấn đề\"."
   },
   {
     "id": "hsk1-064",
@@ -1886,7 +1886,7 @@
     "han_viet": "năng",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2098,7 +2098,7 @@
     "han_viet": "tiền diện",
     "level": "HSK1",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2151,7 +2151,7 @@
     "han_viet": "thỉnh",
     "level": "HSK1",
     "topic": "Giao tiếp",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2199,7 +2199,7 @@
     "han_viet": "nhiệt",
     "level": "HSK1",
     "topic": "Thời tiết",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2247,8 +2247,8 @@
     "han_viet": "nhận thức",
     "level": "HSK1",
     "topic": "Xã hội",
-    "high_value": true,
-    "false_friend": false,
+    "high_value": false,
+    "false_friend": true,
     "chars": [
       {
         "hanzi": "认",
@@ -2266,7 +2266,7 @@
       "pinyin": "Hěn gāoxìng rènshi nǐ.",
       "vi": "Rất vui được quen bạn."
     },
-    "note": "Hán-Việt \"nhận thức\" (nhận biết)."
+    "note": "Gần nhưng khác sắc thái: Hán-Việt \"nhận thức\". Trong tiếng Việt \"nhận thức\" thường nghĩa là hiểu biết/ý thức; trong tiếng Trung nghĩa là \"quen biết\"."
   },
   {
     "id": "hsk1-087",
@@ -2319,7 +2319,7 @@
       "pinyin": "Shāngdiàn zài xuéxiào pángbiān.",
       "vi": "Cửa hàng ở bên cạnh trường học."
     },
-    "note": "Hán-Việt \"thương điếm\"."
+    "note": "Hán-Việt \"thương điếm\" (cửa hàng)."
   },
   {
     "id": "hsk1-089",
@@ -2329,7 +2329,7 @@
     "han_viet": "thượng",
     "level": "HSK1",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2382,7 +2382,7 @@
     "han_viet": "thiểu",
     "level": "HSK1",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2512,7 +2512,7 @@
     "han_viet": "thị",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2584,7 +2584,7 @@
     "han_viet": "thủy quả",
     "level": "HSK1",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2603,7 +2603,7 @@
       "pinyin": "Wǒ xǐhuan chī shuǐguǒ.",
       "vi": "Tôi thích ăn trái cây."
     },
-    "note": "Hán-Việt \"thủy quả\"."
+    "note": "Hán-Việt \"thủy quả\". Không phải từ thường dùng trong tiếng Việt."
   },
   {
     "id": "hsk1-100",
@@ -2642,7 +2642,7 @@
     "han_viet": "thuyết",
     "level": "HSK1",
     "topic": "Giao tiếp",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2690,7 +2690,7 @@
     "han_viet": "tuế",
     "level": "HSK1",
     "topic": "Con người",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2762,7 +2762,7 @@
     "han_viet": "thái",
     "level": "HSK1",
     "topic": "Phó từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2815,7 +2815,7 @@
     "han_viet": "thính",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -2858,7 +2858,7 @@
       "pinyin": "Tā shì wǒ de tóngxué.",
       "vi": "Anh ấy là bạn học của tôi."
     },
-    "note": "Hán-Việt \"đồng học\"."
+    "note": "Hán-Việt \"đồng học\". Tiếng Việt có từ \"đồng học\" (bạn học cùng)."
   },
   {
     "id": "hsk1-110",
@@ -2998,7 +2998,7 @@
     "han_viet": "hạ",
     "level": "HSK1",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3099,7 +3099,7 @@
       "pinyin": "Wáng xiānsheng, nǐ hǎo.",
       "vi": "Ông Vương, xin chào."
     },
-    "note": "Hán-Việt \"tiên sinh\"."
+    "note": "Hán-Việt \"tiên sinh\". Trong tiếng Việt \"tiên sinh\" cũng có nghĩa là thầy/ông."
   },
   {
     "id": "hsk1-119",
@@ -3138,7 +3138,7 @@
     "han_viet": "tưởng",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3162,7 +3162,7 @@
     "han_viet": "tiểu",
     "level": "HSK1",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3183,7 +3183,7 @@
     "hanzi": "小姐",
     "pinyin": "xiǎojiě",
     "meaning_vi": "cô, tiểu thư",
-    "han_viet": "tiểu tỷ",
+    "han_viet": "tiểu thư",
     "level": "HSK1",
     "topic": "Con người",
     "high_value": false,
@@ -3197,7 +3197,7 @@
       {
         "hanzi": "姐",
         "pinyin": "jiě",
-        "han_viet": "tỷ"
+        "han_viet": "thư"
       }
     ],
     "example": {
@@ -3205,7 +3205,7 @@
       "pinyin": "Lǐ xiǎojiě zài ma?",
       "vi": "Cô Lý có ở đây không?"
     },
-    "note": "Dễ nhầm/nhạy cảm: Hán-Việt \"tiểu thư\". Nghĩa gốc là \"cô/tiểu thư\", nhưng ở một số ngữ cảnh hiện đại có thể mang nghĩa nhạy cảm."
+    "note": "Dễ nhầm/nhạy cảm: Hán-Việt \"tiểu thư\". Nghĩa gốc là \"cô/tiểu thư\", nhưng ở một số ngữ cảnh hiện đại có thể mang nghĩa nhạy cảm. (Chữ 姐 riêng có âm Hán-Việt \"tỷ\".)"
   },
   {
     "id": "hsk1-123",
@@ -3239,7 +3239,7 @@
     "han_viet": "tả",
     "level": "HSK1",
     "topic": "Học tập",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3553,7 +3553,7 @@
     "han_viet": "ỷ tử",
     "level": "HSK1",
     "topic": "Đồ vật",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -3582,7 +3582,7 @@
     "han_viet": "hữu",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3659,7 +3659,7 @@
     "han_viet": "tại",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3828,7 +3828,7 @@
     "han_viet": "trú",
     "level": "HSK1",
     "topic": "Sinh hoạt",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -3852,7 +3852,7 @@
     "han_viet": "trác tử",
     "level": "HSK1",
     "topic": "Đồ vật",
-    "high_value": false,
+    "high_value": true,
     "false_friend": false,
     "chars": [
       {
@@ -3934,7 +3934,7 @@
     "han_viet": "tọa",
     "level": "HSK1",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4189,7 +4189,7 @@
     "han_viet": "trường",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4242,7 +4242,7 @@
     "han_viet": "xuất",
     "level": "HSK2",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4290,7 +4290,7 @@
     "han_viet": "thứ",
     "level": "HSK2",
     "topic": "Số lượng",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4338,7 +4338,7 @@
     "han_viet": "thác",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4425,7 +4425,7 @@
     "han_viet": "đáo",
     "level": "HSK2",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4579,7 +4579,7 @@
     "han_viet": "đối",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4685,7 +4685,7 @@
       "pinyin": "Fúwùyuán, qǐng mǎidān.",
       "vi": "Nhân viên ơi, xin tính tiền."
     },
-    "note": "Hán-Việt \"phục vụ viên\"."
+    "note": "Hán-Việt \"phục vụ viên\" — giống tiếng Việt."
   },
   {
     "id": "hsk2-028",
@@ -4695,7 +4695,7 @@
     "han_viet": "cao",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4830,7 +4830,7 @@
       "pinyin": "Wǒ zuò gōnggòng qìchē shàngbān.",
       "vi": "Tôi đi làm bằng xe buýt."
     },
-    "note": "Hán-Việt \"công cộng khí xa\"."
+    "note": "Hán-Việt \"công cộng khí xa\" (xe hơi công cộng). Gợi nhớ theo nghĩa từng chữ."
   },
   {
     "id": "hsk2-033",
@@ -4859,7 +4859,7 @@
       "pinyin": "Tā zài yì jiā gōngsī gōngzuò.",
       "vi": "Anh ấy làm việc ở một công ty."
     },
-    "note": "Hán-Việt \"công ti\"."
+    "note": "Hán-Việt \"công ti\" — gần với tiếng Việt \"công ty\"."
   },
   {
     "id": "hsk2-034",
@@ -4869,7 +4869,7 @@
     "han_viet": "quý",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -4970,7 +4970,7 @@
     "han_viet": "hảo ngật",
     "level": "HSK2",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5071,7 +5071,7 @@
       "pinyin": "Huǒchēzhàn zài nàbiān.",
       "vi": "Ga tàu hỏa ở đằng kia."
     },
-    "note": "Hán-Việt \"hỏa xa trạm\"."
+    "note": "Hán-Việt \"hỏa xa trạm\" (trạm xe lửa). Gợi nhớ theo nghĩa từng chữ."
   },
   {
     "id": "hsk2-042",
@@ -5100,7 +5100,7 @@
       "pinyin": "Wǒmen qù jīchǎng.",
       "vi": "Chúng tôi đi sân bay."
     },
-    "note": "Hán-Việt \"cơ trường\"."
+    "note": "Hán-Việt \"cơ trường\" (sân máy bay). Gợi nhớ theo nghĩa từng chữ."
   },
   {
     "id": "hsk2-043",
@@ -5110,7 +5110,7 @@
     "han_viet": "kê đản",
     "level": "HSK2",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5129,7 +5129,7 @@
       "pinyin": "Wǒ zǎoshang chī jīdàn.",
       "vi": "Buổi sáng tôi ăn trứng gà."
     },
-    "note": "Hán-Việt \"kê đản\"."
+    "note": "Hán-Việt \"kê đản\". Không phải từ thường dùng trong tiếng Việt."
   },
   {
     "id": "hsk2-044",
@@ -5182,7 +5182,7 @@
       "pinyin": "Xuéshēng zài jiàoshì lǐ.",
       "vi": "Học sinh ở trong phòng học."
     },
-    "note": "Hán-Việt \"giáo thất\"."
+    "note": "Hán-Việt \"giáo thất\" (phòng dạy). Gợi nhớ nghĩa từng chữ."
   },
   {
     "id": "hsk2-046",
@@ -5250,7 +5250,7 @@
     "han_viet": "tiến",
     "level": "HSK2",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5274,7 +5274,7 @@
     "han_viet": "cận",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5496,7 +5496,7 @@
     "han_viet": "khóa",
     "level": "HSK2",
     "topic": "Trường học",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5520,7 +5520,7 @@
     "han_viet": "khoái",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5746,7 +5746,7 @@
     "han_viet": "mạn",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5794,7 +5794,7 @@
     "han_viet": "mỗi",
     "level": "HSK2",
     "topic": "Số lượng",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5871,7 +5871,7 @@
     "han_viet": "diện điều",
     "level": "HSK2",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5890,7 +5890,7 @@
       "pinyin": "Wǒ xǐhuan chī miàntiáo.",
       "vi": "Tôi thích ăn mì."
     },
-    "note": "Hán-Việt \"diện điều\"."
+    "note": "Hán-Việt \"diện điều\". Không phải từ thường dùng trong tiếng Việt, nhưng đọc chữ Hán giúp nhớ."
   },
   {
     "id": "hsk2-073",
@@ -5900,7 +5900,7 @@
     "han_viet": "nam",
     "level": "HSK2",
     "topic": "Con người",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5948,7 +5948,7 @@
     "han_viet": "ngưu nãi",
     "level": "HSK2",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -5967,7 +5967,7 @@
       "pinyin": "Wǒ měitiān hē niúnǎi.",
       "vi": "Mỗi ngày tôi uống sữa."
     },
-    "note": "Hán-Việt \"ngưu nãi\"."
+    "note": "Hán-Việt \"ngưu nãi\". Không phải từ thường dùng trong tiếng Việt."
   },
   {
     "id": "hsk2-076",
@@ -5977,7 +5977,7 @@
     "han_viet": "nữ",
     "level": "HSK2",
     "topic": "Con người",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6001,7 +6001,7 @@
     "han_viet": "bàng biên",
     "level": "HSK2",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6498,7 +6498,7 @@
     "han_viet": "thủ biểu",
     "level": "HSK2",
     "topic": "Đồ vật",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6517,7 +6517,7 @@
       "pinyin": "Zhè kuài shǒubiǎo hěn guì.",
       "vi": "Chiếc đồng hồ này rất đắt."
     },
-    "note": "Hán-Việt \"thủ biểu\"."
+    "note": "Hán-Việt \"thủ biểu\" (đồng hồ tay). Tiếng Việt không dùng từ này, nhưng các chữ Hán giúp nhớ nghĩa."
   },
   {
     "id": "hsk2-096",
@@ -6527,7 +6527,7 @@
     "han_viet": "thủ cơ",
     "level": "HSK2",
     "topic": "Đồ vật",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6546,7 +6546,7 @@
       "pinyin": "Wǒ de shǒujī zài nǎr?",
       "vi": "Điện thoại của tôi ở đâu?"
     },
-    "note": "Hán-Việt \"thủ cơ\" (máy cầm tay)."
+    "note": "Hán-Việt \"thủ cơ\" (máy cầm tay). Tiếng Việt không dùng từ này, nhưng các chữ Hán giúp nhớ nghĩa."
   },
   {
     "id": "hsk2-097",
@@ -6585,7 +6585,7 @@
     "han_viet": "tống",
     "level": "HSK2",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6609,7 +6609,7 @@
     "han_viet": "tuy nhiên",
     "level": "HSK2",
     "topic": "Ngữ pháp",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6638,7 +6638,7 @@
     "han_viet": "đãn thị",
     "level": "HSK2",
     "topic": "Ngữ pháp",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6725,7 +6725,7 @@
     "han_viet": "đề",
     "level": "HSK2",
     "topic": "Trường học",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6778,7 +6778,7 @@
     "han_viet": "ngoại",
     "level": "HSK2",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6802,7 +6802,7 @@
     "han_viet": "hoàn",
     "level": "HSK2",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -6990,7 +6990,7 @@
     "han_viet": "tây qua",
     "level": "HSK2",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7009,7 +7009,7 @@
       "pinyin": "Xiàtiān wǒ xǐhuan chī xīguā.",
       "vi": "Mùa hè tôi thích ăn dưa hấu."
     },
-    "note": "Hán-Việt \"tây qua\"."
+    "note": "Hán-Việt \"tây qua\". Không phải từ thường dùng trong tiếng Việt."
   },
   {
     "id": "hsk2-114",
@@ -7048,7 +7048,7 @@
     "han_viet": "tẩy",
     "level": "HSK2",
     "topic": "Sinh hoạt",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7072,7 +7072,7 @@
     "han_viet": "tiểu thời",
     "level": "HSK2",
     "topic": "Thời gian",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7091,7 +7091,7 @@
       "pinyin": "Wǒ xué le liǎng gè xiǎoshí.",
       "vi": "Tôi đã học hai tiếng."
     },
-    "note": "Hán-Việt \"tiểu thời\"."
+    "note": "Hán-Việt \"tiểu thời\". Tiếng Việt dùng \"giờ\"; \"tiểu thời\" ít dùng nhưng dễ nhận ra nghĩa."
   },
   {
     "id": "hsk2-117",
@@ -7101,7 +7101,7 @@
     "han_viet": "tiếu",
     "level": "HSK2",
     "topic": "Cảm xúc",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7125,7 +7125,7 @@
     "han_viet": "tân",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7149,7 +7149,7 @@
     "han_viet": "tính",
     "level": "HSK2",
     "topic": "Con người",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7255,7 +7255,7 @@
     "han_viet": "nhãn tình",
     "level": "HSK2",
     "topic": "Cơ thể",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7274,7 +7274,7 @@
       "pinyin": "Tā de yǎnjing hěn dà.",
       "vi": "Mắt cô ấy rất to."
     },
-    "note": "Hán-Việt \"nhãn tình\"."
+    "note": "Hán-Việt \"nhãn tình\". Không phải từ thường dùng trong tiếng Việt."
   },
   {
     "id": "hsk2-124",
@@ -7284,7 +7284,7 @@
     "han_viet": "dương nhục",
     "level": "HSK2",
     "topic": "Ăn uống",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7303,7 +7303,7 @@
       "pinyin": "Wǒ bù chī yángròu.",
       "vi": "Tôi không ăn thịt cừu."
     },
-    "note": "Hán-Việt \"dương nhục\"."
+    "note": "Hán-Việt \"dương nhục\". Không phải từ thường dùng trong tiếng Việt."
   },
   {
     "id": "hsk2-125",
@@ -7337,7 +7337,7 @@
     "han_viet": "yếu",
     "level": "HSK2",
     "topic": "Động từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7385,7 +7385,7 @@
     "han_viet": "nhất khởi",
     "level": "HSK2",
     "topic": "Phó từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7472,7 +7472,7 @@
     "han_viet": "nhân vi",
     "level": "HSK2",
     "topic": "Ngữ pháp",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7501,7 +7501,7 @@
     "han_viet": "sở dĩ",
     "level": "HSK2",
     "topic": "Ngữ pháp",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7583,7 +7583,7 @@
     "han_viet": "hữu biên",
     "level": "HSK2",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7636,7 +7636,7 @@
     "han_viet": "viễn",
     "level": "HSK2",
     "topic": "Mô tả",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7689,7 +7689,7 @@
     "han_viet": "tái",
     "level": "HSK2",
     "topic": "Phó từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7819,7 +7819,7 @@
     "han_viet": "chân",
     "level": "HSK2",
     "topic": "Phó từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7954,7 +7954,7 @@
     "han_viet": "tối",
     "level": "HSK2",
     "topic": "Phó từ",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {
@@ -7978,7 +7978,7 @@
     "han_viet": "tả biên",
     "level": "HSK2",
     "topic": "Vị trí",
-    "high_value": true,
+    "high_value": false,
     "false_friend": false,
     "chars": [
       {

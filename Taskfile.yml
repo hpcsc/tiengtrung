@@ -16,6 +16,11 @@ tasks:
     cmds:
       - mise exec -- hugo --gc --minify
 
+  check:
+    desc: Check word data for missing fields and mistakes
+    cmds:
+      - python3 scripts/check_words.py
+
   clean:
     desc: Remove generated files
     cmds:
