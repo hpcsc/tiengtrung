@@ -1,0 +1,48 @@
+{{ define "main" }}
+<section class="page-head">
+  <p class="eyebrow">Điểm tựa đầu tiên</p>
+  <h1>Hán-Việt</h1>
+  <p class="lead">Chọn một từ để xem từng chữ Hán tương ứng với âm Hán-Việt nào. Hán-Việt là gợi nhớ để nhớ từ — cách đọc và cách dùng vẫn theo tiếng Trung.</p>
+</section>
+
+<section class="toolbar" aria-label="Bộ lọc">
+  <label class="field">
+    <span>Tìm</span>
+    <input id="search" type="search" placeholder="Tìm chữ Hán, pinyin, nghĩa, Hán-Việt…" autocomplete="off">
+  </label>
+  <label class="field">
+    <span>Cấp độ</span>
+    <select id="level-filter">
+      <option value="all">Tất cả</option>
+    </select>
+  </label>
+  <label class="field">
+    <span>Chủ đề</span>
+    <select id="topic-filter">
+      <option value="all">Tất cả</option>
+    </select>
+  </label>
+  <p class="count"><span id="count">0</span> từ</p>
+</section>
+
+<section class="workspace">
+  <div class="word-list" id="word-list" aria-label="Danh sách từ"></div>
+  <article class="detail" id="detail" aria-live="polite">
+    <p class="muted">Chọn một từ để xem chi tiết.</p>
+  </article>
+</section>
+
+<noscript>
+  <p>Trang này cần JavaScript để lọc và hiển thị chi tiết từ.</p>
+  <ul>
+    {{ range site.Data.words }}
+    <li>{{ .hanzi }} ({{ .pinyin }}) — {{ .meaning_vi }} — Hán-Việt: {{ .han_viet }}</li>
+    {{ end }}
+  </ul>
+</noscript>
+{{ end }}
+
+{{ define "scripts" }}
+<script>window.WORDS = {{ site.Data.words | jsonify | safeJS }};</script>
+<script src="{{ "js/han-viet.js" | relURL }}"></script>
+{{ end }}

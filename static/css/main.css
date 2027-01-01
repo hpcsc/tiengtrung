@@ -1,0 +1,490 @@
+:root {
+  --bg: #faf8f3;
+  --paper: #fffdf9;
+  --ink: #1f2933;
+  --muted: #5f6c76;
+  --line: #e6e0d6;
+  --accent: #a63a2b;
+  --accent-soft: #f6ece9;
+  --radius: 10px;
+  --sans: "Avenir Next", "Segoe UI", "Noto Sans", "Helvetica Neue", sans-serif;
+  --serif: "Iowan Old Style", "Palatino", "Noto Serif", Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+a {
+  color: var(--accent);
+}
+
+.site-header {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+
+.site-header nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-header nav a[aria-current="page"] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  line-height: 1.2;
+  max-width: 800px;
+}
+
+.lead {
+  margin: 0;
+  max-width: 700px;
+  font-size: 1.08rem;
+  color: var(--muted);
+}
+
+.hero .lead {
+  margin-bottom: 24px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.button:hover {
+  filter: brightness(0.95);
+}
+
+.cards {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.card.muted {
+  opacity: 0.72;
+}
+
+.card-label {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 1.35rem;
+}
+
+.card h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.card h2 a:hover {
+  color: var(--accent);
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Han-Viet page */
+.page-head {
+  margin-bottom: 24px;
+}
+
+.page-head h1 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+  align-items: flex-end;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  padding: 9px 10px;
+  border: 1px solid #d8d1c6;
+  border-radius: 6px;
+  background: #fff;
+  min-width: 160px;
+}
+
+.field input[type="search"] {
+  min-width: 260px;
+}
+
+.count {
+  margin: 0 0 8px auto;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(260px, 420px) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.word-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 70vh;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.word-item {
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  grid-template-areas:
+    "hanzi pinyin hv"
+    "hanzi vi hv";
+  gap: 2px 12px;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.word-item:hover {
+  border-color: #d1c2bc;
+}
+
+.word-item.active {
+  border-color: var(--accent);
+  background: #fffaf8;
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.word-hanzi {
+  grid-area: hanzi;
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.word-pinyin {
+  grid-area: pinyin;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.word-vi {
+  grid-area: vi;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.word-hv {
+  grid-area: hv;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-align: right;
+  align-self: center;
+}
+
+.detail {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  min-height: 280px;
+}
+
+.detail-level {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.detail-hanzi {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.detail-pinyin {
+  margin: 6px 0 0;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.detail-meaning {
+  margin: 10px 0 0;
+  font-size: 1.15rem;
+}
+
+.section-label {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.breakdown {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.char-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.char-card {
+  min-width: 90px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fcfaf6;
+  text-align: center;
+}
+
+.char-hanzi {
+  font-family: var(--serif);
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.char-pinyin {
+  margin-top: 6px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.char-hv {
+  margin-top: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.breakdown-word {
+  margin: 14px 0 0;
+  color: var(--muted);
+}
+
+.breakdown-word .hv {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.example {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.example-hanzi {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+}
+
+.example-pinyin {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.example-vi {
+  margin: 6px 0 0;
+}
+
+.note {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: var(--accent-soft);
+  border: 1px solid #f0deda;
+  border-radius: 8px;
+  color: #6d2a22;
+}
+
+.note-label {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.note p {
+  margin: 0;
+}
+
+.empty,
+.muted {
+  color: var(--muted);
+}
+
+.site-footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 24px 32px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .word-list {
+    max-height: 40vh;
+  }
+
+  .count {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding: 24px 16px 40px;
+  }
+
+  .site-header {
+    padding: 16px;
+  }
+
+  .field,
+  .field input,
+  .field select,
+  .field input[type="search"] {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .word-item {
+    grid-template-columns: 64px 1fr;
+    grid-template-areas:
+      "hanzi pinyin"
+      "hanzi vi"
+      "hanzi hv";
+  }
+
+  .word-hv {
+    text-align: left;
+  }
+}

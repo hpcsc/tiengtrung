@@ -1,0 +1,182 @@
+[
+  {
+    "id": "hsk1-001",
+    "hanzi": "学生",
+    "pinyin": "xuéshēng",
+    "meaning_vi": "học sinh, sinh viên",
+    "han_viet": "học sinh",
+    "level": "HSK1",
+    "topic": "Trường học",
+    "chars": [
+      { "hanzi": "学", "pinyin": "xué", "han_viet": "học" },
+      { "hanzi": "生", "pinyin": "shēng", "han_viet": "sinh" }
+    ],
+    "example": { "hanzi": "他是学生。", "pinyin": "Tā shì xuéshēng.", "vi": "Anh ấy là học sinh." },
+    "note": ""
+  },
+  {
+    "id": "hsk1-002",
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "meaning_vi": "giáo viên",
+    "han_viet": "lão sư",
+    "level": "HSK1",
+    "topic": "Trường học",
+    "chars": [
+      { "hanzi": "老", "pinyin": "lǎo", "han_viet": "lão" },
+      { "hanzi": "师", "pinyin": "shī", "han_viet": "sư" }
+    ],
+    "example": { "hanzi": "她是我们的老师。", "pinyin": "Tā shì wǒmen de lǎoshī.", "vi": "Cô ấy là giáo viên của chúng tôi." },
+    "note": "Tiếng Việt thường gọi là \"giáo viên\" (教师), nhưng từ này đọc Hán-Việt là \"lão sư\"."
+  },
+  {
+    "id": "hsk1-003",
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "meaning_vi": "trường học",
+    "han_viet": "học hiệu",
+    "level": "HSK1",
+    "topic": "Trường học",
+    "chars": [
+      { "hanzi": "学", "pinyin": "xué", "han_viet": "học" },
+      { "hanzi": "校", "pinyin": "xiào", "han_viet": "hiệu" }
+    ],
+    "example": { "hanzi": "我去学校。", "pinyin": "Wǒ qù xuéxiào.", "vi": "Tôi đi đến trường." },
+    "note": "Tiếng Việt dùng \"học đường\" hoặc \"trường học\"; \"học hiệu\" là cách đọc Hán-Việt của từng chữ."
+  },
+  {
+    "id": "hsk1-004",
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "meaning_vi": "Trung Quốc",
+    "han_viet": "Trung Quốc",
+    "level": "HSK1",
+    "topic": "Địa danh",
+    "chars": [
+      { "hanzi": "中", "pinyin": "zhōng", "han_viet": "Trung" },
+      { "hanzi": "国", "pinyin": "guó", "han_viet": "Quốc" }
+    ],
+    "example": { "hanzi": "我喜欢中国。", "pinyin": "Wǒ xǐhuan Zhōngguó.", "vi": "Tôi thích Trung Quốc." },
+    "note": ""
+  },
+  {
+    "id": "hsk1-005",
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "meaning_vi": "bạn bè",
+    "han_viet": "bằng hữu",
+    "level": "HSK1",
+    "topic": "Con người",
+    "chars": [
+      { "hanzi": "朋", "pinyin": "péng", "han_viet": "bằng" },
+      { "hanzi": "友", "pinyin": "yǒu", "han_viet": "hữu" }
+    ],
+    "example": { "hanzi": "他是我的朋友。", "pinyin": "Tā shì wǒ de péngyou.", "vi": "Anh ấy là bạn của tôi." },
+    "note": "Tiếng Việt cũng có từ \"bằng hữu\" (cách nói trang trọng)."
+  },
+  {
+    "id": "hsk1-006",
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "meaning_vi": "tên",
+    "han_viet": "danh tự",
+    "level": "HSK1",
+    "topic": "Con người",
+    "chars": [
+      { "hanzi": "名", "pinyin": "míng", "han_viet": "danh" },
+      { "hanzi": "字", "pinyin": "zì", "han_viet": "tự" }
+    ],
+    "example": { "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "vi": "Bạn tên là gì?" },
+    "note": "Trong tiếng Việt, \"danh tự\" cũng có nghĩa là tên (cách nói xưa/trang trọng)."
+  },
+  {
+    "id": "hsk1-007",
+    "hanzi": "历史",
+    "pinyin": "lìshǐ",
+    "meaning_vi": "lịch sử",
+    "han_viet": "lịch sử",
+    "level": "HSK1",
+    "topic": "Trường học",
+    "chars": [
+      { "hanzi": "历", "pinyin": "lì", "han_viet": "lịch" },
+      { "hanzi": "史", "pinyin": "shǐ", "han_viet": "sử" }
+    ],
+    "example": { "hanzi": "我喜欢历史。", "pinyin": "Wǒ xǐhuan lìshǐ.", "vi": "Tôi thích lịch sử." },
+    "note": ""
+  },
+  {
+    "id": "hsk1-008",
+    "hanzi": "文化",
+    "pinyin": "wénhuà",
+    "meaning_vi": "văn hóa",
+    "han_viet": "văn hóa",
+    "level": "HSK1",
+    "topic": "Xã hội",
+    "chars": [
+      { "hanzi": "文", "pinyin": "wén", "han_viet": "văn" },
+      { "hanzi": "化", "pinyin": "huà", "han_viet": "hóa" }
+    ],
+    "example": { "hanzi": "中国文化很有意思。", "pinyin": "Zhōngguó wénhuà hěn yǒu yìsi.", "vi": "Văn hóa Trung Quốc rất thú vị." },
+    "note": ""
+  },
+  {
+    "id": "hsk1-009",
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "meaning_vi": "câu hỏi, vấn đề",
+    "han_viet": "vấn đề",
+    "level": "HSK1",
+    "topic": "Trường học",
+    "chars": [
+      { "hanzi": "问", "pinyin": "wèn", "han_viet": "vấn" },
+      { "hanzi": "题", "pinyin": "tí", "han_viet": "đề" }
+    ],
+    "example": { "hanzi": "我有一个问题。", "pinyin": "Wǒ yǒu yí gè wèntí.", "vi": "Tôi có một câu hỏi." },
+    "note": "Trong tiếng Trung nghĩa rộng hơn: vừa là \"câu hỏi\", vừa là \"vấn đề\"."
+  },
+  {
+    "id": "hsk1-010",
+    "hanzi": "经济",
+    "pinyin": "jīngjì",
+    "meaning_vi": "kinh tế",
+    "han_viet": "kinh tế",
+    "level": "HSK2",
+    "topic": "Xã hội",
+    "chars": [
+      { "hanzi": "经", "pinyin": "jīng", "han_viet": "kinh" },
+      { "hanzi": "济", "pinyin": "jì", "han_viet": "tế" }
+    ],
+    "example": { "hanzi": "经济发展很快。", "pinyin": "Jīngjì fāzhǎn hěn kuài.", "vi": "Kinh tế phát triển rất nhanh." },
+    "note": ""
+  },
+  {
+    "id": "hsk1-011",
+    "hanzi": "方便",
+    "pinyin": "fāngbiàn",
+    "meaning_vi": "thuận tiện",
+    "han_viet": "phương tiện",
+    "level": "HSK2",
+    "topic": "Đời sống",
+    "chars": [
+      { "hanzi": "方", "pinyin": "fāng", "han_viet": "phương" },
+      { "hanzi": "便", "pinyin": "biàn", "han_viet": "tiện" }
+    ],
+    "example": { "hanzi": "坐地铁很方便。", "pinyin": "Zuò dìtiě hěn fāngbiàn.", "vi": "Đi tàu điện ngầm rất thuận tiện." },
+    "note": "Dễ nhầm: Hán-Việt là \"phương tiện\", nhưng nghĩa tiếng Trung là \"thuận tiện\", không phải \"phương tiện\" (xe cộ)."
+  },
+  {
+    "id": "hsk1-012",
+    "hanzi": "注意",
+    "pinyin": "zhùyì",
+    "meaning_vi": "chú ý",
+    "han_viet": "chú ý",
+    "level": "HSK2",
+    "topic": "Đời sống",
+    "chars": [
+      { "hanzi": "注", "pinyin": "zhù", "han_viet": "chú" },
+      { "hanzi": "意", "pinyin": "yì", "han_viet": "ý" }
+    ],
+    "example": { "hanzi": "请注意安全。", "pinyin": "Qǐng zhùyì ānquán.", "vi": "Xin hãy chú ý an toàn." },
+    "note": ""
+  }
+]

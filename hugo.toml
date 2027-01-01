@@ -1,0 +1,8 @@
+baseURL = "https://tiengtrung.pnguyen.au/"
+languageCode = "vi-vn"
+defaultContentLanguage = "vi"
+title = "Học tiếng Trung"
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Học tiếng Trung cho người Việt — bắt đầu với Hán-Việt."

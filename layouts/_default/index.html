@@ -1,0 +1,26 @@
+{{ define "main" }}
+<section class="hero">
+  <p class="eyebrow">Cho người Việt học tiếng Trung</p>
+  <h1>Học tiếng Trung qua gợi nhớ quen thuộc</h1>
+  <p class="lead">Nhiều từ tiếng Trung có âm Hán-Việt tương ứng trong tiếng Việt. Dùng mối liên hệ đó làm điểm tựa để nhớ từ nhanh hơn, rồi học tiếp phát âm, câu và ngữ pháp.</p>
+  <p><a class="button" href="{{ "/han-viet/" | relURL }}">Bắt đầu với Hán-Việt</a></p>
+</section>
+
+<section class="cards">
+  <article class="card">
+    <p class="card-label">Bắt đầu ở đây</p>
+    <h2><a href="{{ "/han-viet/" | relURL }}">Hán-Việt</a></h2>
+    <p>Tra từ theo chủ đề và cấp độ. Xem từng chữ trong một từ ghép tương ứng với âm Hán-Việt nào.</p>
+  </article>
+  <article class="card muted">
+    <p class="card-label">Sắp có</p>
+    <h2>Câu &amp; ngữ pháp</h2>
+    <p>Ví dụ câu và mẫu câu để dùng từ trong ngữ cảnh thật.</p>
+  </article>
+  <article class="card muted">
+    <p class="card-label">Sắp có</p>
+    <h2>Luyện nghe &amp; nói</h2>
+    <p>Nghe, lặp lại và luyện phát âm theo pinyin và thanh điệu.</p>
+  </article>
+</section>
+{{ end }}

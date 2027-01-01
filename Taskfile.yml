@@ -1,0 +1,22 @@
+version: "3"
+
+tasks:
+  default:
+    desc: List available tasks
+    cmds:
+      - task --list
+
+  dev:
+    desc: Start local development server
+    cmds:
+      - mise exec -- hugo server --buildDrafts --disableFastRender
+
+  build:
+    desc: Build the site
+    cmds:
+      - mise exec -- hugo --gc --minify
+
+  clean:
+    desc: Remove generated files
+    cmds:
+      - rm -rf public resources/_gen .hugo_build.lock
