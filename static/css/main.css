@@ -573,3 +573,57 @@ a {
   .lesson-body table { font-size: 0.9rem; }
   .lesson-body th, .lesson-body td { padding: 0.4rem 0.45rem; }
 }
+
+/* Reading hover gloss */
+.reading-hint { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 1rem; }
+.reading-block { font-size: 1.18rem; line-height: 2.1; margin: 1rem 0 1.5rem; }
+.reading-block p { margin: 0.55rem 0; }
+.speaker { font-weight: 700; color: var(--muted); margin-right: 0.25rem; }
+.ruby {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted #c9a88a;
+  cursor: help;
+  padding: 0 1px;
+  border-radius: 3px;
+}
+.ruby:hover, .ruby:focus {
+  background: #fff3e8;
+  outline: none;
+}
+.ruby-tip {
+  display: none;
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+  background: #2f2a25;
+  color: #fff;
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  min-width: 7rem;
+  max-width: 16rem;
+  width: max-content;
+  z-index: 20;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+  text-align: center;
+  line-height: 1.35;
+  font-size: 0.88rem;
+  pointer-events: none;
+}
+.ruby-tip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #2f2a25;
+}
+.ruby:hover .ruby-tip, .ruby:focus .ruby-tip, .ruby.open .ruby-tip { display: block; }
+.ruby-tip-py { display: block; font-weight: 700; color: #ffd9bf; margin-bottom: 0.15rem; }
+.ruby-tip-vi { display: block; color: #f5efe9; }
+@media (max-width: 700px) {
+  .reading-block { font-size: 1.05rem; line-height: 2; }
+  .ruby-tip { max-width: 12rem; font-size: 0.82rem; }
+}

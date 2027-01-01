@@ -1,0 +1,5 @@
+{{- $text := .Get "t" -}}
+{{- $py := .Get "p" -}}
+{{- $vi := .Get "v" -}}
+<span class="ruby" tabindex="0" data-pinyin="{{ $py }}" data-vi="{{ $vi }}"><span class="ruby-text">{{ $text }}</span><span class="ruby-tip"><span class="ruby-tip-py">{{ $py }}</span><span class="ruby-tip-vi">{{ $vi }}</span></span></span>
+{{- "" -}}

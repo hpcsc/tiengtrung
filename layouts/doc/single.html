@@ -11,4 +11,21 @@
   </div>
   <p class="lesson-back"><a href="{{ "/doc/" | relURL }}">← Tất cả bài đọc</a></p>
 </article>
+<script>
+(() => {
+  const rubies = document.querySelectorAll('.ruby');
+  if (!rubies.length) return;
+  rubies.forEach((el) => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const wasOpen = el.classList.contains('open');
+      rubies.forEach((r) => r.classList.remove('open'));
+      if (!wasOpen) el.classList.add('open');
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.ruby')) rubies.forEach((r) => r.classList.remove('open'));
+  });
+})();
+</script>
 {{ end }}

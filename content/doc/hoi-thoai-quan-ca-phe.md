@@ -6,73 +6,35 @@ topics: ["hội thoại", "ăn uống", "HSK1", "HSK2"]
 vocab: ["你好","请","喝","咖啡","茶","杯子","这个","多少钱","块","太","贵","便宜","喜欢","谢谢","再见"]
 ---
 
-## Hội thoại
+<p class="reading-hint">Di chuột (hoặc chạm) vào chữ được gạch chấm để xem pinyin và nghĩa.</p>
 
-**A:** 你好！请坐。  
-**B:** 你好。谢谢。
+<div class="reading-block">
+<p><span class="speaker">A:</span> {{< ruby t="你好" p="Nǐ hǎo" v="xin chào" >}}！{{< ruby t="请坐" p="Qǐng zuò" v="mời ngồi" >}}。</p>
+<p><span class="speaker">B:</span> 你好。{{< ruby t="谢谢" p="Xièxie" v="cảm ơn" >}}。</p>
 
-**A:** 你想喝什么？  
-**B:** 我想喝咖啡。这个咖啡多少钱？  
+<p><span class="speaker">A:</span> {{< ruby t="你" p="Nǐ" v="bạn" >}} {{< ruby t="想" p="xiǎng" v="muốn" >}} {{< ruby t="喝" p="hē" v="uống" >}} {{< ruby t="什么" p="shénme" v="gì" >}}？</p>
+<p><span class="speaker">B:</span> {{< ruby t="我" p="Wǒ" v="tôi" >}} 想 喝 {{< ruby t="咖啡" p="kāfēi" v="cà phê" >}}。{{< ruby t="这个" p="Zhège" v="cái này" >}} 咖啡 {{< ruby t="多少钱" p="duōshao qián" v="bao nhiêu tiền" >}}？</p>
 
-**A:** 一杯二十块。  
-**B:** 太贵了。有茶吗？  
+<p><span class="speaker">A:</span> {{< ruby t="一杯" p="Yì bēi" v="một ly/cốc" >}} {{< ruby t="二十" p="èrshí" v="hai mươi" >}} {{< ruby t="块" p="kuài" v="đồng (tiền)" >}}。</p>
+<p><span class="speaker">B:</span> {{< ruby t="太" p="Tài" v="quá" >}} {{< ruby t="贵" p="guì" v="đắt" >}} 了。{{< ruby t="有" p="Yǒu" v="có" >}} {{< ruby t="茶" p="chá" v="trà" >}} 吗？</p>
 
-**A:** 有。茶十块。  
-**B:** 好，我喝茶。请给我一杯茶。  
+<p><span class="speaker">A:</span> 有。茶 {{< ruby t="十" p="shí" v="mười" >}} 块。</p>
+<p><span class="speaker">B:</span> {{< ruby t="好" p="Hǎo" v="được/tốt" >}}，我 喝 茶。请 {{< ruby t="给" p="gěi" v="cho" >}} 我 一杯 茶。</p>
 
-**A:** 好的。还要别的吗？  
-**B:** 不要了，谢谢。  
+<p><span class="speaker">A:</span> 好的。{{< ruby t="还" p="Hái" v="còn" >}} {{< ruby t="要" p="yào" v="muốn/cần" >}} {{< ruby t="别的" p="bié de" v="cái khác" >}} 吗？</p>
+<p><span class="speaker">B:</span> {{< ruby t="不要" p="Bú yào" v="không cần" >}} 了，谢谢。</p>
 
-**A:** 不客气。再见！  
-**B:** 再见！
+<p><span class="speaker">A:</span> {{< ruby t="不客气" p="Bú kèqi" v="không có gì (đừng khách sáo)" >}}。{{< ruby t="再见" p="Zàijiàn" v="tạm biệt" >}}！</p>
+<p><span class="speaker">B:</span> 再见！</p>
+</div>
 
-## Pinyin
+## Ghi chú
 
-**A:** Nǐ hǎo! Qǐng zuò.  
-**B:** Nǐ hǎo. Xièxie.
-
-**A:** Nǐ xiǎng hē shénme?  
-**B:** Wǒ xiǎng hē kāfēi. Zhège kāfēi duōshao qián?
-
-**A:** Yì bēi èrshí kuài.  
-**B:** Tài guì le. Yǒu chá ma?
-
-**A:** Yǒu. Chá shí kuài.  
-**B:** Hǎo, wǒ hē chá. Qǐng gěi wǒ yì bēi chá.
-
-**A:** Hǎo de. Hái yào bié de ma?  
-**B:** Bú yào le, xièxie.
-
-**A:** Bú kèqi. Zàijiàn!  
-**B:** Zàijiàn!
-
-## Nghĩa tiếng Việt
-
-**A:** Xin chào! Mời ngồi.  
-**B:** Xin chào. Cảm ơn.
-
-**A:** Bạn muốn uống gì?  
-**B:** Tôi muốn uống cà phê. Cà phê này bao nhiêu tiền?
-
-**A:** Một ly hai mươi tệ.  
-**B:** Đắt quá. Có trà không?
-
-**A:** Có. Trà mười tệ.  
-**B:** Được, tôi uống trà. Cho tôi một ly trà.
-
-**A:** Được. Còn muốn gì nữa không?  
-**B:** Không cần nữa, cảm ơn.
-
-**A:** Không có gì. Tạm biệt!  
-**B:** Tạm biệt!
-
-## Từ đáng chú ý
-
-- **多少钱** (duōshao qián): bao nhiêu tiền — mẫu câu hỏi giá rất hay dùng.
+- **多少钱** (duōshao qián): mẫu câu hỏi giá rất hay dùng.
 - **一杯** (yì bēi): một ly/cốc — `杯` là lượng từ cho đồ uống.
 - **太...了** (tài... le): ... quá — ví dụ `太贵了` (đắt quá).
-- **不客气** (bú kèqi): đừng khách sáo/không có gì. Hán-Việt *bất khách khí* gần nghĩa tiếng Việt.
+- **不客气** (bú kèqi): Hán-Việt *bất khách khí*, gần nghĩa tiếng Việt.
 
 ## Thử đọc lại
 
-Che phần pinyin và tiếng Việt, đọc phần tiếng Trung. Sau đó thử đổi món: `咖啡` → `牛奶`, `茶` → `水`.
+Đọc to cả đoạn mà không nhìn chú thích. Sau đó thử đổi món: `咖啡` → `牛奶`, `茶` → `水`.
