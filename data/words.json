@@ -49969,5 +49969,1301 @@
       "vi": "Tuân thủ quy tắc."
     },
     "note": ""
+  },
+  {
+    "id": "hsk5-542",
+    "hanzi": "呼吸",
+    "pinyin": "hūxī",
+    "meaning_vi": "hô hấp, thở",
+    "han_viet": "hô hấp",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "呼",
+        "pinyin": "hū",
+        "han_viet": "hô",
+        "gloss": "gọi/hô"
+      },
+      {
+        "hanzi": "吸",
+        "pinyin": "xī",
+        "han_viet": "hấp",
+        "gloss": "hít/thu hút"
+      }
+    ],
+    "example": {
+      "hanzi": "呼吸新鲜空气。",
+      "pinyin": "Hūxī xīnxiān kōngqì.",
+      "vi": "Hít thở không khí trong lành."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-543",
+    "hanzi": "会话",
+    "pinyin": "huìhuà",
+    "meaning_vi": "hội thoại",
+    "han_viet": "hội thoại",
+    "level": "HSK5",
+    "topic": "Giao tiếp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "会",
+        "pinyin": "huì",
+        "han_viet": "hội",
+        "gloss": "biết"
+      },
+      {
+        "hanzi": "话",
+        "pinyin": "huà",
+        "han_viet": "thoại",
+        "gloss": "lời nói/thoại"
+      }
+    ],
+    "example": {
+      "hanzi": "我们练习会话。",
+      "pinyin": "Wǒmen liànxí huìhuà.",
+      "vi": "Chúng tôi luyện hội thoại."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-544",
+    "hanzi": "婚姻",
+    "pinyin": "hūnyīn",
+    "meaning_vi": "hôn nhân",
+    "han_viet": "hôn nhân",
+    "level": "HSK5",
+    "topic": "Trừu tượng",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "婚",
+        "pinyin": "hūn",
+        "han_viet": "hôn",
+        "gloss": "hôn cưới"
+      },
+      {
+        "hanzi": "姻",
+        "pinyin": "yīn",
+        "han_viet": "nhân",
+        "gloss": "hôn nhân"
+      }
+    ],
+    "example": {
+      "hanzi": "他们维持着幸福的婚姻。",
+      "pinyin": "Tāmen wéichí zhe xìngfú de hūnyīn.",
+      "vi": "Họ duy trì hôn nhân hạnh phúc."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-545",
+    "hanzi": "健全",
+    "pinyin": "jiànquán",
+    "meaning_vi": "lành mạnh, đầy đủ",
+    "han_viet": "kiện toàn",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "健",
+        "pinyin": "jiàn",
+        "han_viet": "kiện",
+        "gloss": "khoẻ/mạnh"
+      },
+      {
+        "hanzi": "全",
+        "pinyin": "quán",
+        "han_viet": "toàn",
+        "gloss": "toàn bộ"
+      }
+    ],
+    "example": {
+      "hanzi": "制度很健全。",
+      "pinyin": "Zhìdù hěn jiànquán.",
+      "vi": "Chế độ rất hoàn thiện."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-546",
+    "hanzi": "救",
+    "pinyin": "jiù",
+    "meaning_vi": "cứu",
+    "han_viet": "cứu",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "救",
+        "pinyin": "jiù",
+        "han_viet": "cứu",
+        "gloss": "cứu"
+      }
+    ],
+    "example": {
+      "hanzi": "他救了落水的孩子。",
+      "pinyin": "Tā jiù le luòshuǐ de háizi.",
+      "vi": "Anh ấy cứu đứa trẻ rơi xuống nước."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-547",
+    "hanzi": "巨大",
+    "pinyin": "jùdà",
+    "meaning_vi": "to lớn, khổng lồ",
+    "han_viet": "cự đại",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "巨",
+        "pinyin": "jù",
+        "han_viet": "cự",
+        "gloss": "khổng lồ"
+      },
+      {
+        "hanzi": "大",
+        "pinyin": "dà",
+        "han_viet": "đại",
+        "gloss": "to"
+      }
+    ],
+    "example": {
+      "hanzi": "改革带来了巨大变化。",
+      "pinyin": "Gǎigé dàilái le jùdà biànhuà.",
+      "vi": "Cải cách mang lại thay đổi to lớn."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-548",
+    "hanzi": "据说",
+    "pinyin": "jùshuō",
+    "meaning_vi": "nghe nói, tương truyền",
+    "han_viet": "cứ thuyết",
+    "level": "HSK5",
+    "topic": "Phó từ",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "据",
+        "pinyin": "jù",
+        "han_viet": "cứ",
+        "gloss": "cứ/dựa"
+      },
+      {
+        "hanzi": "说",
+        "pinyin": "shuō",
+        "han_viet": "thuyết",
+        "gloss": "nói"
+      }
+    ],
+    "example": {
+      "hanzi": "据说他在国外。",
+      "pinyin": "Jùshuō tā zài guówài.",
+      "vi": "Nghe nói anh ấy ở nước ngoài."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-549",
+    "hanzi": "决心",
+    "pinyin": "juéxīn",
+    "meaning_vi": "quyết tâm",
+    "han_viet": "quyết tâm",
+    "level": "HSK5",
+    "topic": "Trừu tượng",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "决",
+        "pinyin": "jué",
+        "han_viet": "quyết",
+        "gloss": "quyết"
+      },
+      {
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "han_viet": "tâm",
+        "gloss": "tâm/lòng"
+      }
+    ],
+    "example": {
+      "hanzi": "他有坚定的决心。",
+      "pinyin": "Tā yǒu jiāndìng de juéxīn.",
+      "vi": "Anh ấy có quyết tâm kiên định."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-550",
+    "hanzi": "教训",
+    "pinyin": "jiàoxùn",
+    "meaning_vi": "bài học, dạy dỗ",
+    "han_viet": "giáo huấn",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "教",
+        "pinyin": "jiāo",
+        "han_viet": "giáo",
+        "gloss": "dạy"
+      },
+      {
+        "hanzi": "训",
+        "pinyin": "xùn",
+        "han_viet": "huấn",
+        "gloss": "huấn luyện"
+      }
+    ],
+    "example": {
+      "hanzi": "我吸取了这次教训。",
+      "pinyin": "Wǒ xīqǔ le zhè cì jiàoxùn.",
+      "vi": "Tôi rút ra bài học lần này."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-551",
+    "hanzi": "紧急",
+    "pinyin": "jǐnjí",
+    "meaning_vi": "khẩn cấp",
+    "han_viet": "khẩn cấp",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "紧",
+        "pinyin": "jǐn",
+        "han_viet": "khẩn",
+        "gloss": "chặt/gấp"
+      },
+      {
+        "hanzi": "急",
+        "pinyin": "jí",
+        "han_viet": "cấp",
+        "gloss": "gấp"
+      }
+    ],
+    "example": {
+      "hanzi": "情况很紧急。",
+      "pinyin": "Qíngkuàng hěn jǐnjí.",
+      "vi": "Tình hình rất khẩn cấp."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-552",
+    "hanzi": "警告",
+    "pinyin": "jǐnggào",
+    "meaning_vi": "cảnh cáo",
+    "han_viet": "cảnh cáo",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "警",
+        "pinyin": "jǐng",
+        "han_viet": "cảnh",
+        "gloss": "cảnh sát/cảnh báo"
+      },
+      {
+        "hanzi": "告",
+        "pinyin": "gào",
+        "han_viet": "cáo",
+        "gloss": "báo/nói"
+      }
+    ],
+    "example": {
+      "hanzi": "他受到了警告。",
+      "pinyin": "Tā shòudào le jǐnggào.",
+      "vi": "Anh ấy bị cảnh cáo."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-553",
+    "hanzi": "具体",
+    "pinyin": "jùtǐ",
+    "meaning_vi": "cụ thể",
+    "han_viet": "cụ thể",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "具",
+        "pinyin": "jù",
+        "han_viet": "cụ",
+        "gloss": "dụng cụ"
+      },
+      {
+        "hanzi": "体",
+        "pinyin": "tǐ",
+        "han_viet": "thể",
+        "gloss": "thể/thân"
+      }
+    ],
+    "example": {
+      "hanzi": "请说得具体一点。",
+      "pinyin": "Qǐng shuō de jùtǐ yìdiǎn.",
+      "vi": "Xin nói cụ thể một chút."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-554",
+    "hanzi": "考上",
+    "pinyin": "kǎoshàng",
+    "meaning_vi": "thi đỗ",
+    "han_viet": "khảo thượng",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "考",
+        "pinyin": "kǎo",
+        "han_viet": "khảo",
+        "gloss": "thi/khảo"
+      },
+      {
+        "hanzi": "上",
+        "pinyin": "shàng",
+        "han_viet": "thượng",
+        "gloss": "trên"
+      }
+    ],
+    "example": {
+      "hanzi": "他考上了大学。",
+      "pinyin": "Tā kǎoshàng le dàxué.",
+      "vi": "Anh ấy thi đỗ đại học."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-555",
+    "hanzi": "况且",
+    "pinyin": "kuàngqiě",
+    "meaning_vi": "huống chi, hơn nữa",
+    "han_viet": "huống thả",
+    "level": "HSK5",
+    "topic": "Phó từ",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "况",
+        "pinyin": "kuàng",
+        "han_viet": "huống",
+        "gloss": "tình huống"
+      },
+      {
+        "hanzi": "且",
+        "pinyin": "qiě",
+        "han_viet": "thả",
+        "gloss": "vả lại"
+      }
+    ],
+    "example": {
+      "hanzi": "天冷了，况且还下雨。",
+      "pinyin": "Tiān lěng le, kuàngqiě hái xià yǔ.",
+      "vi": "Trời lạnh, hơn nữa còn mưa."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-556",
+    "hanzi": "垃圾",
+    "pinyin": "lājī",
+    "meaning_vi": "rác",
+    "han_viet": "lạp cấp",
+    "level": "HSK5",
+    "topic": "Sự vật",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "垃",
+        "pinyin": "lā",
+        "han_viet": "lạp",
+        "gloss": "(lā jī) rác"
+      },
+      {
+        "hanzi": "圾",
+        "pinyin": "jī",
+        "han_viet": "cấp",
+        "gloss": "(lā jī) rác"
+      }
+    ],
+    "example": {
+      "hanzi": "请不要乱扔垃圾。",
+      "pinyin": "Qǐng bú yào luàn rēng lājī.",
+      "vi": "Xin đừng vứt rác bừa bãi."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-557",
+    "hanzi": "劳动",
+    "pinyin": "láodòng",
+    "meaning_vi": "lao động",
+    "han_viet": "lao động",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "劳",
+        "pinyin": "láo",
+        "han_viet": "lao",
+        "gloss": "lao động/mệt"
+      },
+      {
+        "hanzi": "动",
+        "pinyin": "dòng",
+        "han_viet": "động",
+        "gloss": "động"
+      }
+    ],
+    "example": {
+      "hanzi": "劳动最光荣。",
+      "pinyin": "Láodòng zuì guāngróng.",
+      "vi": "Lao động là vẻ vang."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-558",
+    "hanzi": "连续",
+    "pinyin": "liánxù",
+    "meaning_vi": "liên tục",
+    "han_viet": "liên tục",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "连",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liền/liên tiếp"
+      },
+      {
+        "hanzi": "续",
+        "pinyin": "xù",
+        "han_viet": "tục",
+        "gloss": "tiếp tục"
+      }
+    ],
+    "example": {
+      "hanzi": "他连续工作了十天。",
+      "pinyin": "Tā liánxù gōngzuò le shí tiān.",
+      "vi": "Anh ấy làm việc liên tục mười ngày."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-559",
+    "hanzi": "联合",
+    "pinyin": "liánhé",
+    "meaning_vi": "liên hợp",
+    "han_viet": "liên hợp",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "联",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liên kết"
+      },
+      {
+        "hanzi": "合",
+        "pinyin": "hé",
+        "han_viet": "hợp",
+        "gloss": "hợp lại"
+      }
+    ],
+    "example": {
+      "hanzi": "两公司联合起来。",
+      "pinyin": "Liǎng gōngsī liánhé qǐlái.",
+      "vi": "Hai công ty liên kết lại."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-560",
+    "hanzi": "良好",
+    "pinyin": "liánghǎo",
+    "meaning_vi": "tốt đẹp",
+    "han_viet": "lương hảo",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "良",
+        "pinyin": "liáng",
+        "han_viet": "lương",
+        "gloss": "tốt/lương"
+      },
+      {
+        "hanzi": "好",
+        "pinyin": "hào",
+        "han_viet": "hảo",
+        "gloss": "tốt"
+      }
+    ],
+    "example": {
+      "hanzi": "他养成了良好的习惯。",
+      "pinyin": "Tā yǎngchéng le liánghǎo de xíguàn.",
+      "vi": "Anh ấy hình thành thói quen tốt."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-561",
+    "hanzi": "话题",
+    "pinyin": "huàtí",
+    "meaning_vi": "chủ đề, đề tài",
+    "han_viet": "thoại đề",
+    "level": "HSK5",
+    "topic": "Trừu tượng",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "话",
+        "pinyin": "huà",
+        "han_viet": "thoại",
+        "gloss": "lời nói/thoại"
+      },
+      {
+        "hanzi": "题",
+        "pinyin": "tí",
+        "han_viet": "đề",
+        "gloss": "câu hỏi"
+      }
+    ],
+    "example": {
+      "hanzi": "换个话题吧。",
+      "pinyin": "Huàn gè huàtí ba.",
+      "vi": "Đổi chủ đề đi."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-562",
+    "hanzi": "机构",
+    "pinyin": "jīgòu",
+    "meaning_vi": "cơ cấu, tổ chức",
+    "han_viet": "cơ cấu",
+    "level": "HSK5",
+    "topic": "Trừu tượng",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "机",
+        "pinyin": "jī",
+        "han_viet": "cơ",
+        "gloss": "máy"
+      },
+      {
+        "hanzi": "构",
+        "pinyin": "gòu",
+        "han_viet": "cấu",
+        "gloss": "kết cấu"
+      }
+    ],
+    "example": {
+      "hanzi": "他去了一个机构工作。",
+      "pinyin": "Tā qù le yí gè jīgòu gōngzuò.",
+      "vi": "Anh ấy đến làm ở một cơ quan."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-563",
+    "hanzi": "机械",
+    "pinyin": "jīxiè",
+    "meaning_vi": "máy móc, cơ khí",
+    "han_viet": "cơ giới",
+    "level": "HSK5",
+    "topic": "Sự vật",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "机",
+        "pinyin": "jī",
+        "han_viet": "cơ",
+        "gloss": "máy"
+      },
+      {
+        "hanzi": "械",
+        "pinyin": "xiè",
+        "han_viet": "giới",
+        "gloss": "máy móc/vũ khí"
+      }
+    ],
+    "example": {
+      "hanzi": "农业机械很多。",
+      "pinyin": "Nóngyè jīxiè hěn duō.",
+      "vi": "Máy móc nông nghiệp rất nhiều."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-564",
+    "hanzi": "集体",
+    "pinyin": "jítǐ",
+    "meaning_vi": "tập thể",
+    "han_viet": "tập thể",
+    "level": "HSK5",
+    "topic": "Trừu tượng",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "集",
+        "pinyin": "jí",
+        "han_viet": "tập",
+        "gloss": "tập hợp"
+      },
+      {
+        "hanzi": "体",
+        "pinyin": "tǐ",
+        "han_viet": "thể",
+        "gloss": "thể/thân"
+      }
+    ],
+    "example": {
+      "hanzi": "个人要服从集体。",
+      "pinyin": "Gèrén yào fúcóng jítǐ.",
+      "vi": "Cá nhân phải phục tùng tập thể."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-565",
+    "hanzi": "简便",
+    "pinyin": "jiǎnbiàn",
+    "meaning_vi": "giản tiện",
+    "han_viet": "giản tiện",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "简",
+        "pinyin": "jiǎn",
+        "han_viet": "giản",
+        "gloss": "đơn giản"
+      },
+      {
+        "hanzi": "便",
+        "pinyin": "pián",
+        "han_viet": "tiện",
+        "gloss": "tiện"
+      }
+    ],
+    "example": {
+      "hanzi": "这个方法很简便。",
+      "pinyin": "Zhège fāngfǎ hěn jiǎnbiàn.",
+      "vi": "Cách này rất đơn giản tiện lợi."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-566",
+    "hanzi": "简直",
+    "pinyin": "jiǎnzhí",
+    "meaning_vi": "đúng là, quả thực",
+    "han_viet": "giản trực",
+    "level": "HSK5",
+    "topic": "Phó từ",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "简",
+        "pinyin": "jiǎn",
+        "han_viet": "giản",
+        "gloss": "đơn giản"
+      },
+      {
+        "hanzi": "直",
+        "pinyin": "zhí",
+        "han_viet": "trực",
+        "gloss": "thẳng/suốt"
+      }
+    ],
+    "example": {
+      "hanzi": "这简直太好了。",
+      "pinyin": "Zhè jiǎnzhí tài hǎo le.",
+      "vi": "Điều này quả thật quá tốt."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-567",
+    "hanzi": "交往",
+    "pinyin": "jiāowǎng",
+    "meaning_vi": "qua lại, giao thiệp",
+    "han_viet": "giao vãng",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "交",
+        "pinyin": "jiāo",
+        "han_viet": "giao",
+        "gloss": "giao/qua lại"
+      },
+      {
+        "hanzi": "往",
+        "pinyin": "wǎng",
+        "han_viet": "vãng",
+        "gloss": "về phía"
+      }
+    ],
+    "example": {
+      "hanzi": "他们交往多年。",
+      "pinyin": "Tāmen jiāowǎng duō nián.",
+      "vi": "Họ qua lại nhiều năm."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-568",
+    "hanzi": "进入",
+    "pinyin": "jìnrù",
+    "meaning_vi": "tiến vào",
+    "han_viet": "tiến nhập",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "进",
+        "pinyin": "jìn",
+        "han_viet": "tiến",
+        "gloss": "vào"
+      },
+      {
+        "hanzi": "入",
+        "pinyin": "rù",
+        "han_viet": "nhập",
+        "gloss": "vào"
+      }
+    ],
+    "example": {
+      "hanzi": "我们进入了新时代。",
+      "pinyin": "Wǒmen jìnrù le xīn shídài.",
+      "vi": "Chúng ta bước vào thời đại mới."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-569",
+    "hanzi": "尽力",
+    "pinyin": "jìnlì",
+    "meaning_vi": "tận lực",
+    "han_viet": "tận lực",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "尽",
+        "pinyin": "jìn",
+        "han_viet": "tận",
+        "gloss": "hết/tận"
+      },
+      {
+        "hanzi": "力",
+        "pinyin": "lì",
+        "han_viet": "lực",
+        "gloss": "sức/lực"
+      }
+    ],
+    "example": {
+      "hanzi": "我会尽力的。",
+      "pinyin": "Wǒ huì jìnlì de.",
+      "vi": "Tôi sẽ cố gắng hết sức."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-570",
+    "hanzi": "纠正",
+    "pinyin": "jiūzhèng",
+    "meaning_vi": "uốn nắn, sửa chữa",
+    "han_viet": "củ chính",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "纠",
+        "pinyin": "jiū",
+        "han_viet": "củ",
+        "gloss": "vặn/sửa"
+      },
+      {
+        "hanzi": "正",
+        "pinyin": "zhèng",
+        "han_viet": "chính",
+        "gloss": "đang/chính"
+      }
+    ],
+    "example": {
+      "hanzi": "请纠正我的发音。",
+      "pinyin": "Qǐng jiūzhèng wǒ de fāyīn.",
+      "vi": "Xin sửa phát âm cho tôi."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-571",
+    "hanzi": "恐怖",
+    "pinyin": "kǒngbù",
+    "meaning_vi": "khủng bố, đáng sợ",
+    "han_viet": "khủng bố",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "恐",
+        "pinyin": "kǒng",
+        "han_viet": "khủng",
+        "gloss": "sợ"
+      },
+      {
+        "hanzi": "怖",
+        "pinyin": "bù",
+        "han_viet": "bố",
+        "gloss": "sợ/khủng bố"
+      }
+    ],
+    "example": {
+      "hanzi": "这个电影很恐怖。",
+      "pinyin": "Zhège diànyǐng hěn kǒngbù.",
+      "vi": "Phim này rất đáng sợ."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-572",
+    "hanzi": "夸张",
+    "pinyin": "kuāzhāng",
+    "meaning_vi": "cường điệu, phóng đại",
+    "han_viet": "khoa trương",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "夸",
+        "pinyin": "kuā",
+        "han_viet": "khoa",
+        "gloss": "khen/phóng đại"
+      },
+      {
+        "hanzi": "张",
+        "pinyin": "zhāng",
+        "han_viet": "trương",
+        "gloss": "tờ (lượng từ cho giấy"
+      }
+    ],
+    "example": {
+      "hanzi": "他说话很夸张。",
+      "pinyin": "Tā shuōhuà hěn kuāzhāng.",
+      "vi": "Anh ấy nói rất phóng đại."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-573",
+    "hanzi": "宽广",
+    "pinyin": "kuānguǎng",
+    "meaning_vi": "rộng rãi",
+    "han_viet": "khoan quảng",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "宽",
+        "pinyin": "kuān",
+        "han_viet": "khoan",
+        "gloss": "rộng"
+      },
+      {
+        "hanzi": "广",
+        "pinyin": "guǎng",
+        "han_viet": "quảng",
+        "gloss": "rộng"
+      }
+    ],
+    "example": {
+      "hanzi": "道路很宽广。",
+      "pinyin": "Dàolù hěn kuānguǎng.",
+      "vi": "Đường sá rất rộng."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-574",
+    "hanzi": "老实",
+    "pinyin": "lǎoshi",
+    "meaning_vi": "thật thà, trung thực",
+    "han_viet": "lão thực",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "老",
+        "pinyin": "lǎo",
+        "han_viet": "lão",
+        "gloss": "già"
+      },
+      {
+        "hanzi": "实",
+        "pinyin": "shí",
+        "han_viet": "thực",
+        "gloss": "thực/thật"
+      }
+    ],
+    "example": {
+      "hanzi": "他是个老实人。",
+      "pinyin": "Tā shì gè lǎoshi rén.",
+      "vi": "Anh ấy là người thật thà."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-575",
+    "hanzi": "理由",
+    "pinyin": "lǐyóu",
+    "meaning_vi": "lý do",
+    "han_viet": "lí do",
+    "level": "HSK5",
+    "topic": "Trừu tượng",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "理",
+        "pinyin": "lǐ",
+        "han_viet": "lí",
+        "gloss": "lý/quản"
+      },
+      {
+        "hanzi": "由",
+        "pinyin": "yóu",
+        "han_viet": "do",
+        "gloss": "do/bởi"
+      }
+    ],
+    "example": {
+      "hanzi": "你没有理由迟到。",
+      "pinyin": "Nǐ méiyǒu lǐyóu chídào.",
+      "vi": "Bạn không có lý do đến muộn."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-576",
+    "hanzi": "临时",
+    "pinyin": "línshí",
+    "meaning_vi": "tạm thời, lâm thời",
+    "han_viet": "lâm thời",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "临",
+        "pinyin": "lín",
+        "han_viet": "lâm",
+        "gloss": "đến/lâm"
+      },
+      {
+        "hanzi": "时",
+        "pinyin": "shí",
+        "han_viet": "thời",
+        "gloss": "thời/giờ"
+      }
+    ],
+    "example": {
+      "hanzi": "这是临时安排。",
+      "pinyin": "Zhè shì línshí ānpái.",
+      "vi": "Đây là sắp xếp tạm thời."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-577",
+    "hanzi": "灵活",
+    "pinyin": "línghuó",
+    "meaning_vi": "linh hoạt",
+    "han_viet": "linh hoạt",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "灵",
+        "pinyin": "líng",
+        "han_viet": "linh",
+        "gloss": "linh hoạt/thần"
+      },
+      {
+        "hanzi": "活",
+        "pinyin": "huó",
+        "han_viet": "hoạt",
+        "gloss": "sống/hoạt động"
+      }
+    ],
+    "example": {
+      "hanzi": "做事要灵活。",
+      "pinyin": "Zuòshì yào línghuó.",
+      "vi": "Làm việc phải linh hoạt."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-578",
+    "hanzi": "流露",
+    "pinyin": "liúlù",
+    "meaning_vi": "lộ ra, bộc lộ",
+    "han_viet": "lưu lộ",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "流",
+        "pinyin": "liú",
+        "han_viet": "lưu",
+        "gloss": "chảy/lưu"
+      },
+      {
+        "hanzi": "露",
+        "pinyin": "lù",
+        "han_viet": "lộ",
+        "gloss": "lộ ra/sương"
+      }
+    ],
+    "example": {
+      "hanzi": "他流露出喜悦。",
+      "pinyin": "Tā liúlù chū xǐyuè.",
+      "vi": "Anh ấy bộc lộ niềm vui."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-579",
+    "hanzi": "密封",
+    "pinyin": "mìfēng",
+    "meaning_vi": "niêm phong, kín",
+    "han_viet": "mật phong",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "密",
+        "pinyin": "mì",
+        "han_viet": "mật",
+        "gloss": "mật/dày"
+      },
+      {
+        "hanzi": "封",
+        "pinyin": "fēng",
+        "han_viet": "phong",
+        "gloss": "niêm phong/phong"
+      }
+    ],
+    "example": {
+      "hanzi": "把口密封好。",
+      "pinyin": "Bǎ kǒu mìfēng hǎo.",
+      "vi": "Niêm phong miệng thật kín."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-580",
+    "hanzi": "勉强",
+    "pinyin": "miǎnqiǎng",
+    "meaning_vi": "gắng gượng, miễn cưỡng",
+    "han_viet": "miễn cường",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "勉",
+        "pinyin": "miǎn",
+        "han_viet": "miễn",
+        "gloss": "gắng/miễn cưỡng"
+      },
+      {
+        "hanzi": "强",
+        "pinyin": "qiáng",
+        "han_viet": "cường",
+        "gloss": "mạnh"
+      }
+    ],
+    "example": {
+      "hanzi": "他勉强答应了。",
+      "pinyin": "Tā miǎnqiǎng dāying le.",
+      "vi": "Anh ấy miễn cưỡng đồng ý."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-581",
+    "hanzi": "模糊",
+    "pinyin": "móhu",
+    "meaning_vi": "mơ hồ, mờ nhạt",
+    "han_viet": "mô hồ",
+    "level": "HSK5",
+    "topic": "Mô tả",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "模",
+        "pinyin": "mó",
+        "han_viet": "mô",
+        "gloss": "mẫu/mô hình"
+      },
+      {
+        "hanzi": "糊",
+        "pinyin": "hú",
+        "han_viet": "hồ",
+        "gloss": "dán/mờ"
+      }
+    ],
+    "example": {
+      "hanzi": "记忆模糊了。",
+      "pinyin": "Jìyì móhu le.",
+      "vi": "Ký ức mờ nhạt dần."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-582",
+    "hanzi": "拼搏",
+    "pinyin": "pīnbó",
+    "meaning_vi": "phấn đấu, phấn đấu hết mình",
+    "han_viet": "phanh bác",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "拼",
+        "pinyin": "pīn",
+        "han_viet": "phanh",
+        "gloss": "ghép/liều"
+      },
+      {
+        "hanzi": "搏",
+        "pinyin": "bó",
+        "han_viet": "bác",
+        "gloss": "đánh/chiến đấu"
+      }
+    ],
+    "example": {
+      "hanzi": "运动员在拼搏。",
+      "pinyin": "Yùndòngyuán zài pīnbó.",
+      "vi": "Vận động viên đang chiến đấu."
+    },
+    "note": ""
+  },
+  {
+    "id": "hsk5-583",
+    "hanzi": "认可",
+    "pinyin": "rènkě",
+    "meaning_vi": "công nhận",
+    "han_viet": "nhận khả",
+    "level": "HSK5",
+    "topic": "Động từ",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "认",
+        "pinyin": "rèn",
+        "han_viet": "nhận",
+        "gloss": "nhận/cho rằng"
+      },
+      {
+        "hanzi": "可",
+        "pinyin": "kě",
+        "han_viet": "khả",
+        "gloss": "có thể"
+      }
+    ],
+    "example": {
+      "hanzi": "他的能力得到认可。",
+      "pinyin": "Tā de nénglì dédào rènkě.",
+      "vi": "Năng lực của anh ấy được công nhận."
+    },
+    "note": ""
   }
 ]
