@@ -120,14 +120,16 @@
   function wrapRun(run) {
     const frag = document.createDocumentFragment();
     for (const token of segment(run)) {
-      if (!token.info) {
-        frag.appendChild(document.createTextNode(token.text));
-        continue;
-      }
       const span = document.createElement("span");
-      span.className = "hz";
       span.textContent = token.text;
-      infoByEl.set(span, token.info);
+      if (token.info) {
+        span.className = "hz";
+        infoByEl.set(span, token.info);
+      } else {
+        // Keep unknown characters wrapped so we never re-emit a bare
+        // Chinese text node, which the observer would loop on forever.
+        span.className = "hz-x";
+      }
       frag.appendChild(span);
     }
     return frag;
@@ -160,7 +162,7 @@
       acceptNode(node) {
         const p = node.parentElement;
         if (!p || SKIP_TAGS.has(p.tagName)) return NodeFilter.FILTER_REJECT;
-        if (p.closest(".hz, .hz-tip")) return NodeFilter.FILTER_REJECT;
+        if (p.closest(".hz, .hz-x, .hz-tip")) return NodeFilter.FILTER_REJECT;
         return CHINESE.test(node.nodeValue)
           ? NodeFilter.FILTER_ACCEPT
           : NodeFilter.FILTER_SKIP;
@@ -181,7 +183,7 @@
         for (const node of m.addedNodes) {
           if (node.nodeType === Node.TEXT_NODE) {
             annotateTextNode(node);
-          } else if (node.nodeType === Node.ELEMENT_NODE && !node.closest(".hz-tip")) {
+          } else if (node.nodeType === Node.ELEMENT_NODE && !node.closest(".hz, .hz-x, .hz-tip")) {
             if (CHINESE.test(node.textContent || "")) annotate(node);
           }
         }
