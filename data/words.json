@@ -339,7 +339,7 @@
       "pinyin": "Wǒmen zuò chūzūchē qù.",
       "vi": "Chúng tôi đi taxi."
     },
-    "note": "Hán-Việt: xuất (ra/cho ra) + tô (thuê) + xa (xe) = xe cho thuê → taxi."
+    "note": "Hán-Việt: xuất (cho ra) + tô (cho thuê) + xa (xe) = xe cho thuê → taxi."
   },
   {
     "id": "hsk1-013",
@@ -376,7 +376,7 @@
       "pinyin": "Wǒ gěi māma dǎ diànhuà.",
       "vi": "Tôi gọi điện cho mẹ."
     },
-    "note": "Hán-Việt \"đả điện thoại\". \"Điện thoại\" là từ Hán-Việt rất quen thuộc ở tiếng Việt."
+    "note": "Hán-Việt: đả (đánh/gọi) + điện (điện) + thoại (lời nói) = gọi điện thoại. \"Điện thoại\" là từ Hán-Việt quen thuộc trong tiếng Việt."
   },
   {
     "id": "hsk1-014",
@@ -482,7 +482,7 @@
       "pinyin": "Wǒ yǒu yì tái diànnǎo.",
       "vi": "Tôi có một chiếc máy tính."
     },
-    "note": "Hán-Việt: điện (điện) + não (não) = bộ não điện → máy tính."
+    "note": "Hán-Việt: điện (điện) + não (não) = \"bộ não điện\" → máy tính."
   },
   {
     "id": "hsk1-018",
@@ -513,7 +513,7 @@
       "pinyin": "Wǒ zài kàn diànshì.",
       "vi": "Tôi đang xem ti vi."
     },
-    "note": "Hán-Việt: điện (điện) + thị (nhìn) = nhìn bằng điện → ti vi."
+    "note": "Hán-Việt: điện (điện) + thị (nhìn) = \"nhìn bằng điện\" → ti vi."
   },
   {
     "id": "hsk1-019",
@@ -544,7 +544,7 @@
       "pinyin": "Wǒmen qù kàn diànyǐng ba.",
       "vi": "Chúng ta đi xem phim đi."
     },
-    "note": "Hán-Việt: điện (điện) + ảnh (bóng/ảnh) = ảnh điện → phim. Tiếng Việt cũng dùng \"điện ảnh\"."
+    "note": "Hán-Việt: điện (điện) + ảnh (bóng/ảnh) = \"ảnh điện\" → phim. Tiếng Việt cũng dùng \"điện ảnh\"."
   },
   {
     "id": "hsk1-020",
@@ -805,7 +805,7 @@
       "pinyin": "Zhè jiā fàndiàn hěn hǎo.",
       "vi": "Nhà hàng này rất tốt."
     },
-    "note": "Hán-Việt \"phạn điếm\" (quán cơm). Trong tiếng Trung còn có thể nghĩa là khách sạn."
+    "note": "Hán-Việt: phạn (cơm) + điếm (quán) = quán cơm; trong tiếng Trung hiện nay cũng hay dùng cho \"khách sạn\"."
   },
   {
     "id": "hsk1-029",
@@ -2449,7 +2449,7 @@
       "pinyin": "Shāngdiàn zài xuéxiào pángbiān.",
       "vi": "Cửa hàng ở bên cạnh trường học."
     },
-    "note": "Hán-Việt \"thương điếm\" (cửa hàng)."
+    "note": "Hán-Việt: thương (buôn bán) + điếm (quán) = cửa hàng. Gần tiếng Việt \"thương điếm\"."
   },
   {
     "id": "hsk1-089",
@@ -2748,7 +2748,7 @@
       "pinyin": "Wǒ xǐhuan chī shuǐguǒ.",
       "vi": "Tôi thích ăn trái cây."
     },
-    "note": "Hán-Việt \"thủy quả\". Không phải từ thường dùng trong tiếng Việt."
+    "note": "Hán-Việt: thủy (nước) + quả (quả) = hoa quả/trái cây nhiều nước. (Tiếng Việt không dùng \"thủy quả\".)"
   },
   {
     "id": "hsk1-100",
@@ -3712,7 +3712,7 @@
       "pinyin": "Yīyuàn zài qiánmiàn.",
       "vi": "Bệnh viện ở phía trước."
     },
-    "note": "Hán-Việt \"y viện\"."
+    "note": "Hán-Việt: y (y tế) + viện (viện) = y viện/bệnh viện. Tiếng Việt dùng \"bệnh viện\"."
   },
   {
     "id": "hsk1-134",
@@ -4415,7 +4415,7 @@
       "pinyin": "Zhè jiā bīnguǎn hěn dà.",
       "vi": "Khách sạn này rất lớn."
     },
-    "note": "Hán-Việt \"tân quán\"."
+    "note": "Hán-Việt: tân (khách) + quán (quán/nơi) = nơi tiếp khách → khách sạn."
   },
   {
     "id": "hsk2-009",
@@ -5105,7 +5105,7 @@
       "pinyin": "Wǒ zuò gōnggòng qìchē shàngbān.",
       "vi": "Tôi đi làm bằng xe buýt."
     },
-    "note": "Hán-Việt: công cộng (chung) + khí (hơi/khí) + xa (xe) = xe (chạy bằng) khí công cộng → xe buýt."
+    "note": "Hán-Việt: công cộng (chung) + khí (hơi/xăng) + xa (xe) = xe chạy bằng khí cho công cộng → xe buýt."
   },
   {
     "id": "hsk2-033",
@@ -5136,7 +5136,7 @@
       "pinyin": "Tā zài yì jiā gōngsī gōngzuò.",
       "vi": "Anh ấy làm việc ở một công ty."
     },
-    "note": "Hán-Việt: công (chung) + ti (quản) = công ty. Tiếng Việt dùng \"công ty\"."
+    "note": "Hán-Việt: công (chung/công) + ti (cơ quan) = công ty (tiếng Việt dùng \"công ty\")."
   },
   {
     "id": "hsk2-034",
@@ -5391,7 +5391,7 @@
       "pinyin": "Wǒmen qù jīchǎng.",
       "vi": "Chúng tôi đi sân bay."
     },
-    "note": "Hán-Việt \"cơ trường\" (sân máy bay). Gợi nhớ theo nghĩa từng chữ."
+    "note": "Hán-Việt: cơ (máy) + trường (sân/bãi) = sân cho máy bay → sân bay. (Tiếng Việt thường nói \"phi trường\".)"
   },
   {
     "id": "hsk2-043",
@@ -5422,7 +5422,7 @@
       "pinyin": "Wǒ zǎoshang chī jīdàn.",
       "vi": "Buổi sáng tôi ăn trứng gà."
     },
-    "note": "Hán-Việt \"kê đản\". Không phải từ thường dùng trong tiếng Việt."
+    "note": "Hán-Việt: kê (gà) + đản (trứng) = trứng gà."
   },
   {
     "id": "hsk2-044",
@@ -6306,7 +6306,7 @@
       "pinyin": "Wǒ měitiān hē niúnǎi.",
       "vi": "Mỗi ngày tôi uống sữa."
     },
-    "note": "Hán-Việt \"ngưu nãi\". Không phải từ thường dùng trong tiếng Việt."
+    "note": "Hán-Việt: ngưu (bò) + nãi (sữa) = sữa bò."
   },
   {
     "id": "hsk2-076",
@@ -6567,7 +6567,7 @@
       "pinyin": "Wǒ yǒu yì zhī qiānbǐ.",
       "vi": "Tôi có một cây bút chì."
     },
-    "note": "Hán-Việt \"duyên bút\"."
+    "note": "Hán-Việt: duyên (chì) + bút (bút) = bút chì."
   },
   {
     "id": "hsk2-085",
@@ -6890,7 +6890,7 @@
       "pinyin": "Zhè kuài shǒubiǎo hěn guì.",
       "vi": "Chiếc đồng hồ này rất đắt."
     },
-    "note": "Hán-Việt \"thủ biểu\" (đồng hồ tay). Tiếng Việt không dùng từ này, nhưng các chữ Hán giúp nhớ nghĩa."
+    "note": "Hán-Việt: thủ (tay) + biểu (đồng hồ) = đồng hồ đeo tay. (Tiếng Việt dùng \"đồng hồ\", không dùng \"thủ biểu\".)"
   },
   {
     "id": "hsk2-096",
@@ -7412,7 +7412,7 @@
       "pinyin": "Xiàtiān wǒ xǐhuan chī xīguā.",
       "vi": "Mùa hè tôi thích ăn dưa hấu."
     },
-    "note": "Hán-Việt \"tây qua\". Không phải từ thường dùng trong tiếng Việt."
+    "note": "Hán-Việt: tây (tây) + qua (dưa) = dưa (từ phương tây) → dưa hấu."
   },
   {
     "id": "hsk2-114",
@@ -7692,7 +7692,7 @@
       "pinyin": "Tā de yǎnjing hěn dà.",
       "vi": "Mắt cô ấy rất to."
     },
-    "note": "Hán-Việt \"nhãn tình\". Không phải từ thường dùng trong tiếng Việt."
+    "note": "Hán-Việt: nhãn (mắt) + tình (con ngươi) = mắt. (Tiếng Việt không dùng \"nhãn tình\".)"
   },
   {
     "id": "hsk2-124",
@@ -7723,7 +7723,7 @@
       "pinyin": "Wǒ bù chī yángròu.",
       "vi": "Tôi không ăn thịt cừu."
     },
-    "note": "Hán-Việt \"dương nhục\". Không phải từ thường dùng trong tiếng Việt."
+    "note": "Hán-Việt: dương (dê/cừu) + nhục (thịt) = thịt dê/cừu."
   },
   {
     "id": "hsk2-125",
@@ -8743,7 +8743,7 @@
       "pinyin": "Tā zài bàngōngshì gōngzuò.",
       "vi": "Anh ấy làm việc ở văn phòng."
     },
-    "note": "Hán-Việt: biện (làm/biện) + công (việc công) + thất (phòng) = phòng làm việc → văn phòng."
+    "note": "Hán-Việt: biện (xử lý) + công (công việc) + thất (phòng) = phòng làm việc → văn phòng."
   },
   {
     "id": "hsk3-011",
@@ -8799,7 +8799,7 @@
       "pinyin": "Nǐ néng bāngmáng ma?",
       "vi": "Bạn có thể giúp không?"
     },
-    "note": "Hán-Việt \"bang mang\"."
+    "note": "Hán-Việt: bang (giúp) + mang (bận rộn) = giúp đỡ."
   },
   {
     "id": "hsk3-013",
@@ -8880,7 +8880,7 @@
       "pinyin": "Dōngtiān běifāng hěn lěng.",
       "vi": "Mùa đông miền bắc rất lạnh."
     },
-    "note": "Hán-Việt \"bắc phương\"."
+    "note": "Hán-Việt: bắc (bắc) + phương (phương/hướng) = phương bắc/miền bắc."
   },
   {
     "id": "hsk3-016",
@@ -9035,7 +9035,7 @@
       "pinyin": "Zhè shì wǒ de bǐjìběn.",
       "vi": "Đây là sổ tay của tôi."
     },
-    "note": "Hán-Việt \"bút ký bản\"."
+    "note": "Hán-Việt: bút (bút) + ký (ghi) + bản (vở/sổ) = sổ ghi chép. (Nghĩa hiện đại còn có thể là máy tính xách tay.)"
   },
   {
     "id": "hsk3-021",
@@ -9159,7 +9159,7 @@
       "pinyin": "Niúnǎi zài bīngxiāng lǐ.",
       "vi": "Sữa ở trong tủ lạnh."
     },
-    "note": "Hán-Việt \"băng tương\"."
+    "note": "Hán-Việt: băng (băng/lạnh) + tương (hòm) = hòm lạnh → tủ lạnh."
   },
   {
     "id": "hsk3-025",
@@ -9252,7 +9252,7 @@
       "pinyin": "Qǐng gěi wǒ càidān.",
       "vi": "Xin cho tôi thực đơn."
     },
-    "note": "Hán-Việt \"thái đơn\"."
+    "note": "Hán-Việt: thái (món/rau) + đơn (danh sách) = danh sách món ăn → thực đơn."
   },
   {
     "id": "hsk3-028",
@@ -9389,7 +9389,7 @@
       "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
       "vi": "Tôi đi siêu thị mua đồ."
     },
-    "note": "Hán-Việt: siêu (vượt) + thị (chợ) = chợ siêu (lớn) → siêu thị. Giống tiếng Việt."
+    "note": "Hán-Việt: siêu (vượt/lớn) + thị (chợ) = siêu thị. Giống tiếng Việt."
   },
   {
     "id": "hsk3-033",
@@ -9482,7 +9482,7 @@
       "pinyin": "Zhège chéngshì hěn piàoliang.",
       "vi": "Thành phố này rất đẹp."
     },
-    "note": "Hán-Việt \"thành thị\"."
+    "note": "Hán-Việt: thành (thành) + thị (thị/chợ) = thành thị/thành phố."
   },
   {
     "id": "hsk3-036",
@@ -9625,7 +9625,7 @@
       "pinyin": "Wǒ mǎi le yì běn cídiǎn.",
       "vi": "Tôi đã mua một quyển từ điển."
     },
-    "note": "Hán-Việt \"từ điển\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: từ (từ) + điển (sách điển) = từ điển. Giống tiếng Việt."
   },
   {
     "id": "hsk3-041",
@@ -9774,7 +9774,7 @@
       "pinyin": "Māma hěn dānxīn wǒ.",
       "vi": "Mẹ rất lo lắng cho tôi."
     },
-    "note": "Hán-Việt \"đảm tâm\" (lo trong lòng)."
+    "note": "Hán-Việt: đảm (gánh) + tâm (lòng) = lo lắng (mang nặng trong lòng)."
   },
   {
     "id": "hsk3-046",
@@ -9805,7 +9805,7 @@
       "pinyin": "Shēngrì dàngāo hěn hǎochī.",
       "vi": "Bánh sinh nhật rất ngon."
     },
-    "note": "Hán-Việt \"đản cao\"."
+    "note": "Hán-Việt: đản (trứng) + cao (bánh/cao) = bánh ngọt (bánh trứng)."
   },
   {
     "id": "hsk3-047",
@@ -9917,7 +9917,7 @@
       "pinyin": "Zhège dìfang hěn ānjìng.",
       "vi": "Nơi này rất yên tĩnh."
     },
-    "note": "Hán-Việt \"địa phương\" — giống tiếng Việt."
+    "note": "Hán-Việt: địa (đất) + phương (phương/vùng) = địa phương/nơi chốn. Giống tiếng Việt."
   },
   {
     "id": "hsk3-051",
@@ -9948,7 +9948,7 @@
       "pinyin": "Wǒ zuò dìtiě qù shàngbān.",
       "vi": "Tôi đi làm bằng tàu điện ngầm."
     },
-    "note": "Hán-Việt: địa (đất) + thiết (sắt) = sắt dưới đất → tàu điện ngầm."
+    "note": "Hán-Việt: địa (đất) + thiết (sắt) = (đường sắt) dưới đất → tàu điện ngầm."
   },
   {
     "id": "hsk3-052",
@@ -9979,7 +9979,7 @@
       "pinyin": "Qǐng kàn dìtú.",
       "vi": "Xin hãy xem bản đồ."
     },
-    "note": "Hán-Việt \"địa đồ\" — gần với tiếng Việt \"địa đồ\"."
+    "note": "Hán-Việt: địa (đất/địa lý) + đồ (bản đồ) = bản đồ. Gần tiếng Việt \"địa đồ\"."
   },
   {
     "id": "hsk3-053",
@@ -10010,7 +10010,7 @@
       "pinyin": "Wǒmen zuò diàntī ba.",
       "vi": "Chúng ta đi thang máy đi."
     },
-    "note": "Hán-Việt: điện (điện) + thê (thang) = thang điện."
+    "note": "Hán-Việt: điện (điện) + thê (thang) = thang máy (thang điện)."
   },
   {
     "id": "hsk3-054",
@@ -10053,7 +10053,7 @@
       "pinyin": "Wǒ gěi nǐ fā diànzǐ yóujiàn.",
       "vi": "Tôi gửi email cho bạn."
     },
-    "note": "Hán-Việt: điện tử (electron) + bưu (bưu/thư) + kiện (vật/gửi) = thư điện tử → email."
+    "note": "Hán-Việt: điện tử (điện tử) + bưu (thư) + kiện (món/gửi) = thư điện tử → email."
   },
   {
     "id": "hsk3-055",
@@ -10246,7 +10246,7 @@
       "pinyin": "Tā de ěrduo hěn dà.",
       "vi": "Tai anh ấy rất to."
     },
-    "note": "Hán-Việt \"nhĩ đóa\"."
+    "note": "Hán-Việt: nhĩ (tai) + đóa (bông/đóa) = tai (cách gọi khẩu ngữ)."
   },
   {
     "id": "hsk3-062",
@@ -10364,7 +10364,7 @@
       "pinyin": "Nǐ fàngxīn ba.",
       "vi": "Bạn yên tâm đi."
     },
-    "note": "Hán-Việt \"phóng tâm\"."
+    "note": "Hán-Việt: phóng (đặt xuống) + tâm (lòng) = yên lòng/yên tâm."
   },
   {
     "id": "hsk3-066",
@@ -10482,7 +10482,7 @@
       "pinyin": "Fùjìn yǒu yínháng ma?",
       "vi": "Gần đây có ngân hàng không?"
     },
-    "note": "Hán-Việt \"phụ cận\"."
+    "note": "Hán-Việt: phụ (gần) + cận (cận/gần) = phụ cận/gần đây. Giống tiếng Việt."
   },
   {
     "id": "hsk3-070",
@@ -10761,7 +10761,7 @@
       "pinyin": "Wǒmen qù gōngyuán sànbù.",
       "vi": "Chúng tôi đi dạo ở công viên."
     },
-    "note": "Hán-Việt \"công viên\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: công (chung/công cộng) + viên (vườn) = công viên. Giống tiếng Việt."
   },
   {
     "id": "hsk3-079",
@@ -10941,7 +10941,7 @@
       "pinyin": "Lǎoshī zài hēibǎn shàng xiě zì.",
       "vi": "Giáo viên viết chữ lên bảng đen."
     },
-    "note": "Hán-Việt \"hắc bản\"."
+    "note": "Hán-Việt: hắc (đen) + bản (tấm bảng) = bảng đen."
   },
   {
     "id": "hsk3-085",
@@ -11109,7 +11109,7 @@
       "pinyin": "Huānyíng nǐ lái Zhōngguó!",
       "vi": "Chào mừng bạn đến Trung Quốc!"
     },
-    "note": "Hán-Việt \"hoan nghênh\"."
+    "note": "Hán-Việt: hoan (vui) + nghênh (đón) = hoan nghênh/chào đón. Gần tiếng Việt."
   },
   {
     "id": "hsk3-091",
@@ -11743,7 +11743,7 @@
       "pinyin": "Zhè tiáo jiēdào hěn gānjìng.",
       "vi": "Con phố này rất sạch."
     },
-    "note": "Hán-Việt \"nhai đạo\"."
+    "note": "Hán-Việt: nhai (phố) + đạo (đường) = đường phố."
   },
   {
     "id": "hsk3-113",
@@ -11774,7 +11774,7 @@
       "pinyin": "Tāmen jiéhūn le.",
       "vi": "Họ kết hôn rồi."
     },
-    "note": "Hán-Việt \"kết hôn\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: kết (kết nối) + hôn (hôn nhân) = kết hôn. Giống tiếng Việt."
   },
   {
     "id": "hsk3-114",
@@ -12271,7 +12271,7 @@
       "pinyin": "Qǐng kāi kōngtiáo.",
       "vi": "Xin bật điều hòa."
     },
-    "note": "Hán-Việt: không (không khí) + điều (điều chỉnh) = điều hòa không khí."
+    "note": "Hán-Việt: không (không khí) + điều (điều chỉnh) = máy điều hòa không khí."
   },
   {
     "id": "hsk3-131",
@@ -12464,7 +12464,7 @@
       "pinyin": "Tā líkāi Běijīng le.",
       "vi": "Anh ấy đã rời Bắc Kinh."
     },
-    "note": "Hán-Việt \"li khai\"."
+    "note": "Hán-Việt: li (rời) + khai (rời/khai) = rời khỏi."
   },
   {
     "id": "hsk3-138",
@@ -12868,7 +12868,7 @@
       "pinyin": "Lǎoshī duì tā hěn mǎnyì.",
       "vi": "Giáo viên rất hài lòng với anh ấy."
     },
-    "note": "Hán-Việt \"mãn ý\" — giống tiếng Việt."
+    "note": "Hán-Việt: mãn (đầy) + ý (ý) = vừa lòng/hài lòng. Gần tiếng Việt \"mãn ý\"."
   },
   {
     "id": "hsk3-152",
@@ -12955,7 +12955,7 @@
       "pinyin": "Wǒ zǎocān chī miànbāo.",
       "vi": "Bữa sáng tôi ăn bánh mì."
     },
-    "note": "Hán-Việt: diện (mì/bột) + bao (bao/gói) = bánh mì (từ phiên âm một phần)."
+    "note": "Hán-Việt: diện (bột/mì) + bao (gói) = bánh mì. Từ vay mượn; nhớ theo \"món bột dạng gói/bánh\"."
   },
   {
     "id": "hsk3-155",
@@ -12986,7 +12986,7 @@
       "pinyin": "Wǒ míngbai le.",
       "vi": "Tôi hiểu rồi."
     },
-    "note": "Hán-Việt \"minh bạch\" (rõ ràng) — gần nghĩa."
+    "note": "Hán-Việt: minh (rõ) + bạch (trắng/rõ) = rõ ràng/hiểu rõ. Gần tiếng Việt \"minh bạch\"."
   },
   {
     "id": "hsk3-156",
@@ -13365,7 +13365,7 @@
       "pinyin": "Tā xǐhuan hē píjiǔ.",
       "vi": "Anh ấy thích uống bia."
     },
-    "note": "Hán-Việt: bì tửu. Từ phiên âm \"beer\"; ghi để nhớ chữ, không phải nghĩa ghép."
+    "note": "Hán-Việt: bì (bia) + tửu (rượu) = bia rượu → bia. \"Bia\" là âm vay mượn."
   },
   {
     "id": "hsk3-169",
@@ -13545,7 +13545,7 @@
       "pinyin": "Fēijī mǎshàng qǐfēi le.",
       "vi": "Máy bay sắp cất cánh rồi."
     },
-    "note": "Hán-Việt \"khởi phi\"."
+    "note": "Hán-Việt: khởi (bắt đầu/lên) + phi (bay) = cất cánh."
   },
   {
     "id": "hsk3-175",
@@ -13756,7 +13756,7 @@
       "pinyin": "Tāmen hěn rèqíng.",
       "vi": "Họ rất nhiệt tình."
     },
-    "note": "Hán-Việt \"nhiệt tình\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: nhiệt (nóng) + tình (tình cảm) = nhiệt tình. Giống tiếng Việt."
   },
   {
     "id": "hsk3-182",
@@ -13936,7 +13936,7 @@
       "pinyin": "Wǒ měitiān wǎnshang shàngwǎng.",
       "vi": "Mỗi tối tôi lên mạng."
     },
-    "note": "Hán-Việt \"thượng võng\"."
+    "note": "Hán-Việt: thượng (lên) + võng (mạng) = lên mạng."
   },
   {
     "id": "hsk3-188",
@@ -14346,7 +14346,7 @@
       "pinyin": "Tàiyáng chūlai le.",
       "vi": "Mặt trời lên rồi."
     },
-    "note": "Hán-Việt \"thái dương\" — giống tiếng Việt."
+    "note": "Hán-Việt: thái (lớn) + dương (dương/mặt trời) = thái dương/mặt trời. Giống tiếng Việt."
   },
   {
     "id": "hsk3-202",
@@ -14576,7 +14576,7 @@
       "pinyin": "Wǒ tóngyì nǐ de kànfǎ.",
       "vi": "Tôi đồng ý với cách nhìn của bạn."
     },
-    "note": "Hán-Việt \"đồng ý\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: đồng (cùng) + ý (ý) = đồng ý. Giống tiếng Việt."
   },
   {
     "id": "hsk3-210",
@@ -14607,7 +14607,7 @@
       "pinyin": "Tā de tóufa hěn cháng.",
       "vi": "Tóc cô ấy rất dài."
     },
-    "note": "Hán-Việt \"đầu phát\"."
+    "note": "Hán-Việt: đầu (đầu) + phát (tóc) = tóc trên đầu."
   },
   {
     "id": "hsk3-211",
@@ -14675,7 +14675,7 @@
       "pinyin": "Wǒ qù túshūguǎn jiè shū.",
       "vi": "Tôi đi thư viện mượn sách."
     },
-    "note": "Hán-Việt: đồ (hình/sách) + thư (sách) + quán (quán/nơi) = nơi sách → thư viện."
+    "note": "Hán-Việt: đồ (sách/tài liệu) + thư (sách) + quán (nơi) = nơi giữ sách → thư viện."
   },
   {
     "id": "hsk3-213",
@@ -15210,7 +15210,7 @@
       "pinyin": "Guò mǎlù yào xiǎoxīn.",
       "vi": "Qua đường phải cẩn thận."
     },
-    "note": "Hán-Việt \"tiểu tâm\"."
+    "note": "Hán-Việt: tiểu (nhỏ) + tâm (lòng) = để tâm cẩn thận → cẩn thận. Gần tiếng Việt \"tiểu tâm\"."
   },
   {
     "id": "hsk3-232",
@@ -15272,7 +15272,7 @@
       "pinyin": "Wǒ měitiān kàn xīnwén.",
       "vi": "Mỗi ngày tôi xem tin tức."
     },
-    "note": "Hán-Việt \"tân văn\" — gần với \"tân văn\" (tin mới)."
+    "note": "Hán-Việt: tân (mới) + văn (tin nghe được) = tin tức mới."
   },
   {
     "id": "hsk3-234",
@@ -15340,7 +15340,7 @@
       "pinyin": "Wǒ kěyǐ yòng xìnyòngkǎ ma?",
       "vi": "Tôi có thể dùng thẻ tín dụng không?"
     },
-    "note": "Hán-Việt \"tín dụng tạp\"."
+    "note": "Hán-Việt: tín (tin) + dụng (dùng) + tạp (thẻ) = thẻ tín dụng."
   },
   {
     "id": "hsk3-236",
@@ -15786,7 +15786,7 @@
       "pinyin": "Yínháng zài xuéxiào pángbiān.",
       "vi": "Ngân hàng ở bên cạnh trường."
     },
-    "note": "Hán-Việt: ngân (bạc/tiền) + hàng (hàng/ngành) = ngân hàng. Giống tiếng Việt."
+    "note": "Hán-Việt: ngân (bạc/tiền) + hàng (hãng/ngành) = ngân hàng. Giống tiếng Việt."
   },
   {
     "id": "hsk3-250",
@@ -15966,7 +15966,7 @@
       "pinyin": "Tā shì yǒumíng de yīshēng.",
       "vi": "Ông ấy là bác sĩ nổi tiếng."
     },
-    "note": "Hán-Việt \"hữu danh\" — giống tiếng Việt."
+    "note": "Hán-Việt: hữu (có) + danh (tên) = có danh tiếng → nổi tiếng. Giống tiếng Việt \"hữu danh\"."
   },
   {
     "id": "hsk3-256",
@@ -16109,7 +16109,7 @@
       "pinyin": "Jīnwǎn de yuèliang hěn yuán.",
       "vi": "Trăng tối nay rất tròn."
     },
-    "note": "Hán-Việt \"nguyệt lượng\"."
+    "note": "Hán-Việt: nguyệt (trăng) + lượng (sáng) = mặt trăng."
   },
   {
     "id": "hsk3-261",
@@ -16246,7 +16246,7 @@
       "pinyin": "Tā zhàogù shēngbìng de māma.",
       "vi": "Cô ấy chăm sóc mẹ bị ốm."
     },
-    "note": "Hán-Việt \"chiếu cố\"."
+    "note": "Hán-Việt: chiếu (chiếu tới) + cố (coi ngó) = chăm sóc/coi sóc."
   },
   {
     "id": "hsk3-266",
@@ -16314,7 +16314,7 @@
       "pinyin": "Wǒ mǎi le yì tái zhàoxiàngjī.",
       "vi": "Tôi đã mua một chiếc máy ảnh."
     },
-    "note": "Hán-Việt: chiếu (chiếu) + tướng (hình) + cơ (máy) = máy chụp hình → máy ảnh."
+    "note": "Hán-Việt: chiếu (chiếu/chụp) + tướng (hình) + cơ (máy) = máy chụp hình → máy ảnh."
   },
   {
     "id": "hsk3-268",
