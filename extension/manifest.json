@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Tiếng Trung — Hán-Việt popup",
+  "version": "0.1.0",
+  "description": "Hiện chú thích nghĩa, pinyin và Hán-Việt cho chữ Hán trên bất kỳ trang web nào.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hanviet.pnguyen.au"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["dict.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
