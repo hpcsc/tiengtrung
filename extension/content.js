@@ -139,6 +139,7 @@
     const text = node.nodeValue;
     const parent = node.parentElement;
     if (!parent) return;
+    if (!CHINESE.test(text)) return; // nothing to wrap, leave untouched
 
     const frag = document.createDocumentFragment();
     let last = 0;
@@ -175,18 +176,43 @@
 
   let enabled = true;
   let observer = null;
+  let pendingNodes = [];
+  let batchTimer = null;
+
+  const BATCH_DELAY = 150;
+
+  function processNode(node) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      annotateTextNode(node);
+    } else if (
+      node.nodeType === Node.ELEMENT_NODE &&
+      !node.closest(".hz, .hz-x, .hz-tip") &&
+      CHINESE.test(node.textContent || "")
+    ) {
+      annotate(node);
+    }
+  }
+
+  function flushPending() {
+    batchTimer = null;
+    const batch = pendingNodes;
+    pendingNodes = [];
+    for (const node of batch) {
+      if (!node.isConnected) continue;
+      processNode(node);
+    }
+  }
 
   function startObserver() {
     if (observer) return;
     observer = new MutationObserver((mutations) => {
       for (const m of mutations) {
         for (const node of m.addedNodes) {
-          if (node.nodeType === Node.TEXT_NODE) {
-            annotateTextNode(node);
-          } else if (node.nodeType === Node.ELEMENT_NODE && !node.closest(".hz, .hz-x, .hz-tip")) {
-            if (CHINESE.test(node.textContent || "")) annotate(node);
-          }
+          pendingNodes.push(node);
         }
+      }
+      if (!batchTimer) {
+        batchTimer = setTimeout(flushPending, BATCH_DELAY);
       }
     });
     observer.observe(document.body, { childList: true, subtree: true });
@@ -197,6 +223,11 @@
       observer.disconnect();
       observer = null;
     }
+    if (batchTimer) {
+      clearTimeout(batchTimer);
+      batchTimer = null;
+    }
+    pendingNodes = [];
   }
 
   function clearAnnotations() {
