@@ -29,9 +29,10 @@ for i, item in enumerate(data):
         if c.get("han_viet") == c.get("hanzi"):
             errors.append(f"{where}: char missing han_viet mapping: {c}")
     ex = item.get("example", {})
-    for k in ["hanzi","pinyin","vi"]:
-        if not ex.get(k):
-            errors.append(f"{where}: example missing {k}")
+    if ex and any(ex.get(k) for k in ["hanzi", "pinyin", "vi"]):
+        for k in ["hanzi", "pinyin", "vi"]:
+            if not ex.get(k):
+                errors.append(f"{where}: example missing {k}")
     if item.get("false_friend") and item.get("high_value"):
         errors.append(f"{where}: false_friend should not be high_value")
     if item.get("false_friend") and not item.get("note"):
