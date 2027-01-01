@@ -102908,5 +102908,3527 @@
     ],
     "example": {},
     "note": ""
+  },
+  {
+    "id": "hsk6-1041",
+    "hanzi": "理所当然",
+    "pinyin": "lǐsuǒdāngrán",
+    "meaning_vi": "đương nhiên",
+    "han_viet": "lí sở đương nhiên",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "理",
+        "pinyin": "lǐ",
+        "han_viet": "lí",
+        "gloss": "lý/quản"
+      },
+      {
+        "hanzi": "所",
+        "pinyin": "suǒ",
+        "han_viet": "sở",
+        "gloss": "nơi/sở"
+      },
+      {
+        "hanzi": "当",
+        "pinyin": "dāng",
+        "han_viet": "đương",
+        "gloss": "đang/đương"
+      },
+      {
+        "hanzi": "然",
+        "pinyin": "rán",
+        "han_viet": "nhiên",
+        "gloss": "nhiên/vậy"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1042",
+    "hanzi": "理直气壮",
+    "pinyin": "lǐzhíqìzhuàng",
+    "meaning_vi": "khí thế đường hoàng",
+    "han_viet": "lí trực khí tráng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "理",
+        "pinyin": "lǐ",
+        "han_viet": "lí",
+        "gloss": "lý/quản"
+      },
+      {
+        "hanzi": "直",
+        "pinyin": "zhí",
+        "han_viet": "trực",
+        "gloss": "thẳng/suốt"
+      },
+      {
+        "hanzi": "气",
+        "pinyin": "qì",
+        "han_viet": "khí",
+        "gloss": "khí/tức"
+      },
+      {
+        "hanzi": "壮",
+        "pinyin": "zhuàng",
+        "han_viet": "tráng",
+        "gloss": "mạnh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1043",
+    "hanzi": "理智",
+    "pinyin": "lǐzhì",
+    "meaning_vi": "lý trí",
+    "han_viet": "lí trí",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "理",
+        "pinyin": "lǐ",
+        "han_viet": "lí",
+        "gloss": "lý/quản"
+      },
+      {
+        "hanzi": "智",
+        "pinyin": "zhì",
+        "han_viet": "trí",
+        "gloss": "trí tuệ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1044",
+    "hanzi": "粒",
+    "pinyin": "lì",
+    "meaning_vi": "hạt (lượng từ)",
+    "han_viet": "lạp",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "粒",
+        "pinyin": "lì",
+        "han_viet": "lạp",
+        "gloss": "hạt"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1045",
+    "hanzi": "立场",
+    "pinyin": "lìchǎng",
+    "meaning_vi": "lập trường",
+    "han_viet": "lập trường",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "立",
+        "pinyin": "lì",
+        "han_viet": "lập",
+        "gloss": "đứng/lập ra"
+      },
+      {
+        "hanzi": "场",
+        "pinyin": "chǎng",
+        "han_viet": "trường",
+        "gloss": "sân/trường"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1046",
+    "hanzi": "立方",
+    "pinyin": "lìfāng",
+    "meaning_vi": "lập phương",
+    "han_viet": "lập phương",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "立",
+        "pinyin": "lì",
+        "han_viet": "lập",
+        "gloss": "đứng/lập ra"
+      },
+      {
+        "hanzi": "方",
+        "pinyin": "fang",
+        "han_viet": "phương",
+        "gloss": "phương/hướng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1047",
+    "hanzi": "立交桥",
+    "pinyin": "lìjiāoqiáo",
+    "meaning_vi": "cầu vượt",
+    "han_viet": "lập giao kiều",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "立",
+        "pinyin": "lì",
+        "han_viet": "lập",
+        "gloss": "đứng/lập ra"
+      },
+      {
+        "hanzi": "交",
+        "pinyin": "jiāo",
+        "han_viet": "giao",
+        "gloss": "giao/qua lại"
+      },
+      {
+        "hanzi": "桥",
+        "pinyin": "qiáo",
+        "han_viet": "kiều",
+        "gloss": "cầu"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1048",
+    "hanzi": "立体",
+    "pinyin": "lìtǐ",
+    "meaning_vi": "lập thể",
+    "han_viet": "lập thể",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "立",
+        "pinyin": "lì",
+        "han_viet": "lập",
+        "gloss": "đứng/lập ra"
+      },
+      {
+        "hanzi": "体",
+        "pinyin": "tǐ",
+        "han_viet": "thể",
+        "gloss": "thể/thân"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1049",
+    "hanzi": "立足",
+    "pinyin": "lìzú",
+    "meaning_vi": "đứng vững, dựa vào",
+    "han_viet": "lập túc",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "立",
+        "pinyin": "lì",
+        "han_viet": "lập",
+        "gloss": "đứng/lập ra"
+      },
+      {
+        "hanzi": "足",
+        "pinyin": "zú",
+        "han_viet": "túc",
+        "gloss": "chân/bóng đá"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1050",
+    "hanzi": "历代",
+    "pinyin": "lìdài",
+    "meaning_vi": "các triều đại",
+    "han_viet": "lịch đại",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "历",
+        "pinyin": "lì",
+        "han_viet": "lịch",
+        "gloss": "trải/lịch"
+      },
+      {
+        "hanzi": "代",
+        "pinyin": "dài",
+        "han_viet": "đại",
+        "gloss": "đại diện/thay"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1051",
+    "hanzi": "历来",
+    "pinyin": "lìlái",
+    "meaning_vi": "xưa nay",
+    "han_viet": "lịch lai",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "历",
+        "pinyin": "lì",
+        "han_viet": "lịch",
+        "gloss": "trải/lịch"
+      },
+      {
+        "hanzi": "来",
+        "pinyin": "lái",
+        "han_viet": "lai",
+        "gloss": "đến"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1052",
+    "hanzi": "利害",
+    "pinyin": "lìhài",
+    "meaning_vi": "lợi hại",
+    "han_viet": "lợi hại",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "利",
+        "pinyin": "lì",
+        "han_viet": "lợi",
+        "gloss": "lợi ích"
+      },
+      {
+        "hanzi": "害",
+        "pinyin": "hài",
+        "han_viet": "hại",
+        "gloss": "hại/sợ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1053",
+    "hanzi": "力所能及",
+    "pinyin": "lìsuǒnéngjí",
+    "meaning_vi": "trong khả năng",
+    "han_viet": "lực sở năng cập",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "力",
+        "pinyin": "lì",
+        "han_viet": "lực",
+        "gloss": "sức/lực"
+      },
+      {
+        "hanzi": "所",
+        "pinyin": "suǒ",
+        "han_viet": "sở",
+        "gloss": "nơi/sở"
+      },
+      {
+        "hanzi": "能",
+        "pinyin": "néng",
+        "han_viet": "năng",
+        "gloss": "có thể"
+      },
+      {
+        "hanzi": "及",
+        "pinyin": "jí",
+        "han_viet": "cập",
+        "gloss": "và/kịp"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1054",
+    "hanzi": "力争",
+    "pinyin": "lìzhēng",
+    "meaning_vi": "ra sức giành",
+    "han_viet": "lực tranh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "力",
+        "pinyin": "lì",
+        "han_viet": "lực",
+        "gloss": "sức/lực"
+      },
+      {
+        "hanzi": "争",
+        "pinyin": "zhēng",
+        "han_viet": "tranh",
+        "gloss": "tranh giành"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1055",
+    "hanzi": "力求",
+    "pinyin": "lìqiú",
+    "meaning_vi": "cố gắng đạt",
+    "han_viet": "lực cầu",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "力",
+        "pinyin": "lì",
+        "han_viet": "lực",
+        "gloss": "sức/lực"
+      },
+      {
+        "hanzi": "求",
+        "pinyin": "qiú",
+        "han_viet": "cầu",
+        "gloss": "cầu/yêu cầu"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1056",
+    "hanzi": "例外",
+    "pinyin": "lìwài",
+    "meaning_vi": "ngoại lệ",
+    "han_viet": "lệ ngoại",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "例",
+        "pinyin": "lì",
+        "han_viet": "lệ",
+        "gloss": "ví dụ"
+      },
+      {
+        "hanzi": "外",
+        "pinyin": "wài",
+        "han_viet": "ngoại",
+        "gloss": "ngoài"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1057",
+    "hanzi": "连年",
+    "pinyin": "liánnián",
+    "meaning_vi": "nhiều năm liền",
+    "han_viet": "liên niên",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "连",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liền/liên tiếp"
+      },
+      {
+        "hanzi": "年",
+        "pinyin": "nián",
+        "han_viet": "niên",
+        "gloss": "năm"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1058",
+    "hanzi": "连锁",
+    "pinyin": "liánsuǒ",
+    "meaning_vi": "chuỗi, liên hoàn",
+    "han_viet": "liên tỏa",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "连",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liền/liên tiếp"
+      },
+      {
+        "hanzi": "锁",
+        "pinyin": "suǒ",
+        "han_viet": "tỏa",
+        "gloss": "khóa"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1059",
+    "hanzi": "连同",
+    "pinyin": "liántóng",
+    "meaning_vi": "cùng với",
+    "han_viet": "liên đồng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "连",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liền/liên tiếp"
+      },
+      {
+        "hanzi": "同",
+        "pinyin": "tóng",
+        "han_viet": "đồng",
+        "gloss": "cùng/đồng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1060",
+    "hanzi": "联欢",
+    "pinyin": "liánhuān",
+    "meaning_vi": "liên hoan",
+    "han_viet": "liên hoan",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "联",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liên kết"
+      },
+      {
+        "hanzi": "欢",
+        "pinyin": "huān",
+        "han_viet": "hoan",
+        "gloss": "vui/hoan"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1061",
+    "hanzi": "联络",
+    "pinyin": "liánluò",
+    "meaning_vi": "liên lạc",
+    "han_viet": "liên lạc",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "联",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liên kết"
+      },
+      {
+        "hanzi": "络",
+        "pinyin": "luò",
+        "han_viet": "lạc",
+        "gloss": "mạng lưới"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1062",
+    "hanzi": "联盟",
+    "pinyin": "liánméng",
+    "meaning_vi": "liên minh",
+    "han_viet": "liên minh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "联",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liên kết"
+      },
+      {
+        "hanzi": "盟",
+        "pinyin": "méng",
+        "han_viet": "minh",
+        "gloss": "liên minh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1063",
+    "hanzi": "联想",
+    "pinyin": "liánxiǎng",
+    "meaning_vi": "liên tưởng",
+    "han_viet": "liên tưởng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "联",
+        "pinyin": "lián",
+        "han_viet": "liên",
+        "gloss": "liên kết"
+      },
+      {
+        "hanzi": "想",
+        "pinyin": "xiǎng",
+        "han_viet": "tưởng",
+        "gloss": "muốn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1064",
+    "hanzi": "廉洁",
+    "pinyin": "liánjié",
+    "meaning_vi": "liêm khiết",
+    "han_viet": "liêm khiết",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "廉",
+        "pinyin": "lián",
+        "han_viet": "liêm",
+        "gloss": "liêm khiết"
+      },
+      {
+        "hanzi": "洁",
+        "pinyin": "jié",
+        "han_viet": "khiết",
+        "gloss": "sạch"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1065",
+    "hanzi": "良心",
+    "pinyin": "liángxīn",
+    "meaning_vi": "lương tâm",
+    "han_viet": "lương tâm",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "良",
+        "pinyin": "liáng",
+        "han_viet": "lương",
+        "gloss": "tốt/lương"
+      },
+      {
+        "hanzi": "心",
+        "pinyin": "xīn",
+        "han_viet": "tâm",
+        "gloss": "tâm/lòng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1066",
+    "hanzi": "晾",
+    "pinyin": "liàng",
+    "meaning_vi": "phơi, hong",
+    "han_viet": "lượng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "晾",
+        "pinyin": "liàng",
+        "han_viet": "lượng",
+        "gloss": "phơi"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1067",
+    "hanzi": "谅解",
+    "pinyin": "liàngjiě",
+    "meaning_vi": "thông cảm",
+    "han_viet": "lượng giải",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "谅",
+        "pinyin": "liàng",
+        "han_viet": "lượng",
+        "gloss": "tha thứ"
+      },
+      {
+        "hanzi": "解",
+        "pinyin": "jiě",
+        "han_viet": "giải",
+        "gloss": "giải/quyết"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1068",
+    "hanzi": "辽阔",
+    "pinyin": "liáokuò",
+    "meaning_vi": "bao la",
+    "han_viet": "liêu khoát",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "辽",
+        "pinyin": "liáo",
+        "han_viet": "liêu",
+        "gloss": "bao la"
+      },
+      {
+        "hanzi": "阔",
+        "pinyin": "kuò",
+        "han_viet": "khoát",
+        "gloss": "rộng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1069",
+    "hanzi": "列举",
+    "pinyin": "lièjǔ",
+    "meaning_vi": "liệt kê",
+    "han_viet": "liệt cử",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "列",
+        "pinyin": "liè",
+        "han_viet": "liệt",
+        "gloss": "hàng/đoàn"
+      },
+      {
+        "hanzi": "举",
+        "pinyin": "jǔ",
+        "han_viet": "cử",
+        "gloss": "giơ/cử hành"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1070",
+    "hanzi": "淋",
+    "pinyin": "lín",
+    "meaning_vi": "tưới, rưới",
+    "han_viet": "lâm",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "淋",
+        "pinyin": "lín",
+        "han_viet": "lâm",
+        "gloss": "(âm kem)"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1071",
+    "hanzi": "临床",
+    "pinyin": "línchuáng",
+    "meaning_vi": "lâm sàng",
+    "han_viet": "lâm sàng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "临",
+        "pinyin": "lín",
+        "han_viet": "lâm",
+        "gloss": "đến/lâm"
+      },
+      {
+        "hanzi": "床",
+        "pinyin": "chuáng",
+        "han_viet": "sàng",
+        "gloss": "giường"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1072",
+    "hanzi": "吝啬",
+    "pinyin": "lìnsè",
+    "meaning_vi": "bủn xỉn",
+    "han_viet": "lận sắc",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "吝",
+        "pinyin": "lìn",
+        "han_viet": "lận",
+        "gloss": "bủn xỉn"
+      },
+      {
+        "hanzi": "啬",
+        "pinyin": "sè",
+        "han_viet": "sắc",
+        "gloss": "bủn xỉn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1073",
+    "hanzi": "零星",
+    "pinyin": "língxīng",
+    "meaning_vi": "lẻ tẻ",
+    "han_viet": "linh tinh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "零",
+        "pinyin": "líng",
+        "han_viet": "linh",
+        "gloss": "số không (0)"
+      },
+      {
+        "hanzi": "星",
+        "pinyin": "xīng",
+        "han_viet": "tinh",
+        "gloss": "sao/tinh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1074",
+    "hanzi": "凌晨",
+    "pinyin": "língchén",
+    "meaning_vi": "sáng sớm",
+    "han_viet": "lăng thần",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "凌",
+        "pinyin": "líng",
+        "han_viet": "lăng",
+        "gloss": "(kem lăng)"
+      },
+      {
+        "hanzi": "晨",
+        "pinyin": "chén",
+        "han_viet": "thần",
+        "gloss": "sáng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1075",
+    "hanzi": "灵感",
+    "pinyin": "línggǎn",
+    "meaning_vi": "cảm hứng",
+    "han_viet": "linh cảm",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "灵",
+        "pinyin": "líng",
+        "han_viet": "linh",
+        "gloss": "linh hoạt/thần"
+      },
+      {
+        "hanzi": "感",
+        "pinyin": "gǎn",
+        "han_viet": "cảm",
+        "gloss": "cảm thấy"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1076",
+    "hanzi": "灵魂",
+    "pinyin": "línghún",
+    "meaning_vi": "linh hồn",
+    "han_viet": "linh hồn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "灵",
+        "pinyin": "líng",
+        "han_viet": "linh",
+        "gloss": "linh hoạt/thần"
+      },
+      {
+        "hanzi": "魂",
+        "pinyin": "hún",
+        "han_viet": "hồn",
+        "gloss": "linh hồn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1077",
+    "hanzi": "灵敏",
+    "pinyin": "língmǐn",
+    "meaning_vi": "nhạy bén",
+    "han_viet": "linh mẫn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "灵",
+        "pinyin": "líng",
+        "han_viet": "linh",
+        "gloss": "linh hoạt/thần"
+      },
+      {
+        "hanzi": "敏",
+        "pinyin": "mǐn",
+        "han_viet": "mẫn",
+        "gloss": "nhanh nhạy"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1078",
+    "hanzi": "伶俐",
+    "pinyin": "línglì",
+    "meaning_vi": "lanh lợi",
+    "han_viet": "linh lị",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "伶",
+        "pinyin": "líng",
+        "han_viet": "linh",
+        "gloss": "lanh lợi"
+      },
+      {
+        "hanzi": "俐",
+        "pinyin": "lì",
+        "han_viet": "lị",
+        "gloss": "lanh lợi"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1079",
+    "hanzi": "领事馆",
+    "pinyin": "lǐngshìguǎn",
+    "meaning_vi": "lãnh sự quán",
+    "han_viet": "lĩnh sự quán",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "领",
+        "pinyin": "lǐng",
+        "han_viet": "lĩnh",
+        "gloss": "lãnh đạo/cổ áo"
+      },
+      {
+        "hanzi": "事",
+        "pinyin": "shì",
+        "han_viet": "sự",
+        "gloss": "việc/sự"
+      },
+      {
+        "hanzi": "馆",
+        "pinyin": "guǎn",
+        "han_viet": "quán",
+        "gloss": "quán"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1080",
+    "hanzi": "领悟",
+    "pinyin": "lǐngwù",
+    "meaning_vi": "lĩnh ngộ",
+    "han_viet": "lĩnh ngộ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "领",
+        "pinyin": "lǐng",
+        "han_viet": "lĩnh",
+        "gloss": "lãnh đạo/cổ áo"
+      },
+      {
+        "hanzi": "悟",
+        "pinyin": "wù",
+        "han_viet": "ngộ",
+        "gloss": "ngộ ra"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1081",
+    "hanzi": "领先",
+    "pinyin": "lǐngxiān",
+    "meaning_vi": "dẫn đầu",
+    "han_viet": "lĩnh tiên",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "领",
+        "pinyin": "lǐng",
+        "han_viet": "lĩnh",
+        "gloss": "lãnh đạo/cổ áo"
+      },
+      {
+        "hanzi": "先",
+        "pinyin": "xiān",
+        "han_viet": "tiên",
+        "gloss": "trước"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1082",
+    "hanzi": "领袖",
+    "pinyin": "lǐngxiù",
+    "meaning_vi": "lãnh tụ",
+    "han_viet": "lĩnh tụ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "领",
+        "pinyin": "lǐng",
+        "han_viet": "lĩnh",
+        "gloss": "lãnh đạo/cổ áo"
+      },
+      {
+        "hanzi": "袖",
+        "pinyin": "xiù",
+        "han_viet": "tụ",
+        "gloss": "lãnh tụ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1083",
+    "hanzi": "溜",
+    "pinyin": "liū",
+    "meaning_vi": "trượt, lẻn",
+    "han_viet": "lựu",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "溜",
+        "pinyin": "liū",
+        "han_viet": "lựu",
+        "gloss": "trượt/lẻn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1084",
+    "hanzi": "留恋",
+    "pinyin": "liúliàn",
+    "meaning_vi": "lưu luyến",
+    "han_viet": "lưu luyến",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "留",
+        "pinyin": "liú",
+        "han_viet": "lưu",
+        "gloss": "lưu/ở lại"
+      },
+      {
+        "hanzi": "恋",
+        "pinyin": "liàn",
+        "han_viet": "luyến",
+        "gloss": "yêu/luyến"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1085",
+    "hanzi": "留念",
+    "pinyin": "liúniàn",
+    "meaning_vi": "lưu niệm",
+    "han_viet": "lưu niệm",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "留",
+        "pinyin": "liú",
+        "han_viet": "lưu",
+        "gloss": "lưu/ở lại"
+      },
+      {
+        "hanzi": "念",
+        "pinyin": "niàn",
+        "han_viet": "niệm",
+        "gloss": "nhớ/đọc"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1086",
+    "hanzi": "留神",
+    "pinyin": "liúshén",
+    "meaning_vi": "để ý",
+    "han_viet": "lưu thần",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "留",
+        "pinyin": "liú",
+        "han_viet": "lưu",
+        "gloss": "lưu/ở lại"
+      },
+      {
+        "hanzi": "神",
+        "pinyin": "shén",
+        "han_viet": "thần",
+        "gloss": "thần"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1087",
+    "hanzi": "流氓",
+    "pinyin": "liúmáng",
+    "meaning_vi": "lưu manh",
+    "han_viet": "lưu manh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "流",
+        "pinyin": "liú",
+        "han_viet": "lưu",
+        "gloss": "chảy/lưu"
+      },
+      {
+        "hanzi": "氓",
+        "pinyin": "máng",
+        "han_viet": "manh",
+        "gloss": "lưu manh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1088",
+    "hanzi": "流通",
+    "pinyin": "liútōng",
+    "meaning_vi": "lưu thông",
+    "han_viet": "lưu thông",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "流",
+        "pinyin": "liú",
+        "han_viet": "lưu",
+        "gloss": "chảy/lưu"
+      },
+      {
+        "hanzi": "通",
+        "pinyin": "tōng",
+        "han_viet": "thông",
+        "gloss": "thông qua/chung"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1089",
+    "hanzi": "聋哑",
+    "pinyin": "lóngyǎ",
+    "meaning_vi": "điếc và câm",
+    "han_viet": "lung á",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "聋",
+        "pinyin": "lóng",
+        "han_viet": "lung",
+        "gloss": "điếc"
+      },
+      {
+        "hanzi": "哑",
+        "pinyin": "yǎ",
+        "han_viet": "á",
+        "gloss": "câm"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1090",
+    "hanzi": "隆重",
+    "pinyin": "lóngzhòng",
+    "meaning_vi": "long trọng",
+    "han_viet": "long trọng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "隆",
+        "pinyin": "lóng",
+        "han_viet": "long",
+        "gloss": "long trọng"
+      },
+      {
+        "hanzi": "重",
+        "pinyin": "zhòng",
+        "han_viet": "trọng",
+        "gloss": "nặng/trọng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1091",
+    "hanzi": "垄断",
+    "pinyin": "lǒngduàn",
+    "meaning_vi": "lũng đoạn, độc quyền",
+    "han_viet": "lũng đoạn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "垄",
+        "pinyin": "lǒng",
+        "han_viet": "lũng",
+        "gloss": "lũng đoạn"
+      },
+      {
+        "hanzi": "断",
+        "pinyin": "duàn",
+        "han_viet": "đoạn",
+        "gloss": "cắt đứt"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1092",
+    "hanzi": "笼罩",
+    "pinyin": "lǒngzhào",
+    "meaning_vi": "bao phủ",
+    "han_viet": "lung tráo",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "笼",
+        "pinyin": "lóng",
+        "han_viet": "lung",
+        "gloss": "lồng"
+      },
+      {
+        "hanzi": "罩",
+        "pinyin": "zhào",
+        "han_viet": "tráo",
+        "gloss": "bao phủ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1093",
+    "hanzi": "搂",
+    "pinyin": "lǒu",
+    "meaning_vi": "ôm",
+    "han_viet": "lâu",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "搂",
+        "pinyin": "lǒu",
+        "han_viet": "lâu",
+        "gloss": "ôm"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1094",
+    "hanzi": "炉灶",
+    "pinyin": "lúzào",
+    "meaning_vi": "bếp lò",
+    "han_viet": "lô táo",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "炉",
+        "pinyin": "lú",
+        "han_viet": "lô",
+        "gloss": "lò"
+      },
+      {
+        "hanzi": "灶",
+        "pinyin": "zào",
+        "han_viet": "táo",
+        "gloss": "bếp"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1095",
+    "hanzi": "轮船",
+    "pinyin": "lúnchuán",
+    "meaning_vi": "tàu thủy",
+    "han_viet": "luân thuyền",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "轮",
+        "pinyin": "lún",
+        "han_viet": "luân",
+        "gloss": "bánh xe/thay phiên"
+      },
+      {
+        "hanzi": "船",
+        "pinyin": "chuán",
+        "han_viet": "thuyền",
+        "gloss": "thuyền"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1096",
+    "hanzi": "轮廓",
+    "pinyin": "lúnkuò",
+    "meaning_vi": "đường viền",
+    "han_viet": "luân khuếch",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "轮",
+        "pinyin": "lún",
+        "han_viet": "luân",
+        "gloss": "bánh xe/thay phiên"
+      },
+      {
+        "hanzi": "廓",
+        "pinyin": "kuò",
+        "han_viet": "khuếch",
+        "gloss": "bao la"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1097",
+    "hanzi": "轮胎",
+    "pinyin": "lúntāi",
+    "meaning_vi": "lốp xe",
+    "han_viet": "luân thai",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "轮",
+        "pinyin": "lún",
+        "han_viet": "luân",
+        "gloss": "bánh xe/thay phiên"
+      },
+      {
+        "hanzi": "胎",
+        "pinyin": "tāi",
+        "han_viet": "thai",
+        "gloss": "lốp/phôi thai"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1098",
+    "hanzi": "论坛",
+    "pinyin": "lùntán",
+    "meaning_vi": "diễn đàn",
+    "han_viet": "luận đàn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "论",
+        "pinyin": "lùn",
+        "han_viet": "luận",
+        "gloss": "bàn luận"
+      },
+      {
+        "hanzi": "坛",
+        "pinyin": "tán",
+        "han_viet": "đàn",
+        "gloss": "diễn đàn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1099",
+    "hanzi": "论证",
+    "pinyin": "lùnzhèng",
+    "meaning_vi": "luận chứng",
+    "han_viet": "luận chứng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "论",
+        "pinyin": "lùn",
+        "han_viet": "luận",
+        "gloss": "bàn luận"
+      },
+      {
+        "hanzi": "证",
+        "pinyin": "zhèng",
+        "han_viet": "chứng",
+        "gloss": "chứng minh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1100",
+    "hanzi": "啰唆",
+    "pinyin": "luōsuo",
+    "meaning_vi": "lải nhải, dài dòng",
+    "han_viet": "la toa",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "啰",
+        "pinyin": "luō",
+        "han_viet": "la",
+        "gloss": "lải nhải"
+      },
+      {
+        "hanzi": "唆",
+        "pinyin": "suō",
+        "han_viet": "toa",
+        "gloss": "xúi/lải nhải"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1101",
+    "hanzi": "落成",
+    "pinyin": "luòchéng",
+    "meaning_vi": "khánh thành",
+    "han_viet": "lạc thành",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "落",
+        "pinyin": "luò",
+        "han_viet": "lạc",
+        "gloss": "rơi/hạ"
+      },
+      {
+        "hanzi": "成",
+        "pinyin": "chéng",
+        "han_viet": "thành",
+        "gloss": "thành"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1102",
+    "hanzi": "络绎不绝",
+    "pinyin": "luòyìbùjué",
+    "meaning_vi": "nối đuôi không ngớt",
+    "han_viet": "lạc dịch bất tuyệt",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "络",
+        "pinyin": "luò",
+        "han_viet": "lạc",
+        "gloss": "mạng lưới"
+      },
+      {
+        "hanzi": "绎",
+        "pinyin": "yì",
+        "han_viet": "dịch",
+        "gloss": "liên tục"
+      },
+      {
+        "hanzi": "不",
+        "pinyin": "bù",
+        "han_viet": "bất",
+        "gloss": "không"
+      },
+      {
+        "hanzi": "绝",
+        "pinyin": "jué",
+        "han_viet": "tuyệt",
+        "gloss": "tuyệt đối"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1103",
+    "hanzi": "屡次",
+    "pinyin": "lǚcì",
+    "meaning_vi": "nhiều lần",
+    "han_viet": "lũ thứ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "屡",
+        "pinyin": "lǚ",
+        "han_viet": "lũ",
+        "gloss": "nhiều lần"
+      },
+      {
+        "hanzi": "次",
+        "pinyin": "cì",
+        "han_viet": "thứ",
+        "gloss": "lần"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1104",
+    "hanzi": "掠夺",
+    "pinyin": "lüèduó",
+    "meaning_vi": "cướp bóc",
+    "han_viet": "lược đoạt",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "掠",
+        "pinyin": "lüè",
+        "han_viet": "lược",
+        "gloss": "cướp"
+      },
+      {
+        "hanzi": "夺",
+        "pinyin": "duó",
+        "han_viet": "đoạt",
+        "gloss": "cướp"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1105",
+    "hanzi": "麻痹",
+    "pinyin": "mábì",
+    "meaning_vi": "tê liệt, chủ quan",
+    "han_viet": "ma tê",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "麻",
+        "pinyin": "má",
+        "han_viet": "ma",
+        "gloss": "gai dầu/phiền"
+      },
+      {
+        "hanzi": "痹",
+        "pinyin": "bì",
+        "han_viet": "tê",
+        "gloss": "tê liệt"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1106",
+    "hanzi": "麻木",
+    "pinyin": "mámù",
+    "meaning_vi": "tê, chai lì",
+    "han_viet": "ma mộc",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "麻",
+        "pinyin": "má",
+        "han_viet": "ma",
+        "gloss": "gai dầu/phiền"
+      },
+      {
+        "hanzi": "木",
+        "pinyin": "mù",
+        "han_viet": "mộc",
+        "gloss": "gỗ/cây"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1107",
+    "hanzi": "麻醉",
+    "pinyin": "mázuì",
+    "meaning_vi": "gây mê",
+    "han_viet": "ma tuý",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "麻",
+        "pinyin": "má",
+        "han_viet": "ma",
+        "gloss": "gai dầu/phiền"
+      },
+      {
+        "hanzi": "醉",
+        "pinyin": "zuì",
+        "han_viet": "tuý",
+        "gloss": "say"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1108",
+    "hanzi": "码头",
+    "pinyin": "mǎtóu",
+    "meaning_vi": "bến tàu",
+    "han_viet": "mã đầu",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "码",
+        "pinyin": "mǎ",
+        "han_viet": "mã",
+        "gloss": "mã/đánh số"
+      },
+      {
+        "hanzi": "头",
+        "pinyin": "tóu",
+        "han_viet": "đầu",
+        "gloss": "đầu"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1109",
+    "hanzi": "蚂蚁",
+    "pinyin": "mǎyǐ",
+    "meaning_vi": "con kiến",
+    "han_viet": "mã nghĩ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "蚂",
+        "pinyin": "mǎ",
+        "han_viet": "mã",
+        "gloss": "kiến"
+      },
+      {
+        "hanzi": "蚁",
+        "pinyin": "yǐ",
+        "han_viet": "nghĩ",
+        "gloss": "con kiến"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1110",
+    "hanzi": "嘛",
+    "pinyin": "ma",
+    "meaning_vi": "vậy (trợ từ)",
+    "han_viet": "ma",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "嘛",
+        "pinyin": "ma",
+        "han_viet": "ma",
+        "gloss": "vậy (trợ từ)"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1111",
+    "hanzi": "埋伏",
+    "pinyin": "máifú",
+    "meaning_vi": "mai phục",
+    "han_viet": "mai phục",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "埋",
+        "pinyin": "mái",
+        "han_viet": "mai",
+        "gloss": "chôn"
+      },
+      {
+        "hanzi": "伏",
+        "pinyin": "fú",
+        "han_viet": "phục",
+        "gloss": "mai phục"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1112",
+    "hanzi": "埋没",
+    "pinyin": "máimò",
+    "meaning_vi": "chôn vùi",
+    "han_viet": "mai một",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "埋",
+        "pinyin": "mái",
+        "han_viet": "mai",
+        "gloss": "chôn"
+      },
+      {
+        "hanzi": "没",
+        "pinyin": "méi",
+        "han_viet": "một",
+        "gloss": "không/muộn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1113",
+    "hanzi": "埋葬",
+    "pinyin": "máizàng",
+    "meaning_vi": "chôn cất",
+    "han_viet": "mai táng",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "埋",
+        "pinyin": "mái",
+        "han_viet": "mai",
+        "gloss": "chôn"
+      },
+      {
+        "hanzi": "葬",
+        "pinyin": "zàng",
+        "han_viet": "táng",
+        "gloss": "chôn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1114",
+    "hanzi": "迈",
+    "pinyin": "mài",
+    "meaning_vi": "sải bước",
+    "han_viet": "mại",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "迈",
+        "pinyin": "mài",
+        "han_viet": "mại",
+        "gloss": "sải bước"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1115",
+    "hanzi": "脉搏",
+    "pinyin": "màibó",
+    "meaning_vi": "mạch đập",
+    "han_viet": "mạch bác",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "脉",
+        "pinyin": "mài",
+        "han_viet": "mạch",
+        "gloss": "mạch"
+      },
+      {
+        "hanzi": "搏",
+        "pinyin": "bó",
+        "han_viet": "bác",
+        "gloss": "đánh/chiến đấu"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1116",
+    "hanzi": "埋怨",
+    "pinyin": "mányuàn",
+    "meaning_vi": "oán trách",
+    "han_viet": "mai oán",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "埋",
+        "pinyin": "mái",
+        "han_viet": "mai",
+        "gloss": "chôn"
+      },
+      {
+        "hanzi": "怨",
+        "pinyin": "yuàn",
+        "han_viet": "oán",
+        "gloss": "oán trách"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1117",
+    "hanzi": "慢性",
+    "pinyin": "mànxìng",
+    "meaning_vi": "mãn tính",
+    "han_viet": "mạn tính",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "慢",
+        "pinyin": "màn",
+        "han_viet": "mạn",
+        "gloss": "chậm"
+      },
+      {
+        "hanzi": "性",
+        "pinyin": "xìng",
+        "han_viet": "tính",
+        "gloss": "tính/giới tính"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1118",
+    "hanzi": "漫长",
+    "pinyin": "màncháng",
+    "meaning_vi": "dài dằng dặc",
+    "han_viet": "mạn trường",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "漫",
+        "pinyin": "màn",
+        "han_viet": "mạn",
+        "gloss": "tràn lan/lãng mạn"
+      },
+      {
+        "hanzi": "长",
+        "pinyin": "zhǎng",
+        "han_viet": "trường",
+        "gloss": "dài"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1119",
+    "hanzi": "漫画",
+    "pinyin": "mànhuà",
+    "meaning_vi": "truyện tranh",
+    "han_viet": "mạn hoạ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "漫",
+        "pinyin": "màn",
+        "han_viet": "mạn",
+        "gloss": "tràn lan/lãng mạn"
+      },
+      {
+        "hanzi": "画",
+        "pinyin": "huà",
+        "han_viet": "hoạ",
+        "gloss": "vẽ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1120",
+    "hanzi": "蔓延",
+    "pinyin": "mànyán",
+    "meaning_vi": "lan tràn",
+    "han_viet": "man diên",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "蔓",
+        "pinyin": "màn",
+        "han_viet": "man",
+        "gloss": "lan tràn"
+      },
+      {
+        "hanzi": "延",
+        "pinyin": "yán",
+        "han_viet": "diên",
+        "gloss": "kéo dài"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1121",
+    "hanzi": "忙碌",
+    "pinyin": "mánglù",
+    "meaning_vi": "tất bật",
+    "han_viet": "mang lục",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "忙",
+        "pinyin": "máng",
+        "han_viet": "mang",
+        "gloss": "bận"
+      },
+      {
+        "hanzi": "碌",
+        "pinyin": "lù",
+        "han_viet": "lục",
+        "gloss": "bận rộn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1122",
+    "hanzi": "茫茫",
+    "pinyin": "mángmáng",
+    "meaning_vi": "mênh mông",
+    "han_viet": "mang mang",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "茫",
+        "pinyin": "máng",
+        "han_viet": "mang",
+        "gloss": "mênh mông"
+      },
+      {
+        "hanzi": "茫",
+        "pinyin": "máng",
+        "han_viet": "mang",
+        "gloss": "mênh mông"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1123",
+    "hanzi": "茫然",
+    "pinyin": "mángrán",
+    "meaning_vi": "ngơ ngác",
+    "han_viet": "mang nhiên",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "茫",
+        "pinyin": "máng",
+        "han_viet": "mang",
+        "gloss": "mênh mông"
+      },
+      {
+        "hanzi": "然",
+        "pinyin": "rán",
+        "han_viet": "nhiên",
+        "gloss": "nhiên/vậy"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1124",
+    "hanzi": "盲目",
+    "pinyin": "mángmù",
+    "meaning_vi": "mù quáng",
+    "han_viet": "manh mục",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "盲",
+        "pinyin": "máng",
+        "han_viet": "manh",
+        "gloss": "mù"
+      },
+      {
+        "hanzi": "目",
+        "pinyin": "mù",
+        "han_viet": "mục",
+        "gloss": "mục"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1125",
+    "hanzi": "冒充",
+    "pinyin": "màochōng",
+    "meaning_vi": "mạo danh",
+    "han_viet": "mạo sung",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "冒",
+        "pinyin": "mào",
+        "han_viet": "mạo",
+        "gloss": "mạo/mắc"
+      },
+      {
+        "hanzi": "充",
+        "pinyin": "chōng",
+        "han_viet": "sung",
+        "gloss": "đầy/sung"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1126",
+    "hanzi": "冒犯",
+    "pinyin": "màofàn",
+    "meaning_vi": "xúc phạm",
+    "han_viet": "mạo phạm",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "冒",
+        "pinyin": "mào",
+        "han_viet": "mạo",
+        "gloss": "mạo/mắc"
+      },
+      {
+        "hanzi": "犯",
+        "pinyin": "fàn",
+        "han_viet": "phạm",
+        "gloss": "phạm"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1127",
+    "hanzi": "茂盛",
+    "pinyin": "màoshèng",
+    "meaning_vi": "sum sê",
+    "han_viet": "mậu thịnh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "茂",
+        "pinyin": "mào",
+        "han_viet": "mậu",
+        "gloss": "sum sê"
+      },
+      {
+        "hanzi": "盛",
+        "pinyin": "chéng",
+        "han_viet": "thịnh",
+        "gloss": "đựng/thịnh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1128",
+    "hanzi": "枚",
+    "pinyin": "méi",
+    "meaning_vi": "chiếc (lượng từ)",
+    "han_viet": "mai",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "枚",
+        "pinyin": "méi",
+        "han_viet": "mai",
+        "gloss": "chiếc (lượng)"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1129",
+    "hanzi": "媒介",
+    "pinyin": "méijiè",
+    "meaning_vi": "môi giới",
+    "han_viet": "môi giới",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "媒",
+        "pinyin": "méi",
+        "han_viet": "môi",
+        "gloss": "môi giới"
+      },
+      {
+        "hanzi": "介",
+        "pinyin": "jiè",
+        "han_viet": "giới",
+        "gloss": "giới"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1130",
+    "hanzi": "美观",
+    "pinyin": "měiguān",
+    "meaning_vi": "đẹp",
+    "han_viet": "mỹ quan",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "美",
+        "pinyin": "měi",
+        "han_viet": "mỹ",
+        "gloss": "đẹp/mỹ"
+      },
+      {
+        "hanzi": "观",
+        "pinyin": "guān",
+        "han_viet": "quan",
+        "gloss": "xem/ngắm"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1131",
+    "hanzi": "美满",
+    "pinyin": "měimǎn",
+    "meaning_vi": "viên mãn",
+    "han_viet": "mỹ mãn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "美",
+        "pinyin": "měi",
+        "han_viet": "mỹ",
+        "gloss": "đẹp/mỹ"
+      },
+      {
+        "hanzi": "满",
+        "pinyin": "mǎn",
+        "han_viet": "mãn",
+        "gloss": "đầy/mãn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1132",
+    "hanzi": "美妙",
+    "pinyin": "měimiào",
+    "meaning_vi": "kỳ diệu",
+    "han_viet": "mỹ diệu",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "美",
+        "pinyin": "měi",
+        "han_viet": "mỹ",
+        "gloss": "đẹp/mỹ"
+      },
+      {
+        "hanzi": "妙",
+        "pinyin": "miào",
+        "han_viet": "diệu",
+        "gloss": "kỳ diệu/khéo"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1133",
+    "hanzi": "萌芽",
+    "pinyin": "méngyá",
+    "meaning_vi": "nảy mầm",
+    "han_viet": "manh nha",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "萌",
+        "pinyin": "méng",
+        "han_viet": "manh",
+        "gloss": "nảy mầm"
+      },
+      {
+        "hanzi": "芽",
+        "pinyin": "yá",
+        "han_viet": "nha",
+        "gloss": "mầm"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1134",
+    "hanzi": "猛烈",
+    "pinyin": "měngliè",
+    "meaning_vi": "mãnh liệt",
+    "han_viet": "mãnh liệt",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "猛",
+        "pinyin": "měng",
+        "han_viet": "mãnh",
+        "gloss": "dữ/mãnh liệt"
+      },
+      {
+        "hanzi": "烈",
+        "pinyin": "liè",
+        "han_viet": "liệt",
+        "gloss": "mãnh liệt"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1135",
+    "hanzi": "眯",
+    "pinyin": "mī",
+    "meaning_vi": "nheo (mắt)",
+    "han_viet": "mi",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "眯",
+        "pinyin": "mī",
+        "han_viet": "mi",
+        "gloss": "nheo mắt"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1136",
+    "hanzi": "弥补",
+    "pinyin": "míbǔ",
+    "meaning_vi": "bù đắp",
+    "han_viet": "di bổ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "弥",
+        "pinyin": "mí",
+        "han_viet": "di",
+        "gloss": "tràn ngập"
+      },
+      {
+        "hanzi": "补",
+        "pinyin": "bǔ",
+        "han_viet": "bổ",
+        "gloss": "bổ sung"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1137",
+    "hanzi": "弥漫",
+    "pinyin": "mímàn",
+    "meaning_vi": "tràn ngập",
+    "han_viet": "di mạn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "弥",
+        "pinyin": "mí",
+        "han_viet": "di",
+        "gloss": "tràn ngập"
+      },
+      {
+        "hanzi": "漫",
+        "pinyin": "màn",
+        "han_viet": "mạn",
+        "gloss": "tràn lan/lãng mạn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1138",
+    "hanzi": "迷惑",
+    "pinyin": "míhuò",
+    "meaning_vi": "mê hoặc",
+    "han_viet": "mê hoặc",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "迷",
+        "pinyin": "mí",
+        "han_viet": "mê",
+        "gloss": "mê/hâm mộ"
+      },
+      {
+        "hanzi": "惑",
+        "pinyin": "huò",
+        "han_viet": "hoặc",
+        "gloss": "mê hoặc"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1139",
+    "hanzi": "迷人",
+    "pinyin": "mírén",
+    "meaning_vi": "quyến rũ",
+    "han_viet": "mê nhân",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "迷",
+        "pinyin": "mí",
+        "han_viet": "mê",
+        "gloss": "mê/hâm mộ"
+      },
+      {
+        "hanzi": "人",
+        "pinyin": "rén",
+        "han_viet": "nhân",
+        "gloss": "người"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1140",
+    "hanzi": "迷信",
+    "pinyin": "míxìn",
+    "meaning_vi": "mê tín",
+    "han_viet": "mê tín",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "迷",
+        "pinyin": "mí",
+        "han_viet": "mê",
+        "gloss": "mê/hâm mộ"
+      },
+      {
+        "hanzi": "信",
+        "pinyin": "xìn",
+        "han_viet": "tín",
+        "gloss": "tin"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1141",
+    "hanzi": "谜语",
+    "pinyin": "míyǔ",
+    "meaning_vi": "câu đố",
+    "han_viet": "mê ngữ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "谜",
+        "pinyin": "mí",
+        "han_viet": "mê",
+        "gloss": "câu đố"
+      },
+      {
+        "hanzi": "语",
+        "pinyin": "yǔ",
+        "han_viet": "ngữ",
+        "gloss": "ngữ/lời nói"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1142",
+    "hanzi": "密度",
+    "pinyin": "mìdù",
+    "meaning_vi": "mật độ",
+    "han_viet": "mật độ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "密",
+        "pinyin": "mì",
+        "han_viet": "mật",
+        "gloss": "mật/dày"
+      },
+      {
+        "hanzi": "度",
+        "pinyin": "dù",
+        "han_viet": "độ",
+        "gloss": "mức độ/độ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1143",
+    "hanzi": "棉花",
+    "pinyin": "miánhua",
+    "meaning_vi": "bông (vải)",
+    "han_viet": "miên hoa",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "棉",
+        "pinyin": "mián",
+        "han_viet": "miên",
+        "gloss": "bông"
+      },
+      {
+        "hanzi": "花",
+        "pinyin": "huā",
+        "han_viet": "hoa",
+        "gloss": "hoa"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1144",
+    "hanzi": "免得",
+    "pinyin": "miǎndé",
+    "meaning_vi": "kẻo, để khỏi",
+    "han_viet": "miễn đắc",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "免",
+        "pinyin": "miǎn",
+        "han_viet": "miễn",
+        "gloss": "miễn/khỏi"
+      },
+      {
+        "hanzi": "得",
+        "pinyin": "de",
+        "han_viet": "đắc",
+        "gloss": "(trợ từ mức độ)"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1145",
+    "hanzi": "免疫",
+    "pinyin": "miǎnyì",
+    "meaning_vi": "miễn dịch",
+    "han_viet": "miễn dịch",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "免",
+        "pinyin": "miǎn",
+        "han_viet": "miễn",
+        "gloss": "miễn/khỏi"
+      },
+      {
+        "hanzi": "疫",
+        "pinyin": "yì",
+        "han_viet": "dịch",
+        "gloss": "dịch bệnh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1146",
+    "hanzi": "勉励",
+    "pinyin": "miǎnlì",
+    "meaning_vi": "khích lệ",
+    "han_viet": "miễn lệ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "勉",
+        "pinyin": "miǎn",
+        "han_viet": "miễn",
+        "gloss": "gắng/miễn cưỡng"
+      },
+      {
+        "hanzi": "励",
+        "pinyin": "lì",
+        "han_viet": "lệ",
+        "gloss": "khích lệ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1147",
+    "hanzi": "面子",
+    "pinyin": "miànzi",
+    "meaning_vi": "thể diện",
+    "han_viet": "diện tử",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "面",
+        "pinyin": "miàn",
+        "han_viet": "diện",
+        "gloss": "mì/mặt"
+      },
+      {
+        "hanzi": "子",
+        "pinyin": "zi",
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1148",
+    "hanzi": "描绘",
+    "pinyin": "miáohuì",
+    "meaning_vi": "miêu tả",
+    "han_viet": "miêu hội",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "描",
+        "pinyin": "miáo",
+        "han_viet": "miêu",
+        "gloss": "miêu tả"
+      },
+      {
+        "hanzi": "绘",
+        "pinyin": "huì",
+        "han_viet": "hội",
+        "gloss": "vẽ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1149",
+    "hanzi": "瞄准",
+    "pinyin": "miáozhǔn",
+    "meaning_vi": "ngắm, nhắm",
+    "han_viet": "miêu chuẩn",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "瞄",
+        "pinyin": "miáo",
+        "han_viet": "miêu",
+        "gloss": "ngắm"
+      },
+      {
+        "hanzi": "准",
+        "pinyin": "zhǔn",
+        "han_viet": "chuẩn",
+        "gloss": "chuẩn/cho phép"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1150",
+    "hanzi": "渺小",
+    "pinyin": "miǎoxiǎo",
+    "meaning_vi": "nhỏ bé",
+    "han_viet": "diểu tiểu",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "渺",
+        "pinyin": "miǎo",
+        "han_viet": "diểu",
+        "gloss": "mênh mông/nhỏ"
+      },
+      {
+        "hanzi": "小",
+        "pinyin": "xiǎo",
+        "han_viet": "tiểu",
+        "gloss": "nhỏ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1151",
+    "hanzi": "藐视",
+    "pinyin": "miǎoshì",
+    "meaning_vi": "coi thường",
+    "han_viet": "diểu thị",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "藐",
+        "pinyin": "miǎo",
+        "han_viet": "diểu",
+        "gloss": "coi thường"
+      },
+      {
+        "hanzi": "视",
+        "pinyin": "shì",
+        "han_viet": "thị",
+        "gloss": "nhìn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1152",
+    "hanzi": "蔑视",
+    "pinyin": "mièshì",
+    "meaning_vi": "miệt thị",
+    "han_viet": "miệt thị",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "蔑",
+        "pinyin": "miè",
+        "han_viet": "miệt",
+        "gloss": "miệt thị"
+      },
+      {
+        "hanzi": "视",
+        "pinyin": "shì",
+        "han_viet": "thị",
+        "gloss": "nhìn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1153",
+    "hanzi": "灭亡",
+    "pinyin": "mièwáng",
+    "meaning_vi": "diệt vong",
+    "han_viet": "diệt vong",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "灭",
+        "pinyin": "miè",
+        "han_viet": "diệt",
+        "gloss": "diệt"
+      },
+      {
+        "hanzi": "亡",
+        "pinyin": "wáng",
+        "han_viet": "vong",
+        "gloss": "mất/diệt vong"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1154",
+    "hanzi": "民间",
+    "pinyin": "mínjiān",
+    "meaning_vi": "dân gian",
+    "han_viet": "dân gian",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "民",
+        "pinyin": "mín",
+        "han_viet": "dân",
+        "gloss": "nhân dân"
+      },
+      {
+        "hanzi": "间",
+        "pinyin": "jiān",
+        "han_viet": "gian",
+        "gloss": "gian/phòng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1155",
+    "hanzi": "民主",
+    "pinyin": "mínzhǔ",
+    "meaning_vi": "dân chủ",
+    "han_viet": "dân chủ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "民",
+        "pinyin": "mín",
+        "han_viet": "dân",
+        "gloss": "nhân dân"
+      },
+      {
+        "hanzi": "主",
+        "pinyin": "zhǔ",
+        "han_viet": "chủ",
+        "gloss": "chủ/chính"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1156",
+    "hanzi": "敏捷",
+    "pinyin": "mǐnjié",
+    "meaning_vi": "nhanh nhẹn",
+    "han_viet": "mẫn tiệp",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "敏",
+        "pinyin": "mǐn",
+        "han_viet": "mẫn",
+        "gloss": "nhanh nhạy"
+      },
+      {
+        "hanzi": "捷",
+        "pinyin": "jié",
+        "han_viet": "tiệp",
+        "gloss": "nhanh nhẹn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1157",
+    "hanzi": "敏锐",
+    "pinyin": "mǐnruì",
+    "meaning_vi": "nhạy bén",
+    "han_viet": "mẫn nhuệ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "敏",
+        "pinyin": "mǐn",
+        "han_viet": "mẫn",
+        "gloss": "nhanh nhạy"
+      },
+      {
+        "hanzi": "锐",
+        "pinyin": "ruì",
+        "han_viet": "nhuệ",
+        "gloss": "sắc bén"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1158",
+    "hanzi": "明明",
+    "pinyin": "míngmíng",
+    "meaning_vi": "rõ ràng là",
+    "han_viet": "minh minh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "明",
+        "pinyin": "míng",
+        "han_viet": "minh",
+        "gloss": "rõ/sáng"
+      },
+      {
+        "hanzi": "明",
+        "pinyin": "míng",
+        "han_viet": "minh",
+        "gloss": "rõ/sáng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1159",
+    "hanzi": "明智",
+    "pinyin": "míngzhì",
+    "meaning_vi": "sáng suốt",
+    "han_viet": "minh trí",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "明",
+        "pinyin": "míng",
+        "han_viet": "minh",
+        "gloss": "rõ/sáng"
+      },
+      {
+        "hanzi": "智",
+        "pinyin": "zhì",
+        "han_viet": "trí",
+        "gloss": "trí tuệ"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1160",
+    "hanzi": "名次",
+    "pinyin": "míngcì",
+    "meaning_vi": "thứ hạng",
+    "han_viet": "danh thứ",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "名",
+        "pinyin": "míng",
+        "han_viet": "danh",
+        "gloss": "tên/danh"
+      },
+      {
+        "hanzi": "次",
+        "pinyin": "cì",
+        "han_viet": "thứ",
+        "gloss": "lần"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1161",
+    "hanzi": "名额",
+    "pinyin": "míng’é",
+    "meaning_vi": "chỉ tiêu",
+    "han_viet": "danh ngạch",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "名",
+        "pinyin": "míng",
+        "han_viet": "danh",
+        "gloss": "tên/danh"
+      },
+      {
+        "hanzi": "额",
+        "pinyin": "é",
+        "han_viet": "ngạch",
+        "gloss": "trán/mức"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1162",
+    "hanzi": "名副其实",
+    "pinyin": "míngfùqíshí",
+    "meaning_vi": "đúng danh tiếng",
+    "han_viet": "danh phó kì thực",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "名",
+        "pinyin": "míng",
+        "han_viet": "danh",
+        "gloss": "tên/danh"
+      },
+      {
+        "hanzi": "副",
+        "pinyin": "fù",
+        "han_viet": "phó",
+        "gloss": "phó"
+      },
+      {
+        "hanzi": "其",
+        "pinyin": "qí",
+        "han_viet": "kì",
+        "gloss": "kì/khác"
+      },
+      {
+        "hanzi": "实",
+        "pinyin": "shí",
+        "han_viet": "thực",
+        "gloss": "thực/thật"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1163",
+    "hanzi": "名誉",
+    "pinyin": "míngyù",
+    "meaning_vi": "danh dự",
+    "han_viet": "danh dự",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "名",
+        "pinyin": "míng",
+        "han_viet": "danh",
+        "gloss": "tên/danh"
+      },
+      {
+        "hanzi": "誉",
+        "pinyin": "yù",
+        "han_viet": "dự",
+        "gloss": "danh dự"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1164",
+    "hanzi": "命名",
+    "pinyin": "mìngmíng",
+    "meaning_vi": "đặt tên",
+    "han_viet": "mệnh danh",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "命",
+        "pinyin": "mìng",
+        "han_viet": "mệnh",
+        "gloss": "mạng/mệnh"
+      },
+      {
+        "hanzi": "名",
+        "pinyin": "míng",
+        "han_viet": "danh",
+        "gloss": "tên/danh"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1165",
+    "hanzi": "摸索",
+    "pinyin": "mōsuǒ",
+    "meaning_vi": "dò dẫm",
+    "han_viet": "mô tác",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "摸",
+        "pinyin": "mō",
+        "han_viet": "mô",
+        "gloss": "sờ/đoán"
+      },
+      {
+        "hanzi": "索",
+        "pinyin": "suǒ",
+        "han_viet": "tác",
+        "gloss": "tìm kiếm/dây"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1166",
+    "hanzi": "膜",
+    "pinyin": "mó",
+    "meaning_vi": "màng",
+    "han_viet": "mô",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": false,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "膜",
+        "pinyin": "mó",
+        "han_viet": "mô",
+        "gloss": "màng"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1167",
+    "hanzi": "摩擦",
+    "pinyin": "mócā",
+    "meaning_vi": "ma sát",
+    "han_viet": "ma sát",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "摩",
+        "pinyin": "mó",
+        "han_viet": "ma",
+        "gloss": "ma sát"
+      },
+      {
+        "hanzi": "擦",
+        "pinyin": "cā",
+        "han_viet": "sát",
+        "gloss": "lau/chùi"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1168",
+    "hanzi": "磨合",
+    "pinyin": "móhé",
+    "meaning_vi": "mài giũa",
+    "han_viet": "ma hợp",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "磨",
+        "pinyin": "mó",
+        "han_viet": "ma",
+        "gloss": "mài/ma sát"
+      },
+      {
+        "hanzi": "合",
+        "pinyin": "hé",
+        "han_viet": "hợp",
+        "gloss": "hợp lại"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1169",
+    "hanzi": "模范",
+    "pinyin": "mófàn",
+    "meaning_vi": "mẫu mực",
+    "han_viet": "mô phạm",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "模",
+        "pinyin": "mó",
+        "han_viet": "mô",
+        "gloss": "mẫu/mô hình"
+      },
+      {
+        "hanzi": "范",
+        "pinyin": "fàn",
+        "han_viet": "phạm",
+        "gloss": "phạm vi/khuôn"
+      }
+    ],
+    "example": {},
+    "note": ""
+  },
+  {
+    "id": "hsk6-1170",
+    "hanzi": "模式",
+    "pinyin": "móshì",
+    "meaning_vi": "mô thức, kiểu",
+    "han_viet": "mô thức",
+    "level": "HSK6",
+    "topic": "Tổng hợp",
+    "high_value": true,
+    "false_friend": false,
+    "chars": [
+      {
+        "hanzi": "模",
+        "pinyin": "mó",
+        "han_viet": "mô",
+        "gloss": "mẫu/mô hình"
+      },
+      {
+        "hanzi": "式",
+        "pinyin": "shì",
+        "han_viet": "thức",
+        "gloss": "kiểu/thức"
+      }
+    ],
+    "example": {},
+    "note": ""
   }
 ]
