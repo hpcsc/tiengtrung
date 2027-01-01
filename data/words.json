@@ -78248,7 +78248,7 @@
     "hanzi": "伯母",
     "pinyin": "bómǔ",
     "meaning_vi": "bác gái",
-    "han_viet": "伯 mẫu",
+    "han_viet": "bá mẫu",
     "level": "HSK6",
     "topic": "Tổng hợp",
     "high_value": true,
@@ -78256,9 +78256,9 @@
     "chars": [
       {
         "hanzi": "伯",
-        "pinyin": "",
-        "han_viet": "伯",
-        "gloss": ""
+        "pinyin": "bó",
+        "han_viet": "bá",
+        "gloss": "bác"
       },
       {
         "hanzi": "母",
