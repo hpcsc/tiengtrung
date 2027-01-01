@@ -565,6 +565,10 @@ a {
 .lesson-body a { color: var(--accent); }
 .lesson-back { margin-top: 2rem; }
 .lesson-back a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.vocab-line { margin: 0.8rem 0 0; color: var(--muted); font-size: 0.95rem; line-height: 1.6; }
+.vocab-line .label { font-weight: 600; color: var(--ink); }
+.reading-body h2 { margin-top: 1.8rem; }
+.reading-body p { margin: 0.55rem 0; }
 @media (max-width: 700px) {
   .lesson-body table { font-size: 0.9rem; }
   .lesson-body th, .lesson-body td { padding: 0.4rem 0.45rem; }

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="lesson">
+  <p class="eyebrow"><a href="{{ "/doc/" | relURL }}">Đọc &amp; hội thoại</a></p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+  {{ with .Params.vocab }}
+  <p class="vocab-line"><span class="label">Từ trong bài:</span> {{ delimit . " · " }}</p>
+  {{ end }}
+  <div class="lesson-body reading-body">
+    {{ .Content }}
+  </div>
+  <p class="lesson-back"><a href="{{ "/doc/" | relURL }}">← Tất cả bài đọc</a></p>
+</article>
+{{ end }}
