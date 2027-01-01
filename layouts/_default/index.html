@@ -1,26 +1,30 @@
 {{ define "main" }}
 <section class="hero">
   <p class="eyebrow">Cho người Việt học tiếng Trung</p>
-  <h1>Học tiếng Trung qua gợi nhớ quen thuộc</h1>
-  <p class="lead">Nhiều từ tiếng Trung có âm Hán-Việt tương ứng trong tiếng Việt. Dùng mối liên hệ đó làm điểm tựa để nhớ từ nhanh hơn, rồi học tiếp phát âm, câu và ngữ pháp.</p>
-  <p><a class="button" href="{{ "/han-viet/" | relURL }}">Bắt đầu với Hán-Việt</a></p>
+  <h1>Học tiếng Trung qua Hán-Việt, rồi dùng ngay trong câu</h1>
+  <p class="lead">Tiếng Việt có nhiều từ gốc Hán. Trang này dùng Hán-Việt làm điểm tựa để nhớ từ, rồi đưa bạn qua mẫu câu và bài đọc ngắn để thấy từ trong ngữ cảnh.</p>
+  <p><a class="button" href="{{ "/han-viet/" | relURL }}">Bắt đầu tra từ</a></p>
 </section>
 
 <section class="cards">
   <article class="card">
-    <p class="card-label">Bắt đầu ở đây</p>
+    <p class="card-label">Công cụ tra từ</p>
     <h2><a href="{{ "/han-viet/" | relURL }}">Hán-Việt</a></h2>
-    <p>Tra từ theo chủ đề và cấp độ. Xem từng chữ trong một từ ghép tương ứng với âm Hán-Việt nào.</p>
+    <p>Tra từ HSK 1–3. Xem pinyin, nghĩa Việt, Hán-Việt từng chữ, nghĩa từng chữ, và các từ dễ nhầm.</p>
   </article>
   <article class="card">
-    <p class="card-label">Học theo bài</p>
-    <h2><a href="{{ "/bai-hoc/" | relURL }}">Bài học</a></h2>
-    <p>Câu cơ bản, ngữ pháp đầu tiên và mẹo dùng Hán-Việt để nhớ từ.</p>
+    <p class="card-label">Bài học</p>
+    <h2><a href="{{ "/bai-hoc/" | relURL }}">Mẫu câu &amp; ngữ pháp</a></h2>
+    <p>Câu cơ bản, ngữ pháp đầu tiên và mẹo dùng Hán-Việt để đoán nghĩa từ.</p>
   </article>
   <article class="card">
-    <p class="card-label">Đọc để nhớ từ</p>
+    <p class="card-label">Luyện đọc</p>
     <h2><a href="{{ "/doc/" | relURL }}">Đọc &amp; hội thoại</a></h2>
-    <p>Đọc đoạn hội thoại và truyện ngắn. Thấy từ vựng xuất hiện trong ngữ cảnh thật.</p>
+    <p>Đọc hội thoại và truyện ngắn. Chạm vào từ để xem pinyin và nghĩa.</p>
   </article>
+</section>
+
+<section class="home-note">
+  <p><strong>Ba phần bổ trợ nhau:</strong> tra từ ở <a href="{{ "/han-viet/" | relURL }}">Hán-Việt</a>, học cách dùng ở <a href="{{ "/bai-hoc/" | relURL }}">Bài học</a>, rồi đọc trong ngữ cảnh ở <a href="{{ "/doc/" | relURL }}">Đọc</a>.</p>
 </section>
 {{ end }}

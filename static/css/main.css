@@ -627,3 +627,7 @@ a {
   .reading-block { font-size: 1.05rem; line-height: 2; }
   .ruby-tip { max-width: 12rem; font-size: 0.82rem; }
 }
+
+.home-note { margin-top: 1.5rem; padding: 1rem 1.1rem; background: #fbf7f1; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); }
+.home-note a { color: var(--accent); }
+.home-note strong { color: var(--ink); }
