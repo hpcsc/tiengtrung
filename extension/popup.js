@@ -102,6 +102,13 @@
       return;
     }
 
+    const stats = document.getElementById("dict-stats");
+    if (stats) {
+      const words = Object.keys(dict.words || {}).length;
+      const chars = Object.keys(dict.chars || {}).length;
+      stats.textContent = `${words.toLocaleString("vi-VN")} từ · ${chars.toLocaleString("vi-VN")} chữ`;
+    }
+
     input.addEventListener("input", () => render(input.value.trim()));
     input.focus();
 
