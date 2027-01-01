@@ -21,7 +21,14 @@ tasks:
     cmds:
       - python3 scripts/check_words.py
 
+  extension:
+    desc: Build the browser-extension zip
+    cmds:
+      - python3 scripts/build_extension_dict.py
+      - mkdir -p dist
+      - cd extension && zip -r ../dist/tiengtrung-hanviet-popup.zip manifest.json content.js content.css dict.json README.md
+
   clean:
     desc: Remove generated files
     cmds:
-      - rm -rf public resources/_gen .hugo_build.lock
+      - rm -rf public resources/_gen .hugo_build.lock dist
