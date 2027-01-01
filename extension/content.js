@@ -171,6 +171,56 @@
     for (const n of nodes) annotateTextNode(n);
   }
 
+  let enabled = true;
+  let observer = null;
+
+  function startObserver() {
+    if (observer) return;
+    observer = new MutationObserver((mutations) => {
+      for (const m of mutations) {
+        for (const node of m.addedNodes) {
+          if (node.nodeType === Node.TEXT_NODE) {
+            annotateTextNode(node);
+          } else if (node.nodeType === Node.ELEMENT_NODE && !node.closest(".hz-tip")) {
+            if (CHINESE.test(node.textContent || "")) annotate(node);
+          }
+        }
+      }
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
+  function stopObserver() {
+    if (observer) {
+      observer.disconnect();
+      observer = null;
+    }
+  }
+
+  function clearAnnotations() {
+    document.querySelectorAll(".hz").forEach((el) => {
+      el.replaceWith(document.createTextNode(el.textContent));
+    });
+    hideTip();
+  }
+
+  function setEnabled(value) {
+    enabled = value;
+    if (enabled) {
+      annotate(document.body);
+      startObserver();
+    } else {
+      clearAnnotations();
+      stopObserver();
+    }
+  }
+
+  API.runtime.onMessage.addListener((message) => {
+    if (message && message.type === "toggle" && typeof message.enabled === "boolean") {
+      setEnabled(message.enabled);
+    }
+  });
+
   async function init() {
     if (!document.body) return;
     // Cheap check: skip pages with no Han characters at all.
@@ -184,21 +234,20 @@
       return;
     }
 
-    annotate(document.body);
+    // Respect the persisted on/off setting.
+    try {
+      const stored = await new Promise((resolve) =>
+        chrome.storage.local.get({ enabled: true }, resolve)
+      );
+      enabled = stored.enabled !== false;
+    } catch (err) {
+      enabled = true;
+    }
 
-    // Re-annotate any late-loaded Chinese content.
-    const observer = new MutationObserver((mutations) => {
-      for (const m of mutations) {
-        for (const node of m.addedNodes) {
-          if (node.nodeType === Node.TEXT_NODE) {
-            annotateTextNode(node);
-          } else if (node.nodeType === Node.ELEMENT_NODE && !node.closest(".hz-tip")) {
-            if (CHINESE.test(node.textContent || "")) annotate(node);
-          }
-        }
-      }
-    });
-    observer.observe(document.body, { childList: true, subtree: true });
+    if (enabled) {
+      annotate(document.body);
+      startObserver();
+    }
   }
 
   document.addEventListener(

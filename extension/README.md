@@ -29,6 +29,11 @@ python3 scripts/build_extension_dict.py
 
 rồi tải lại extension (bấm nút reload ở trang quản lý extension).
 
+## Popup (bấm vào biểu tượng)
+
+- **Tra nhanh:** gõ hoặc dán chữ Hán để xem pinyin, Hán-Việt và nghĩa.
+- **Bật/tắt chú thích** trên trang (lưu lại lựa chọn; tắt để ẩn gạch chấm).
+
 ## Cách hoạt động
 
 - Tìm các đoạn chữ Hán trên trang.

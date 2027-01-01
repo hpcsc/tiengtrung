@@ -9,12 +9,14 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
+  "permissions": ["storage"],
   "action": {
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png"
     },
-    "default_title": "Tiếng Trung — Hán-Việt"
+    "default_title": "Tiếng Trung — Hán-Việt",
+    "default_popup": "popup.html"
   },
   "browser_specific_settings": {
     "gecko": {

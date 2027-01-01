@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="popup-head">
+    <img src="icons/icon48.png" width="34" height="34" alt="">
+    <div>
+      <h1>Tiếng Trung · Hán-Việt</h1>
+      <p class="tag">Tra nghĩa, pinyin và Hán-Việt</p>
+    </div>
+  </header>
+
+  <input id="q" type="text" placeholder="Nhập hoặc dán chữ Hán…" autocomplete="off" spellcheck="false">
+  <div id="results" class="results" aria-live="polite"></div>
+
+  <footer class="toggle">
+    <label>
+      <input type="checkbox" id="toggle">
+      Chú thích chữ Hán trên trang
+    </label>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
