@@ -5,11 +5,18 @@
   const searchEl = document.getElementById('search');
   const levelEl = document.getElementById('level-filter');
   const topicEl = document.getElementById('topic-filter');
+  const valueEl = document.getElementById('value-filter');
   const countEl = document.getElementById('count');
 
   if (!listEl || !detailEl) return;
 
-  const state = { q: '', level: 'all', topic: 'all', selected: words[0] ? words[0].id : null };
+  const state = {
+    q: '',
+    level: 'all',
+    topic: 'all',
+    value: 'high',
+    selected: null
+  };
 
   function unique(values) {
     return [...new Set(values.filter(Boolean))];
@@ -39,6 +46,8 @@
   function matches(word) {
     if (state.level !== 'all' && word.level !== state.level) return false;
     if (state.topic !== 'all' && word.topic !== state.topic) return false;
+    if (state.value === 'high' && !word.high_value) return false;
+    if (state.value === 'false' && !word.false_friend) return false;
     if (!state.q) return true;
     const hay = [
       word.hanzi,
@@ -81,13 +90,17 @@
     filtered.forEach((word) => {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'word-item' + (word.id === state.selected ? ' active' : '');
+      btn.className =
+        'word-item' +
+        (word.id === state.selected ? ' active' : '') +
+        (word.false_friend ? ' is-false-friend' : '');
       btn.dataset.id = word.id;
+      const badge = word.false_friend ? '<span class="badge-false">dễ nhầm</span>' : '';
       btn.innerHTML = `
         <span class="word-hanzi">${escapeHtml(word.hanzi)}</span>
         <span class="word-pinyin">${escapeHtml(word.pinyin)}</span>
         <span class="word-vi">${escapeHtml(word.meaning_vi)}</span>
-        <span class="word-hv">${escapeHtml(word.han_viet)}</span>
+        <span class="word-hv">${escapeHtml(word.han_viet)} ${badge}</span>
       `;
       btn.addEventListener('click', () => {
         state.selected = word.id;
@@ -99,7 +112,8 @@
   }
 
   function renderDetail() {
-    const word = words.find((w) => w.id === state.selected) || words.filter(matches)[0];
+    const filtered = words.filter(matches);
+    const word = words.find((w) => w.id === state.selected) || filtered[0];
     if (!word) return;
 
     const chars = (word.chars || [])
@@ -113,8 +127,13 @@
       )
       .join('');
 
+    const badges = [];
+    if (word.high_value) badges.push('<span class="badge-good">gợi nhớ tốt</span>');
+    if (word.false_friend) badges.push('<span class="badge-false">dễ nhầm</span>');
+    const badgeHtml = badges.length ? `<div class="badges">${badges.join(' ')}</div>` : '';
+
     const note = word.note
-      ? `<div class="note"><span class="note-label">Lưu ý</span><p>${escapeHtml(word.note)}</p></div>`
+      ? `<div class="note ${word.false_friend ? 'note-false' : ''}"><span class="note-label">${word.false_friend ? 'Dễ nhầm' : 'Lưu ý'}</span><p>${escapeHtml(word.note)}</p></div>`
       : '';
 
     const example = word.example
@@ -133,6 +152,7 @@
         <h2 class="detail-hanzi">${escapeHtml(word.hanzi)}</h2>
         <p class="detail-pinyin">${escapeHtml(word.pinyin)}</p>
         <p class="detail-meaning">${escapeHtml(word.meaning_vi)}</p>
+        ${badgeHtml}
       </div>
 
       <div class="breakdown">
@@ -158,6 +178,11 @@
   });
   topicEl.addEventListener('change', (e) => {
     state.topic = e.target.value;
+    renderList();
+    renderDetail();
+  });
+  valueEl.addEventListener('change', (e) => {
+    state.value = e.target.value;
     renderList();
     renderDetail();
   });

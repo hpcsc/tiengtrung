@@ -488,3 +488,51 @@ a {
     text-align: left;
   }
 }
+
+/* badges and filter note */
+.toolbar-note {
+  margin: -6px 0 18px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  max-width: 900px;
+}
+
+.badges {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.badge-good,
+.badge-false {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+
+.badge-good {
+  color: #1f6a45;
+  background: #e8f3ec;
+  border: 1px solid #cfe4d8;
+}
+
+.badge-false {
+  color: #9a3412;
+  background: #fdeee8;
+  border: 1px solid #f3d7cd;
+}
+
+.word-item.is-false-friend .word-hanzi {
+  color: #7a2e22;
+}
+
+.note-false {
+  background: #fff4f1;
+  border-color: #f0d4cb;
+  color: #7a2e22;
+}
