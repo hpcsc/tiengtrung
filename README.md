@@ -6,7 +6,7 @@ The first focus is **Hán-Việt**: use Sino-Vietnamese readings as a memory aid
 
 ## What's included
 
-- **Hán-Việt word list** (`/han-viet/`): HSK 1–4 vocabulary with pinyin, Vietnamese meaning, per-character Hán-Việt reading, a per-character meaning gloss, and an example sentence.
+- **Hán-Việt word list** (`/han-viet/`): HSK 1–6 vocabulary with pinyin, Vietnamese meaning, per-character Hán-Việt reading, a per-character meaning gloss, and an example sentence.
 - **Filters**: by level, topic, and view (`Gợi nhớ Hán-Việt tốt` by default, full list, or only false friends).
 - **False-friend notes**: words where the Hán-Việt reading looks familiar but the meaning differs are marked `dễ nhầm` and explained.
 - **Lessons** (`/bai-hoc/`): basic sentences, starter grammar, and tips for using Hán-Việt.
