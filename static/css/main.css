@@ -372,9 +372,21 @@ a {
   color: var(--accent);
 }
 
+.char-gloss {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
 .breakdown-word {
   margin: 14px 0 0;
   color: var(--muted);
+}
+
+.breakdown-hint {
+  margin: 6px 0 0;
+  font-size: 0.86rem;
 }
 
 .breakdown-word .hv {

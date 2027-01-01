@@ -123,6 +123,7 @@
           <div class="char-hanzi">${escapeHtml(c.hanzi)}</div>
           <div class="char-pinyin">${escapeHtml(c.pinyin)}</div>
           <div class="char-hv">${escapeHtml(c.han_viet)}</div>
+          <div class="char-gloss">${escapeHtml(c.gloss || '')}</div>
         </div>`
       )
       .join('');
@@ -158,7 +159,8 @@
       <div class="breakdown">
         <p class="section-label">Tách chữ &amp; Hán-Việt</p>
         <div class="char-grid">${chars}</div>
-        <p class="breakdown-word"><span class="label">Từ ghép:</span> <span class="hv">${escapeHtml(word.han_viet)}</span></p>
+        <p class="breakdown-word"><span class="label">Đọc Hán-Việt:</span> <span class="hv">${escapeHtml(word.han_viet)}</span></p>
+        <p class="breakdown-hint muted">Mỗi chữ Hán có một âm Hán-Việt và một nghĩa. Ghép nghĩa các chữ lại để đoán nghĩa từ.</p>
       </div>
 
       ${example}

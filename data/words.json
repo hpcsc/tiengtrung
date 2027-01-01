@@ -13,7 +13,8 @@
       {
         "hanzi": "爱",
         "pinyin": "ài",
-        "han_viet": "ái"
+        "han_viet": "ái",
+        "gloss": "yêu"
       }
     ],
     "example": {
@@ -37,7 +38,8 @@
       {
         "hanzi": "八",
         "pinyin": "bā",
-        "han_viet": "bát"
+        "han_viet": "bát",
+        "gloss": "tám (8)"
       }
     ],
     "example": {
@@ -61,12 +63,14 @@
       {
         "hanzi": "爸",
         "pinyin": "bà",
-        "han_viet": "ba"
+        "han_viet": "ba",
+        "gloss": "bố"
       },
       {
         "hanzi": "爸",
         "pinyin": "ba",
-        "han_viet": "ba"
+        "han_viet": "ba",
+        "gloss": "bố"
       }
     ],
     "example": {
@@ -90,12 +94,14 @@
       {
         "hanzi": "杯",
         "pinyin": "bēi",
-        "han_viet": "bôi"
+        "han_viet": "bôi",
+        "gloss": "cốc"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -119,12 +125,14 @@
       {
         "hanzi": "北",
         "pinyin": "běi",
-        "han_viet": "bắc"
+        "han_viet": "bắc",
+        "gloss": "bắc"
       },
       {
         "hanzi": "京",
         "pinyin": "jīng",
-        "han_viet": "kinh"
+        "han_viet": "kinh",
+        "gloss": "kinh/đô"
       }
     ],
     "example": {
@@ -148,7 +156,8 @@
       {
         "hanzi": "本",
         "pinyin": "běn",
-        "han_viet": "bản"
+        "han_viet": "bản",
+        "gloss": "quyển (lượng từ cho sách)"
       }
     ],
     "example": {
@@ -172,7 +181,8 @@
       {
         "hanzi": "不",
         "pinyin": "bù",
-        "han_viet": "bất"
+        "han_viet": "bất",
+        "gloss": "không"
       }
     ],
     "example": {
@@ -196,17 +206,20 @@
       {
         "hanzi": "不",
         "pinyin": "bù",
-        "han_viet": "bất"
+        "han_viet": "bất",
+        "gloss": "không"
       },
       {
         "hanzi": "客",
         "pinyin": "kè",
-        "han_viet": "khách"
+        "han_viet": "khách",
+        "gloss": "khách"
       },
       {
         "hanzi": "气",
         "pinyin": "qi",
-        "han_viet": "khí"
+        "han_viet": "khí",
+        "gloss": "khí/tức"
       }
     ],
     "example": {
@@ -230,7 +243,8 @@
       {
         "hanzi": "菜",
         "pinyin": "cài",
-        "han_viet": "thái"
+        "han_viet": "thái",
+        "gloss": "món ăn"
       }
     ],
     "example": {
@@ -254,7 +268,8 @@
       {
         "hanzi": "茶",
         "pinyin": "chá",
-        "han_viet": "trà"
+        "han_viet": "trà",
+        "gloss": "trà"
       }
     ],
     "example": {
@@ -278,7 +293,8 @@
       {
         "hanzi": "吃",
         "pinyin": "chī",
-        "han_viet": "ngật"
+        "han_viet": "ngật",
+        "gloss": "ăn"
       }
     ],
     "example": {
@@ -302,17 +318,20 @@
       {
         "hanzi": "出",
         "pinyin": "chū",
-        "han_viet": "xuất"
+        "han_viet": "xuất",
+        "gloss": "ra"
       },
       {
         "hanzi": "租",
         "pinyin": "zū",
-        "han_viet": "tô"
+        "han_viet": "tô",
+        "gloss": "thuê"
       },
       {
         "hanzi": "车",
         "pinyin": "chē",
-        "han_viet": "xa"
+        "han_viet": "xa",
+        "gloss": "xe"
       }
     ],
     "example": {
@@ -320,7 +339,7 @@
       "pinyin": "Wǒmen zuò chūzūchē qù.",
       "vi": "Chúng tôi đi taxi."
     },
-    "note": "Hán-Việt \"xuất tô xa\" (xe cho thuê). Gợi nhớ theo nghĩa từng chữ."
+    "note": "Hán-Việt: xuất (ra/cho ra) + tô (thuê) + xa (xe) = xe cho thuê → taxi."
   },
   {
     "id": "hsk1-013",
@@ -336,17 +355,20 @@
       {
         "hanzi": "打",
         "pinyin": "dǎ",
-        "han_viet": "đả"
+        "han_viet": "đả",
+        "gloss": "đánh"
       },
       {
         "hanzi": "电",
         "pinyin": "diàn",
-        "han_viet": "điện"
+        "han_viet": "điện",
+        "gloss": "điện"
       },
       {
         "hanzi": "话",
         "pinyin": "huà",
-        "han_viet": "thoại"
+        "han_viet": "thoại",
+        "gloss": "lời nói/thoại"
       }
     ],
     "example": {
@@ -370,7 +392,8 @@
       {
         "hanzi": "大",
         "pinyin": "dà",
-        "han_viet": "đại"
+        "han_viet": "đại",
+        "gloss": "to"
       }
     ],
     "example": {
@@ -394,7 +417,8 @@
       {
         "hanzi": "的",
         "pinyin": "de",
-        "han_viet": "đích"
+        "han_viet": "đích",
+        "gloss": "của (trợ từ)"
       }
     ],
     "example": {
@@ -418,7 +442,8 @@
       {
         "hanzi": "点",
         "pinyin": "diǎn",
-        "han_viet": "điểm"
+        "han_viet": "điểm",
+        "gloss": "giờ"
       }
     ],
     "example": {
@@ -442,12 +467,14 @@
       {
         "hanzi": "电",
         "pinyin": "diàn",
-        "han_viet": "điện"
+        "han_viet": "điện",
+        "gloss": "điện"
       },
       {
         "hanzi": "脑",
         "pinyin": "nǎo",
-        "han_viet": "não"
+        "han_viet": "não",
+        "gloss": "não"
       }
     ],
     "example": {
@@ -455,7 +482,7 @@
       "pinyin": "Wǒ yǒu yì tái diànnǎo.",
       "vi": "Tôi có một chiếc máy tính."
     },
-    "note": "Hán-Việt \"điện não\" (bộ não điện)."
+    "note": "Hán-Việt: điện (điện) + não (não) = bộ não điện → máy tính."
   },
   {
     "id": "hsk1-018",
@@ -471,12 +498,14 @@
       {
         "hanzi": "电",
         "pinyin": "diàn",
-        "han_viet": "điện"
+        "han_viet": "điện",
+        "gloss": "điện"
       },
       {
         "hanzi": "视",
         "pinyin": "shì",
-        "han_viet": "thị"
+        "han_viet": "thị",
+        "gloss": "nhìn"
       }
     ],
     "example": {
@@ -484,7 +513,7 @@
       "pinyin": "Wǒ zài kàn diànshì.",
       "vi": "Tôi đang xem ti vi."
     },
-    "note": "Hán-Việt \"điện thị\" (nhìn bằng điện)."
+    "note": "Hán-Việt: điện (điện) + thị (nhìn) = nhìn bằng điện → ti vi."
   },
   {
     "id": "hsk1-019",
@@ -500,12 +529,14 @@
       {
         "hanzi": "电",
         "pinyin": "diàn",
-        "han_viet": "điện"
+        "han_viet": "điện",
+        "gloss": "điện"
       },
       {
         "hanzi": "影",
         "pinyin": "yǐng",
-        "han_viet": "ảnh"
+        "han_viet": "ảnh",
+        "gloss": "ảnh/bóng"
       }
     ],
     "example": {
@@ -513,7 +544,7 @@
       "pinyin": "Wǒmen qù kàn diànyǐng ba.",
       "vi": "Chúng ta đi xem phim đi."
     },
-    "note": "Hán-Việt \"điện ảnh\" — gần với tiếng Việt \"điện ảnh\"."
+    "note": "Hán-Việt: điện (điện) + ảnh (bóng/ảnh) = ảnh điện → phim. Tiếng Việt cũng dùng \"điện ảnh\"."
   },
   {
     "id": "hsk1-020",
@@ -529,12 +560,14 @@
       {
         "hanzi": "东",
         "pinyin": "dōng",
-        "han_viet": "đông"
+        "han_viet": "đông",
+        "gloss": "phía đông"
       },
       {
         "hanzi": "西",
         "pinyin": "xi",
-        "han_viet": "tây"
+        "han_viet": "tây",
+        "gloss": "phía tây"
       }
     ],
     "example": {
@@ -558,7 +591,8 @@
       {
         "hanzi": "都",
         "pinyin": "dōu",
-        "han_viet": "đô"
+        "han_viet": "đô",
+        "gloss": "đều"
       }
     ],
     "example": {
@@ -582,7 +616,8 @@
       {
         "hanzi": "读",
         "pinyin": "dú",
-        "han_viet": "độc"
+        "han_viet": "độc",
+        "gloss": "đọc"
       }
     ],
     "example": {
@@ -606,17 +641,20 @@
       {
         "hanzi": "对",
         "pinyin": "duì",
-        "han_viet": "đối"
+        "han_viet": "đối",
+        "gloss": "đúng"
       },
       {
         "hanzi": "不",
         "pinyin": "bu",
-        "han_viet": "bất"
+        "han_viet": "bất",
+        "gloss": "không"
       },
       {
         "hanzi": "起",
         "pinyin": "qǐ",
-        "han_viet": "khởi"
+        "han_viet": "khởi",
+        "gloss": "lên/khởi"
       }
     ],
     "example": {
@@ -640,7 +678,8 @@
       {
         "hanzi": "多",
         "pinyin": "duō",
-        "han_viet": "đa"
+        "han_viet": "đa",
+        "gloss": "nhiều"
       }
     ],
     "example": {
@@ -664,12 +703,14 @@
       {
         "hanzi": "多",
         "pinyin": "duō",
-        "han_viet": "đa"
+        "han_viet": "đa",
+        "gloss": "nhiều"
       },
       {
         "hanzi": "少",
         "pinyin": "shao",
-        "han_viet": "thiểu"
+        "han_viet": "thiểu",
+        "gloss": "ít"
       }
     ],
     "example": {
@@ -693,12 +734,14 @@
       {
         "hanzi": "儿",
         "pinyin": "ér",
-        "han_viet": "nhi"
+        "han_viet": "nhi",
+        "gloss": "nhi/con (hậu tố)"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -722,7 +765,8 @@
       {
         "hanzi": "二",
         "pinyin": "èr",
-        "han_viet": "nhị"
+        "han_viet": "nhị",
+        "gloss": "hai (2)"
       }
     ],
     "example": {
@@ -746,12 +790,14 @@
       {
         "hanzi": "饭",
         "pinyin": "fàn",
-        "han_viet": "phạn"
+        "han_viet": "phạn",
+        "gloss": "cơm"
       },
       {
         "hanzi": "店",
         "pinyin": "diàn",
-        "han_viet": "điếm"
+        "han_viet": "điếm",
+        "gloss": "cửa hàng/điếm"
       }
     ],
     "example": {
@@ -775,12 +821,14 @@
       {
         "hanzi": "飞",
         "pinyin": "fēi",
-        "han_viet": "phi"
+        "han_viet": "phi",
+        "gloss": "bay"
       },
       {
         "hanzi": "机",
         "pinyin": "jī",
-        "han_viet": "cơ"
+        "han_viet": "cơ",
+        "gloss": "máy"
       }
     ],
     "example": {
@@ -788,7 +836,7 @@
       "pinyin": "Wǒ zuò fēijī qù Běijīng.",
       "vi": "Tôi đi Bắc Kinh bằng máy bay."
     },
-    "note": "Hán-Việt \"phi cơ\". Tiếng Việt cũng có từ \"phi cơ\" (máy bay)."
+    "note": "Hán-Việt: phi (bay) + cơ (máy) = máy bay. Tiếng Việt cũng dùng \"phi cơ\"."
   },
   {
     "id": "hsk1-030",
@@ -804,12 +852,14 @@
       {
         "hanzi": "分",
         "pinyin": "fēn",
-        "han_viet": "phân"
+        "han_viet": "phân",
+        "gloss": "phút"
       },
       {
         "hanzi": "钟",
         "pinyin": "zhōng",
-        "han_viet": "chung"
+        "han_viet": "chung",
+        "gloss": "đồng hồ/chuông"
       }
     ],
     "example": {
@@ -833,12 +883,14 @@
       {
         "hanzi": "高",
         "pinyin": "gāo",
-        "han_viet": "cao"
+        "han_viet": "cao",
+        "gloss": "cao"
       },
       {
         "hanzi": "兴",
         "pinyin": "xìng",
-        "han_viet": "hưng"
+        "han_viet": "hưng",
+        "gloss": "hứng/vui"
       }
     ],
     "example": {
@@ -862,7 +914,8 @@
       {
         "hanzi": "个",
         "pinyin": "gè",
-        "han_viet": "cá"
+        "han_viet": "cá",
+        "gloss": "cái (lượng từ chung)"
       }
     ],
     "example": {
@@ -886,12 +939,14 @@
       {
         "hanzi": "工",
         "pinyin": "gōng",
-        "han_viet": "công"
+        "han_viet": "công",
+        "gloss": "công/làm việc"
       },
       {
         "hanzi": "作",
         "pinyin": "zuò",
-        "han_viet": "tác"
+        "han_viet": "tác",
+        "gloss": "làm"
       }
     ],
     "example": {
@@ -915,7 +970,8 @@
       {
         "hanzi": "狗",
         "pinyin": "gǒu",
-        "han_viet": "cẩu"
+        "han_viet": "cẩu",
+        "gloss": "chó"
       }
     ],
     "example": {
@@ -939,12 +995,14 @@
       {
         "hanzi": "汉",
         "pinyin": "hàn",
-        "han_viet": "Hán"
+        "han_viet": "Hán",
+        "gloss": "Hán/Trung"
       },
       {
         "hanzi": "语",
         "pinyin": "yǔ",
-        "han_viet": "ngữ"
+        "han_viet": "ngữ",
+        "gloss": "ngữ/lời nói"
       }
     ],
     "example": {
@@ -968,7 +1026,8 @@
       {
         "hanzi": "好",
         "pinyin": "hǎo",
-        "han_viet": "hảo"
+        "han_viet": "hảo",
+        "gloss": "tốt"
       }
     ],
     "example": {
@@ -992,7 +1051,8 @@
       {
         "hanzi": "号",
         "pinyin": "hào",
-        "han_viet": "hiệu"
+        "han_viet": "hiệu",
+        "gloss": "số"
       }
     ],
     "example": {
@@ -1016,7 +1076,8 @@
       {
         "hanzi": "喝",
         "pinyin": "hē",
-        "han_viet": "hát"
+        "han_viet": "hát",
+        "gloss": "uống"
       }
     ],
     "example": {
@@ -1040,7 +1101,8 @@
       {
         "hanzi": "和",
         "pinyin": "hé",
-        "han_viet": "hoà"
+        "han_viet": "hoà",
+        "gloss": "và"
       }
     ],
     "example": {
@@ -1064,7 +1126,8 @@
       {
         "hanzi": "很",
         "pinyin": "hěn",
-        "han_viet": "ngận"
+        "han_viet": "ngận",
+        "gloss": "rất"
       }
     ],
     "example": {
@@ -1088,12 +1151,14 @@
       {
         "hanzi": "后",
         "pinyin": "hòu",
-        "han_viet": "hậu"
+        "han_viet": "hậu",
+        "gloss": "sau"
       },
       {
         "hanzi": "面",
         "pinyin": "miàn",
-        "han_viet": "diện"
+        "han_viet": "diện",
+        "gloss": "mì/mặt"
       }
     ],
     "example": {
@@ -1117,7 +1182,8 @@
       {
         "hanzi": "回",
         "pinyin": "huí",
-        "han_viet": "hồi"
+        "han_viet": "hồi",
+        "gloss": "về"
       }
     ],
     "example": {
@@ -1141,7 +1207,8 @@
       {
         "hanzi": "会",
         "pinyin": "huì",
-        "han_viet": "hội"
+        "han_viet": "hội",
+        "gloss": "biết"
       }
     ],
     "example": {
@@ -1165,7 +1232,8 @@
       {
         "hanzi": "几",
         "pinyin": "jǐ",
-        "han_viet": "kỉ"
+        "han_viet": "kỉ",
+        "gloss": "mấy"
       }
     ],
     "example": {
@@ -1189,7 +1257,8 @@
       {
         "hanzi": "家",
         "pinyin": "jiā",
-        "han_viet": "gia"
+        "han_viet": "gia",
+        "gloss": "nhà"
       }
     ],
     "example": {
@@ -1213,7 +1282,8 @@
       {
         "hanzi": "叫",
         "pinyin": "jiào",
-        "han_viet": "khiếu"
+        "han_viet": "khiếu",
+        "gloss": "tên là"
       }
     ],
     "example": {
@@ -1237,12 +1307,14 @@
       {
         "hanzi": "今",
         "pinyin": "jīn",
-        "han_viet": "kim"
+        "han_viet": "kim",
+        "gloss": "nay/kim"
       },
       {
         "hanzi": "天",
         "pinyin": "tiān",
-        "han_viet": "thiên"
+        "han_viet": "thiên",
+        "gloss": "trời/ngày"
       }
     ],
     "example": {
@@ -1266,7 +1338,8 @@
       {
         "hanzi": "九",
         "pinyin": "jiǔ",
-        "han_viet": "cửu"
+        "han_viet": "cửu",
+        "gloss": "chín (9)"
       }
     ],
     "example": {
@@ -1290,7 +1363,8 @@
       {
         "hanzi": "开",
         "pinyin": "kāi",
-        "han_viet": "khai"
+        "han_viet": "khai",
+        "gloss": "mở"
       }
     ],
     "example": {
@@ -1314,7 +1388,8 @@
       {
         "hanzi": "看",
         "pinyin": "kàn",
-        "han_viet": "khán"
+        "han_viet": "khán",
+        "gloss": "nhìn"
       }
     ],
     "example": {
@@ -1338,12 +1413,14 @@
       {
         "hanzi": "看",
         "pinyin": "kàn",
-        "han_viet": "khán"
+        "han_viet": "khán",
+        "gloss": "nhìn"
       },
       {
         "hanzi": "见",
         "pinyin": "jiàn",
-        "han_viet": "kiến"
+        "han_viet": "kiến",
+        "gloss": "thấy/kiến"
       }
     ],
     "example": {
@@ -1367,7 +1444,8 @@
       {
         "hanzi": "块",
         "pinyin": "kuài",
-        "han_viet": "khối"
+        "han_viet": "khối",
+        "gloss": "đồng (tiền)"
       }
     ],
     "example": {
@@ -1391,7 +1469,8 @@
       {
         "hanzi": "来",
         "pinyin": "lái",
-        "han_viet": "lai"
+        "han_viet": "lai",
+        "gloss": "đến"
       }
     ],
     "example": {
@@ -1415,12 +1494,14 @@
       {
         "hanzi": "老",
         "pinyin": "lǎo",
-        "han_viet": "lão"
+        "han_viet": "lão",
+        "gloss": "già"
       },
       {
         "hanzi": "师",
         "pinyin": "shī",
-        "han_viet": "sư"
+        "han_viet": "sư",
+        "gloss": "thầy"
       }
     ],
     "example": {
@@ -1444,7 +1525,8 @@
       {
         "hanzi": "了",
         "pinyin": "le",
-        "han_viet": "liễu"
+        "han_viet": "liễu",
+        "gloss": "đã"
       }
     ],
     "example": {
@@ -1468,7 +1550,8 @@
       {
         "hanzi": "冷",
         "pinyin": "lěng",
-        "han_viet": "lãnh"
+        "han_viet": "lãnh",
+        "gloss": "lạnh"
       }
     ],
     "example": {
@@ -1492,7 +1575,8 @@
       {
         "hanzi": "里",
         "pinyin": "lǐ",
-        "han_viet": "lí"
+        "han_viet": "lí",
+        "gloss": "trong"
       }
     ],
     "example": {
@@ -1516,7 +1600,8 @@
       {
         "hanzi": "六",
         "pinyin": "liù",
-        "han_viet": "lục"
+        "han_viet": "lục",
+        "gloss": "sáu (6)"
       }
     ],
     "example": {
@@ -1540,12 +1625,14 @@
       {
         "hanzi": "妈",
         "pinyin": "mā",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "mẹ"
       },
       {
         "hanzi": "妈",
         "pinyin": "ma",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "mẹ"
       }
     ],
     "example": {
@@ -1569,7 +1656,8 @@
       {
         "hanzi": "吗",
         "pinyin": "ma",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "(trợ từ hỏi)"
       }
     ],
     "example": {
@@ -1593,7 +1681,8 @@
       {
         "hanzi": "买",
         "pinyin": "mǎi",
-        "han_viet": "mãi"
+        "han_viet": "mãi",
+        "gloss": "mua"
       }
     ],
     "example": {
@@ -1617,7 +1706,8 @@
       {
         "hanzi": "猫",
         "pinyin": "māo",
-        "han_viet": "miêu"
+        "han_viet": "miêu",
+        "gloss": "mèo"
       }
     ],
     "example": {
@@ -1641,17 +1731,20 @@
       {
         "hanzi": "没",
         "pinyin": "méi",
-        "han_viet": "một"
+        "han_viet": "một",
+        "gloss": "không/muộn"
       },
       {
         "hanzi": "关",
         "pinyin": "guān",
-        "han_viet": "quan"
+        "han_viet": "quan",
+        "gloss": "đóng"
       },
       {
         "hanzi": "系",
         "pinyin": "xi",
-        "han_viet": "hệ"
+        "han_viet": "hệ",
+        "gloss": "hệ/thức"
       }
     ],
     "example": {
@@ -1675,12 +1768,14 @@
       {
         "hanzi": "没",
         "pinyin": "méi",
-        "han_viet": "một"
+        "han_viet": "một",
+        "gloss": "không/muộn"
       },
       {
         "hanzi": "有",
         "pinyin": "yǒu",
-        "han_viet": "hữu"
+        "han_viet": "hữu",
+        "gloss": "có"
       }
     ],
     "example": {
@@ -1704,12 +1799,14 @@
       {
         "hanzi": "米",
         "pinyin": "mǐ",
-        "han_viet": "mễ"
+        "han_viet": "mễ",
+        "gloss": "gạo"
       },
       {
         "hanzi": "饭",
         "pinyin": "fàn",
-        "han_viet": "phạn"
+        "han_viet": "phạn",
+        "gloss": "cơm"
       }
     ],
     "example": {
@@ -1733,12 +1830,14 @@
       {
         "hanzi": "名",
         "pinyin": "míng",
-        "han_viet": "danh"
+        "han_viet": "danh",
+        "gloss": "tên/danh"
       },
       {
         "hanzi": "字",
         "pinyin": "zi",
-        "han_viet": "tự"
+        "han_viet": "tự",
+        "gloss": "chữ"
       }
     ],
     "example": {
@@ -1762,12 +1861,14 @@
       {
         "hanzi": "明",
         "pinyin": "míng",
-        "han_viet": "minh"
+        "han_viet": "minh",
+        "gloss": "rõ/sáng"
       },
       {
         "hanzi": "天",
         "pinyin": "tiān",
-        "han_viet": "thiên"
+        "han_viet": "thiên",
+        "gloss": "trời/ngày"
       }
     ],
     "example": {
@@ -1791,7 +1892,8 @@
       {
         "hanzi": "哪",
         "pinyin": "nǎ",
-        "han_viet": "na"
+        "han_viet": "na",
+        "gloss": "nào"
       }
     ],
     "example": {
@@ -1815,12 +1917,14 @@
       {
         "hanzi": "哪",
         "pinyin": "nǎ",
-        "han_viet": "na"
+        "han_viet": "na",
+        "gloss": "nào"
       },
       {
         "hanzi": "儿",
         "pinyin": "r",
-        "han_viet": "nhi"
+        "han_viet": "nhi",
+        "gloss": "nhi/con (hậu tố)"
       }
     ],
     "example": {
@@ -1844,7 +1948,8 @@
       {
         "hanzi": "那",
         "pinyin": "nà",
-        "han_viet": "na"
+        "han_viet": "na",
+        "gloss": "kia"
       }
     ],
     "example": {
@@ -1868,7 +1973,8 @@
       {
         "hanzi": "呢",
         "pinyin": "ne",
-        "han_viet": "ni"
+        "han_viet": "ni",
+        "gloss": "(trợ từ hỏi)"
       }
     ],
     "example": {
@@ -1892,7 +1998,8 @@
       {
         "hanzi": "能",
         "pinyin": "néng",
-        "han_viet": "năng"
+        "han_viet": "năng",
+        "gloss": "có thể"
       }
     ],
     "example": {
@@ -1916,7 +2023,8 @@
       {
         "hanzi": "你",
         "pinyin": "nǐ",
-        "han_viet": "nhĩ"
+        "han_viet": "nhĩ",
+        "gloss": "bạn"
       }
     ],
     "example": {
@@ -1940,7 +2048,8 @@
       {
         "hanzi": "年",
         "pinyin": "nián",
-        "han_viet": "niên"
+        "han_viet": "niên",
+        "gloss": "năm"
       }
     ],
     "example": {
@@ -1964,12 +2073,14 @@
       {
         "hanzi": "女",
         "pinyin": "nǚ",
-        "han_viet": "nữ"
+        "han_viet": "nữ",
+        "gloss": "nữ"
       },
       {
         "hanzi": "儿",
         "pinyin": "ér",
-        "han_viet": "nhi"
+        "han_viet": "nhi",
+        "gloss": "nhi/con (hậu tố)"
       }
     ],
     "example": {
@@ -1993,12 +2104,14 @@
       {
         "hanzi": "朋",
         "pinyin": "péng",
-        "han_viet": "bằng"
+        "han_viet": "bằng",
+        "gloss": "bằng/bạn"
       },
       {
         "hanzi": "友",
         "pinyin": "you",
-        "han_viet": "hữu"
+        "han_viet": "hữu",
+        "gloss": "bạn/hữu"
       }
     ],
     "example": {
@@ -2022,12 +2135,14 @@
       {
         "hanzi": "漂",
         "pinyin": "piào",
-        "han_viet": "phiêu"
+        "han_viet": "phiêu",
+        "gloss": "trôi/đẹp (phiêu)"
       },
       {
         "hanzi": "亮",
         "pinyin": "liang",
-        "han_viet": "lượng"
+        "han_viet": "lượng",
+        "gloss": "trăng/sáng"
       }
     ],
     "example": {
@@ -2051,12 +2166,14 @@
       {
         "hanzi": "苹",
         "pinyin": "píng",
-        "han_viet": "bình"
+        "han_viet": "bình",
+        "gloss": "táo (tên)"
       },
       {
         "hanzi": "果",
         "pinyin": "guǒ",
-        "han_viet": "quả"
+        "han_viet": "quả",
+        "gloss": "quả/kết quả"
       }
     ],
     "example": {
@@ -2080,7 +2197,8 @@
       {
         "hanzi": "七",
         "pinyin": "qī",
-        "han_viet": "thất"
+        "han_viet": "thất",
+        "gloss": "bảy (7)"
       }
     ],
     "example": {
@@ -2104,12 +2222,14 @@
       {
         "hanzi": "前",
         "pinyin": "qián",
-        "han_viet": "tiền"
+        "han_viet": "tiền",
+        "gloss": "trước"
       },
       {
         "hanzi": "面",
         "pinyin": "miàn",
-        "han_viet": "diện"
+        "han_viet": "diện",
+        "gloss": "mì/mặt"
       }
     ],
     "example": {
@@ -2133,7 +2253,8 @@
       {
         "hanzi": "钱",
         "pinyin": "qián",
-        "han_viet": "tiền"
+        "han_viet": "tiền",
+        "gloss": "tiền"
       }
     ],
     "example": {
@@ -2157,7 +2278,8 @@
       {
         "hanzi": "请",
         "pinyin": "qǐng",
-        "han_viet": "thỉnh"
+        "han_viet": "thỉnh",
+        "gloss": "mời"
       }
     ],
     "example": {
@@ -2181,7 +2303,8 @@
       {
         "hanzi": "去",
         "pinyin": "qù",
-        "han_viet": "khứ"
+        "han_viet": "khứ",
+        "gloss": "đi"
       }
     ],
     "example": {
@@ -2205,7 +2328,8 @@
       {
         "hanzi": "热",
         "pinyin": "rè",
-        "han_viet": "nhiệt"
+        "han_viet": "nhiệt",
+        "gloss": "nóng"
       }
     ],
     "example": {
@@ -2229,7 +2353,8 @@
       {
         "hanzi": "人",
         "pinyin": "rén",
-        "han_viet": "nhân"
+        "han_viet": "nhân",
+        "gloss": "người"
       }
     ],
     "example": {
@@ -2253,12 +2378,14 @@
       {
         "hanzi": "认",
         "pinyin": "rèn",
-        "han_viet": "nhận"
+        "han_viet": "nhận",
+        "gloss": "nhận/cho rằng"
       },
       {
         "hanzi": "识",
         "pinyin": "shi",
-        "han_viet": "thức"
+        "han_viet": "thức",
+        "gloss": "biết/nhận"
       }
     ],
     "example": {
@@ -2282,7 +2409,8 @@
       {
         "hanzi": "三",
         "pinyin": "sān",
-        "han_viet": "tam"
+        "han_viet": "tam",
+        "gloss": "ba (3)"
       }
     ],
     "example": {
@@ -2306,12 +2434,14 @@
       {
         "hanzi": "商",
         "pinyin": "shāng",
-        "han_viet": "thương"
+        "han_viet": "thương",
+        "gloss": "buôn/thương"
       },
       {
         "hanzi": "店",
         "pinyin": "diàn",
-        "han_viet": "điếm"
+        "han_viet": "điếm",
+        "gloss": "cửa hàng/điếm"
       }
     ],
     "example": {
@@ -2335,7 +2465,8 @@
       {
         "hanzi": "上",
         "pinyin": "shàng",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       }
     ],
     "example": {
@@ -2359,12 +2490,14 @@
       {
         "hanzi": "上",
         "pinyin": "shàng",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       },
       {
         "hanzi": "午",
         "pinyin": "wǔ",
-        "han_viet": "ngọ"
+        "han_viet": "ngọ",
+        "gloss": "ngọ/trưa"
       }
     ],
     "example": {
@@ -2388,7 +2521,8 @@
       {
         "hanzi": "少",
         "pinyin": "shǎo",
-        "han_viet": "thiểu"
+        "han_viet": "thiểu",
+        "gloss": "ít"
       }
     ],
     "example": {
@@ -2412,7 +2546,8 @@
       {
         "hanzi": "谁",
         "pinyin": "shéi",
-        "han_viet": "thùy"
+        "han_viet": "thùy",
+        "gloss": "ai"
       }
     ],
     "example": {
@@ -2436,12 +2571,14 @@
       {
         "hanzi": "什",
         "pinyin": "shén",
-        "han_viet": "thập"
+        "han_viet": "thập",
+        "gloss": "gì (thập)"
       },
       {
         "hanzi": "么",
         "pinyin": "me",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "(hư từ)"
       }
     ],
     "example": {
@@ -2465,7 +2602,8 @@
       {
         "hanzi": "十",
         "pinyin": "shí",
-        "han_viet": "thập"
+        "han_viet": "thập",
+        "gloss": "mười (10)"
       }
     ],
     "example": {
@@ -2489,12 +2627,14 @@
       {
         "hanzi": "时",
         "pinyin": "shí",
-        "han_viet": "thời"
+        "han_viet": "thời",
+        "gloss": "thời/giờ"
       },
       {
         "hanzi": "候",
         "pinyin": "hou",
-        "han_viet": "hậu"
+        "han_viet": "hậu",
+        "gloss": "lúc/hậu"
       }
     ],
     "example": {
@@ -2518,7 +2658,8 @@
       {
         "hanzi": "是",
         "pinyin": "shì",
-        "han_viet": "thị"
+        "han_viet": "thị",
+        "gloss": "là"
       }
     ],
     "example": {
@@ -2542,7 +2683,8 @@
       {
         "hanzi": "书",
         "pinyin": "shū",
-        "han_viet": "thư"
+        "han_viet": "thư",
+        "gloss": "sách"
       }
     ],
     "example": {
@@ -2566,7 +2708,8 @@
       {
         "hanzi": "水",
         "pinyin": "shuǐ",
-        "han_viet": "thủy"
+        "han_viet": "thủy",
+        "gloss": "nước"
       }
     ],
     "example": {
@@ -2590,12 +2733,14 @@
       {
         "hanzi": "水",
         "pinyin": "shuǐ",
-        "han_viet": "thủy"
+        "han_viet": "thủy",
+        "gloss": "nước"
       },
       {
         "hanzi": "果",
         "pinyin": "guǒ",
-        "han_viet": "quả"
+        "han_viet": "quả",
+        "gloss": "quả/kết quả"
       }
     ],
     "example": {
@@ -2619,12 +2764,14 @@
       {
         "hanzi": "睡",
         "pinyin": "shuì",
-        "han_viet": "thụy"
+        "han_viet": "thụy",
+        "gloss": "ngủ"
       },
       {
         "hanzi": "觉",
         "pinyin": "jiào",
-        "han_viet": "giác"
+        "han_viet": "giác",
+        "gloss": "giác/cảm thấy"
       }
     ],
     "example": {
@@ -2648,7 +2795,8 @@
       {
         "hanzi": "说",
         "pinyin": "shuō",
-        "han_viet": "thuyết"
+        "han_viet": "thuyết",
+        "gloss": "nói"
       }
     ],
     "example": {
@@ -2672,7 +2820,8 @@
       {
         "hanzi": "四",
         "pinyin": "sì",
-        "han_viet": "tứ"
+        "han_viet": "tứ",
+        "gloss": "bốn (4)"
       }
     ],
     "example": {
@@ -2696,7 +2845,8 @@
       {
         "hanzi": "岁",
         "pinyin": "suì",
-        "han_viet": "tuế"
+        "han_viet": "tuế",
+        "gloss": "tuổi"
       }
     ],
     "example": {
@@ -2720,7 +2870,8 @@
       {
         "hanzi": "他",
         "pinyin": "tā",
-        "han_viet": "tha"
+        "han_viet": "tha",
+        "gloss": "anh ấy"
       }
     ],
     "example": {
@@ -2744,7 +2895,8 @@
       {
         "hanzi": "她",
         "pinyin": "tā",
-        "han_viet": "tha"
+        "han_viet": "tha",
+        "gloss": "cô ấy"
       }
     ],
     "example": {
@@ -2768,7 +2920,8 @@
       {
         "hanzi": "太",
         "pinyin": "tài",
-        "han_viet": "thái"
+        "han_viet": "thái",
+        "gloss": "quá"
       }
     ],
     "example": {
@@ -2792,12 +2945,14 @@
       {
         "hanzi": "天",
         "pinyin": "tiān",
-        "han_viet": "thiên"
+        "han_viet": "thiên",
+        "gloss": "trời/ngày"
       },
       {
         "hanzi": "气",
         "pinyin": "qì",
-        "han_viet": "khí"
+        "han_viet": "khí",
+        "gloss": "khí/tức"
       }
     ],
     "example": {
@@ -2821,7 +2976,8 @@
       {
         "hanzi": "听",
         "pinyin": "tīng",
-        "han_viet": "thính"
+        "han_viet": "thính",
+        "gloss": "nghe"
       }
     ],
     "example": {
@@ -2845,12 +3001,14 @@
       {
         "hanzi": "同",
         "pinyin": "tóng",
-        "han_viet": "đồng"
+        "han_viet": "đồng",
+        "gloss": "cùng/đồng"
       },
       {
         "hanzi": "学",
         "pinyin": "xué",
-        "han_viet": "học"
+        "han_viet": "học",
+        "gloss": "học"
       }
     ],
     "example": {
@@ -2874,7 +3032,8 @@
       {
         "hanzi": "喂",
         "pinyin": "wèi",
-        "han_viet": "uy"
+        "han_viet": "uy",
+        "gloss": "alo (gọi điện)"
       }
     ],
     "example": {
@@ -2898,7 +3057,8 @@
       {
         "hanzi": "我",
         "pinyin": "wǒ",
-        "han_viet": "ngã"
+        "han_viet": "ngã",
+        "gloss": "tôi"
       }
     ],
     "example": {
@@ -2922,12 +3082,14 @@
       {
         "hanzi": "我",
         "pinyin": "wǒ",
-        "han_viet": "ngã"
+        "han_viet": "ngã",
+        "gloss": "tôi"
       },
       {
         "hanzi": "们",
         "pinyin": "men",
-        "han_viet": "môn"
+        "han_viet": "môn",
+        "gloss": "(số nhiều)"
       }
     ],
     "example": {
@@ -2951,7 +3113,8 @@
       {
         "hanzi": "五",
         "pinyin": "wǔ",
-        "han_viet": "ngũ"
+        "han_viet": "ngũ",
+        "gloss": "năm (5)"
       }
     ],
     "example": {
@@ -2975,12 +3138,14 @@
       {
         "hanzi": "喜",
         "pinyin": "xǐ",
-        "han_viet": "hỉ"
+        "han_viet": "hỉ",
+        "gloss": "vui/hỷ"
       },
       {
         "hanzi": "欢",
         "pinyin": "huan",
-        "han_viet": "hoan"
+        "han_viet": "hoan",
+        "gloss": "vui/hoan"
       }
     ],
     "example": {
@@ -3004,7 +3169,8 @@
       {
         "hanzi": "下",
         "pinyin": "xià",
-        "han_viet": "hạ"
+        "han_viet": "hạ",
+        "gloss": "dưới"
       }
     ],
     "example": {
@@ -3028,12 +3194,14 @@
       {
         "hanzi": "下",
         "pinyin": "xià",
-        "han_viet": "hạ"
+        "han_viet": "hạ",
+        "gloss": "dưới"
       },
       {
         "hanzi": "午",
         "pinyin": "wǔ",
-        "han_viet": "ngọ"
+        "han_viet": "ngọ",
+        "gloss": "ngọ/trưa"
       }
     ],
     "example": {
@@ -3057,12 +3225,14 @@
       {
         "hanzi": "下",
         "pinyin": "xià",
-        "han_viet": "hạ"
+        "han_viet": "hạ",
+        "gloss": "dưới"
       },
       {
         "hanzi": "雨",
         "pinyin": "yǔ",
-        "han_viet": "vũ"
+        "han_viet": "vũ",
+        "gloss": "mưa"
       }
     ],
     "example": {
@@ -3086,12 +3256,14 @@
       {
         "hanzi": "先",
         "pinyin": "xiān",
-        "han_viet": "tiên"
+        "han_viet": "tiên",
+        "gloss": "trước"
       },
       {
         "hanzi": "生",
         "pinyin": "sheng",
-        "han_viet": "sinh"
+        "han_viet": "sinh",
+        "gloss": "sinh/sống"
       }
     ],
     "example": {
@@ -3115,12 +3287,14 @@
       {
         "hanzi": "现",
         "pinyin": "xiàn",
-        "han_viet": "hiện"
+        "han_viet": "hiện",
+        "gloss": "hiện/bây giờ"
       },
       {
         "hanzi": "在",
         "pinyin": "zài",
-        "han_viet": "tại"
+        "han_viet": "tại",
+        "gloss": "ở"
       }
     ],
     "example": {
@@ -3144,7 +3318,8 @@
       {
         "hanzi": "想",
         "pinyin": "xiǎng",
-        "han_viet": "tưởng"
+        "han_viet": "tưởng",
+        "gloss": "muốn"
       }
     ],
     "example": {
@@ -3168,7 +3343,8 @@
       {
         "hanzi": "小",
         "pinyin": "xiǎo",
-        "han_viet": "tiểu"
+        "han_viet": "tiểu",
+        "gloss": "nhỏ"
       }
     ],
     "example": {
@@ -3192,12 +3368,14 @@
       {
         "hanzi": "小",
         "pinyin": "xiǎo",
-        "han_viet": "tiểu"
+        "han_viet": "tiểu",
+        "gloss": "nhỏ"
       },
       {
         "hanzi": "姐",
         "pinyin": "jiě",
-        "han_viet": "thư"
+        "han_viet": "thư",
+        "gloss": "chị"
       }
     ],
     "example": {
@@ -3221,7 +3399,8 @@
       {
         "hanzi": "些",
         "pinyin": "xiē",
-        "han_viet": "ta"
+        "han_viet": "ta",
+        "gloss": "một vài"
       }
     ],
     "example": {
@@ -3245,7 +3424,8 @@
       {
         "hanzi": "写",
         "pinyin": "xiě",
-        "han_viet": "tả"
+        "han_viet": "tả",
+        "gloss": "viết"
       }
     ],
     "example": {
@@ -3269,12 +3449,14 @@
       {
         "hanzi": "谢",
         "pinyin": "xiè",
-        "han_viet": "tạ"
+        "han_viet": "tạ",
+        "gloss": "cảm ơn/tạ"
       },
       {
         "hanzi": "谢",
         "pinyin": "xie",
-        "han_viet": "tạ"
+        "han_viet": "tạ",
+        "gloss": "cảm ơn/tạ"
       }
     ],
     "example": {
@@ -3298,12 +3480,14 @@
       {
         "hanzi": "星",
         "pinyin": "xīng",
-        "han_viet": "tinh"
+        "han_viet": "tinh",
+        "gloss": "sao/tinh"
       },
       {
         "hanzi": "期",
         "pinyin": "qī",
-        "han_viet": "kỳ"
+        "han_viet": "kỳ",
+        "gloss": "kỳ/hẹn"
       }
     ],
     "example": {
@@ -3327,12 +3511,14 @@
       {
         "hanzi": "学",
         "pinyin": "xué",
-        "han_viet": "học"
+        "han_viet": "học",
+        "gloss": "học"
       },
       {
         "hanzi": "生",
         "pinyin": "shēng",
-        "han_viet": "sinh"
+        "han_viet": "sinh",
+        "gloss": "sinh/sống"
       }
     ],
     "example": {
@@ -3356,12 +3542,14 @@
       {
         "hanzi": "学",
         "pinyin": "xué",
-        "han_viet": "học"
+        "han_viet": "học",
+        "gloss": "học"
       },
       {
         "hanzi": "习",
         "pinyin": "xí",
-        "han_viet": "tập"
+        "han_viet": "tập",
+        "gloss": "tập"
       }
     ],
     "example": {
@@ -3385,12 +3573,14 @@
       {
         "hanzi": "学",
         "pinyin": "xué",
-        "han_viet": "học"
+        "han_viet": "học",
+        "gloss": "học"
       },
       {
         "hanzi": "校",
         "pinyin": "xiào",
-        "han_viet": "hiệu"
+        "han_viet": "hiệu",
+        "gloss": "trường"
       }
     ],
     "example": {
@@ -3414,7 +3604,8 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       }
     ],
     "example": {
@@ -3438,17 +3629,20 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "点",
         "pinyin": "diǎn",
-        "han_viet": "điểm"
+        "han_viet": "điểm",
+        "gloss": "giờ"
       },
       {
         "hanzi": "儿",
         "pinyin": "er",
-        "han_viet": "nhi"
+        "han_viet": "nhi",
+        "gloss": "nhi/con (hậu tố)"
       }
     ],
     "example": {
@@ -3472,12 +3666,14 @@
       {
         "hanzi": "医",
         "pinyin": "yī",
-        "han_viet": "y"
+        "han_viet": "y",
+        "gloss": "y/thầy thuốc"
       },
       {
         "hanzi": "生",
         "pinyin": "shēng",
-        "han_viet": "sinh"
+        "han_viet": "sinh",
+        "gloss": "sinh/sống"
       }
     ],
     "example": {
@@ -3501,12 +3697,14 @@
       {
         "hanzi": "医",
         "pinyin": "yī",
-        "han_viet": "y"
+        "han_viet": "y",
+        "gloss": "y/thầy thuốc"
       },
       {
         "hanzi": "院",
         "pinyin": "yuàn",
-        "han_viet": "viện"
+        "han_viet": "viện",
+        "gloss": "viện"
       }
     ],
     "example": {
@@ -3530,12 +3728,14 @@
       {
         "hanzi": "衣",
         "pinyin": "yī",
-        "han_viet": "y"
+        "han_viet": "y",
+        "gloss": "áo/quần áo"
       },
       {
         "hanzi": "服",
         "pinyin": "fu",
-        "han_viet": "phục"
+        "han_viet": "phục",
+        "gloss": "phục vụ"
       }
     ],
     "example": {
@@ -3559,12 +3759,14 @@
       {
         "hanzi": "椅",
         "pinyin": "yǐ",
-        "han_viet": "ỷ"
+        "han_viet": "ỷ",
+        "gloss": "ghế"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -3588,7 +3790,8 @@
       {
         "hanzi": "有",
         "pinyin": "yǒu",
-        "han_viet": "hữu"
+        "han_viet": "hữu",
+        "gloss": "có"
       }
     ],
     "example": {
@@ -3612,7 +3815,8 @@
       {
         "hanzi": "月",
         "pinyin": "yuè",
-        "han_viet": "nguyệt"
+        "han_viet": "nguyệt",
+        "gloss": "tháng"
       }
     ],
     "example": {
@@ -3636,12 +3840,14 @@
       {
         "hanzi": "再",
         "pinyin": "zài",
-        "han_viet": "tái"
+        "han_viet": "tái",
+        "gloss": "lại"
       },
       {
         "hanzi": "见",
         "pinyin": "jiàn",
-        "han_viet": "kiến"
+        "han_viet": "kiến",
+        "gloss": "thấy/kiến"
       }
     ],
     "example": {
@@ -3665,7 +3871,8 @@
       {
         "hanzi": "在",
         "pinyin": "zài",
-        "han_viet": "tại"
+        "han_viet": "tại",
+        "gloss": "ở"
       }
     ],
     "example": {
@@ -3689,12 +3896,14 @@
       {
         "hanzi": "怎",
         "pinyin": "zěn",
-        "han_viet": "chẩm"
+        "han_viet": "chẩm",
+        "gloss": "thế nào"
       },
       {
         "hanzi": "么",
         "pinyin": "me",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "(hư từ)"
       }
     ],
     "example": {
@@ -3718,17 +3927,20 @@
       {
         "hanzi": "怎",
         "pinyin": "zěn",
-        "han_viet": "chẩm"
+        "han_viet": "chẩm",
+        "gloss": "thế nào"
       },
       {
         "hanzi": "么",
         "pinyin": "me",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "(hư từ)"
       },
       {
         "hanzi": "样",
         "pinyin": "yàng",
-        "han_viet": "dạng"
+        "han_viet": "dạng",
+        "gloss": "dạng/giống"
       }
     ],
     "example": {
@@ -3752,7 +3964,8 @@
       {
         "hanzi": "这",
         "pinyin": "zhè",
-        "han_viet": "giá"
+        "han_viet": "giá",
+        "gloss": "này"
       }
     ],
     "example": {
@@ -3776,12 +3989,14 @@
       {
         "hanzi": "中",
         "pinyin": "zhōng",
-        "han_viet": "trung"
+        "han_viet": "trung",
+        "gloss": "giữa/trung"
       },
       {
         "hanzi": "国",
         "pinyin": "guó",
-        "han_viet": "quốc"
+        "han_viet": "quốc",
+        "gloss": "nước/quốc"
       }
     ],
     "example": {
@@ -3805,12 +4020,14 @@
       {
         "hanzi": "中",
         "pinyin": "zhōng",
-        "han_viet": "trung"
+        "han_viet": "trung",
+        "gloss": "giữa/trung"
       },
       {
         "hanzi": "午",
         "pinyin": "wǔ",
-        "han_viet": "ngọ"
+        "han_viet": "ngọ",
+        "gloss": "ngọ/trưa"
       }
     ],
     "example": {
@@ -3834,7 +4051,8 @@
       {
         "hanzi": "住",
         "pinyin": "zhù",
-        "han_viet": "trú"
+        "han_viet": "trú",
+        "gloss": "ở"
       }
     ],
     "example": {
@@ -3858,12 +4076,14 @@
       {
         "hanzi": "桌",
         "pinyin": "zhuō",
-        "han_viet": "trác"
+        "han_viet": "trác",
+        "gloss": "bàn"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -3887,7 +4107,8 @@
       {
         "hanzi": "字",
         "pinyin": "zì",
-        "han_viet": "tự"
+        "han_viet": "tự",
+        "gloss": "chữ"
       }
     ],
     "example": {
@@ -3911,12 +4132,14 @@
       {
         "hanzi": "昨",
         "pinyin": "zuó",
-        "han_viet": "tạc"
+        "han_viet": "tạc",
+        "gloss": "hôm qua"
       },
       {
         "hanzi": "天",
         "pinyin": "tiān",
-        "han_viet": "thiên"
+        "han_viet": "thiên",
+        "gloss": "trời/ngày"
       }
     ],
     "example": {
@@ -3940,7 +4163,8 @@
       {
         "hanzi": "坐",
         "pinyin": "zuò",
-        "han_viet": "tọa"
+        "han_viet": "tọa",
+        "gloss": "ngồi"
       }
     ],
     "example": {
@@ -3964,7 +4188,8 @@
       {
         "hanzi": "做",
         "pinyin": "zuò",
-        "han_viet": "tố"
+        "han_viet": "tố",
+        "gloss": "làm"
       }
     ],
     "example": {
@@ -3988,7 +4213,8 @@
       {
         "hanzi": "吧",
         "pinyin": "ba",
-        "han_viet": "ba"
+        "han_viet": "ba",
+        "gloss": "nhé"
       }
     ],
     "example": {
@@ -4012,7 +4238,8 @@
       {
         "hanzi": "白",
         "pinyin": "bái",
-        "han_viet": "bạch"
+        "han_viet": "bạch",
+        "gloss": "trắng"
       }
     ],
     "example": {
@@ -4036,7 +4263,8 @@
       {
         "hanzi": "百",
         "pinyin": "bǎi",
-        "han_viet": "bách"
+        "han_viet": "bách",
+        "gloss": "trăm (100)"
       }
     ],
     "example": {
@@ -4060,12 +4288,14 @@
       {
         "hanzi": "帮",
         "pinyin": "bāng",
-        "han_viet": "bang"
+        "han_viet": "bang",
+        "gloss": "giúp/bang"
       },
       {
         "hanzi": "助",
         "pinyin": "zhù",
-        "han_viet": "trợ"
+        "han_viet": "trợ",
+        "gloss": "giúp"
       }
     ],
     "example": {
@@ -4089,12 +4319,14 @@
       {
         "hanzi": "报",
         "pinyin": "bào",
-        "han_viet": "báo"
+        "han_viet": "báo",
+        "gloss": "báo"
       },
       {
         "hanzi": "纸",
         "pinyin": "zhǐ",
-        "han_viet": "chỉ"
+        "han_viet": "chỉ",
+        "gloss": "giấy"
       }
     ],
     "example": {
@@ -4118,7 +4350,8 @@
       {
         "hanzi": "比",
         "pinyin": "bǐ",
-        "han_viet": "tỉ"
+        "han_viet": "tỉ",
+        "gloss": "so với"
       }
     ],
     "example": {
@@ -4142,7 +4375,8 @@
       {
         "hanzi": "别",
         "pinyin": "bié",
-        "han_viet": "biệt"
+        "han_viet": "biệt",
+        "gloss": "đừng"
       }
     ],
     "example": {
@@ -4166,12 +4400,14 @@
       {
         "hanzi": "宾",
         "pinyin": "bīn",
-        "han_viet": "tân"
+        "han_viet": "tân",
+        "gloss": "khách"
       },
       {
         "hanzi": "馆",
         "pinyin": "guǎn",
-        "han_viet": "quán"
+        "han_viet": "quán",
+        "gloss": "quán"
       }
     ],
     "example": {
@@ -4195,7 +4431,8 @@
       {
         "hanzi": "长",
         "pinyin": "cháng",
-        "han_viet": "trường"
+        "han_viet": "trường",
+        "gloss": "dài"
       }
     ],
     "example": {
@@ -4219,12 +4456,14 @@
       {
         "hanzi": "唱",
         "pinyin": "chàng",
-        "han_viet": "xướng"
+        "han_viet": "xướng",
+        "gloss": "hát"
       },
       {
         "hanzi": "歌",
         "pinyin": "gē",
-        "han_viet": "ca"
+        "han_viet": "ca",
+        "gloss": "ca/hát"
       }
     ],
     "example": {
@@ -4248,7 +4487,8 @@
       {
         "hanzi": "出",
         "pinyin": "chū",
-        "han_viet": "xuất"
+        "han_viet": "xuất",
+        "gloss": "ra"
       }
     ],
     "example": {
@@ -4272,7 +4512,8 @@
       {
         "hanzi": "穿",
         "pinyin": "chuān",
-        "han_viet": "xuyên"
+        "han_viet": "xuyên",
+        "gloss": "mặc"
       }
     ],
     "example": {
@@ -4296,7 +4537,8 @@
       {
         "hanzi": "次",
         "pinyin": "cì",
-        "han_viet": "thứ"
+        "han_viet": "thứ",
+        "gloss": "lần"
       }
     ],
     "example": {
@@ -4320,7 +4562,8 @@
       {
         "hanzi": "从",
         "pinyin": "cóng",
-        "han_viet": "tòng"
+        "han_viet": "tòng",
+        "gloss": "từ"
       }
     ],
     "example": {
@@ -4344,7 +4587,8 @@
       {
         "hanzi": "错",
         "pinyin": "cuò",
-        "han_viet": "thác"
+        "han_viet": "thác",
+        "gloss": "sai"
       }
     ],
     "example": {
@@ -4368,17 +4612,20 @@
       {
         "hanzi": "打",
         "pinyin": "dǎ",
-        "han_viet": "đả"
+        "han_viet": "đả",
+        "gloss": "đánh"
       },
       {
         "hanzi": "篮",
         "pinyin": "lán",
-        "han_viet": "lam"
+        "han_viet": "lam",
+        "gloss": "rổ/giỏ"
       },
       {
         "hanzi": "球",
         "pinyin": "qiú",
-        "han_viet": "cầu"
+        "han_viet": "cầu",
+        "gloss": "bóng"
       }
     ],
     "example": {
@@ -4402,12 +4649,14 @@
       {
         "hanzi": "大",
         "pinyin": "dà",
-        "han_viet": "đại"
+        "han_viet": "đại",
+        "gloss": "to"
       },
       {
         "hanzi": "家",
         "pinyin": "jiā",
-        "han_viet": "gia"
+        "han_viet": "gia",
+        "gloss": "nhà"
       }
     ],
     "example": {
@@ -4431,7 +4680,8 @@
       {
         "hanzi": "到",
         "pinyin": "dào",
-        "han_viet": "đáo"
+        "han_viet": "đáo",
+        "gloss": "đến"
       }
     ],
     "example": {
@@ -4455,7 +4705,8 @@
       {
         "hanzi": "得",
         "pinyin": "de",
-        "han_viet": "đắc"
+        "han_viet": "đắc",
+        "gloss": "(trợ từ mức độ)"
       }
     ],
     "example": {
@@ -4479,7 +4730,8 @@
       {
         "hanzi": "等",
         "pinyin": "děng",
-        "han_viet": "đẳng"
+        "han_viet": "đẳng",
+        "gloss": "đợi"
       }
     ],
     "example": {
@@ -4503,12 +4755,14 @@
       {
         "hanzi": "弟",
         "pinyin": "dì",
-        "han_viet": "đệ"
+        "han_viet": "đệ",
+        "gloss": "em trai"
       },
       {
         "hanzi": "弟",
         "pinyin": "di",
-        "han_viet": "đệ"
+        "han_viet": "đệ",
+        "gloss": "em trai"
       }
     ],
     "example": {
@@ -4532,12 +4786,14 @@
       {
         "hanzi": "第",
         "pinyin": "dì",
-        "han_viet": "đệ"
+        "han_viet": "đệ",
+        "gloss": "thứ (thứ tự)"
       },
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       }
     ],
     "example": {
@@ -4561,7 +4817,8 @@
       {
         "hanzi": "懂",
         "pinyin": "dǒng",
-        "han_viet": "đổng"
+        "han_viet": "đổng",
+        "gloss": "hiểu"
       }
     ],
     "example": {
@@ -4585,7 +4842,8 @@
       {
         "hanzi": "对",
         "pinyin": "duì",
-        "han_viet": "đối"
+        "han_viet": "đối",
+        "gloss": "đúng"
       }
     ],
     "example": {
@@ -4609,12 +4867,14 @@
       {
         "hanzi": "房",
         "pinyin": "fáng",
-        "han_viet": "phòng"
+        "han_viet": "phòng",
+        "gloss": "phòng/nhà"
       },
       {
         "hanzi": "间",
         "pinyin": "jiān",
-        "han_viet": "gian"
+        "han_viet": "gian",
+        "gloss": "gian/phòng"
       }
     ],
     "example": {
@@ -4638,12 +4898,14 @@
       {
         "hanzi": "非",
         "pinyin": "fēi",
-        "han_viet": "phi"
+        "han_viet": "phi",
+        "gloss": "phi/không"
       },
       {
         "hanzi": "常",
         "pinyin": "cháng",
-        "han_viet": "thường"
+        "han_viet": "thường",
+        "gloss": "thường"
       }
     ],
     "example": {
@@ -4667,17 +4929,20 @@
       {
         "hanzi": "服",
         "pinyin": "fú",
-        "han_viet": "phục"
+        "han_viet": "phục",
+        "gloss": "phục vụ"
       },
       {
         "hanzi": "务",
         "pinyin": "wù",
-        "han_viet": "vụ"
+        "han_viet": "vụ",
+        "gloss": "vụ/việc"
       },
       {
         "hanzi": "员",
         "pinyin": "yuán",
-        "han_viet": "viên"
+        "han_viet": "viên",
+        "gloss": "người"
       }
     ],
     "example": {
@@ -4701,7 +4966,8 @@
       {
         "hanzi": "高",
         "pinyin": "gāo",
-        "han_viet": "cao"
+        "han_viet": "cao",
+        "gloss": "cao"
       }
     ],
     "example": {
@@ -4725,12 +4991,14 @@
       {
         "hanzi": "告",
         "pinyin": "gào",
-        "han_viet": "cáo"
+        "han_viet": "cáo",
+        "gloss": "báo/nói"
       },
       {
         "hanzi": "诉",
         "pinyin": "su",
-        "han_viet": "tố"
+        "han_viet": "tố",
+        "gloss": "tố/kể"
       }
     ],
     "example": {
@@ -4754,12 +5022,14 @@
       {
         "hanzi": "哥",
         "pinyin": "gē",
-        "han_viet": "ca"
+        "han_viet": "ca",
+        "gloss": "anh"
       },
       {
         "hanzi": "哥",
         "pinyin": "ge",
-        "han_viet": "ca"
+        "han_viet": "ca",
+        "gloss": "anh"
       }
     ],
     "example": {
@@ -4783,7 +5053,8 @@
       {
         "hanzi": "给",
         "pinyin": "gěi",
-        "han_viet": "cấp"
+        "han_viet": "cấp",
+        "gloss": "cho"
       }
     ],
     "example": {
@@ -4807,22 +5078,26 @@
       {
         "hanzi": "公",
         "pinyin": "gōng",
-        "han_viet": "công"
+        "han_viet": "công",
+        "gloss": "công/chung"
       },
       {
         "hanzi": "共",
         "pinyin": "gòng",
-        "han_viet": "cộng"
+        "han_viet": "cộng",
+        "gloss": "cùng/cộng"
       },
       {
         "hanzi": "汽",
         "pinyin": "qì",
-        "han_viet": "khí"
+        "han_viet": "khí",
+        "gloss": "hơi/xe"
       },
       {
         "hanzi": "车",
         "pinyin": "chē",
-        "han_viet": "xa"
+        "han_viet": "xa",
+        "gloss": "xe"
       }
     ],
     "example": {
@@ -4830,7 +5105,7 @@
       "pinyin": "Wǒ zuò gōnggòng qìchē shàngbān.",
       "vi": "Tôi đi làm bằng xe buýt."
     },
-    "note": "Hán-Việt \"công cộng khí xa\" (xe hơi công cộng). Gợi nhớ theo nghĩa từng chữ."
+    "note": "Hán-Việt: công cộng (chung) + khí (hơi/khí) + xa (xe) = xe (chạy bằng) khí công cộng → xe buýt."
   },
   {
     "id": "hsk2-033",
@@ -4846,12 +5121,14 @@
       {
         "hanzi": "公",
         "pinyin": "gōng",
-        "han_viet": "công"
+        "han_viet": "công",
+        "gloss": "công/chung"
       },
       {
         "hanzi": "司",
         "pinyin": "sī",
-        "han_viet": "ti"
+        "han_viet": "ti",
+        "gloss": "ti/công ty"
       }
     ],
     "example": {
@@ -4859,7 +5136,7 @@
       "pinyin": "Tā zài yì jiā gōngsī gōngzuò.",
       "vi": "Anh ấy làm việc ở một công ty."
     },
-    "note": "Hán-Việt \"công ti\" — gần với tiếng Việt \"công ty\"."
+    "note": "Hán-Việt: công (chung) + ti (quản) = công ty. Tiếng Việt dùng \"công ty\"."
   },
   {
     "id": "hsk2-034",
@@ -4875,7 +5152,8 @@
       {
         "hanzi": "贵",
         "pinyin": "guì",
-        "han_viet": "quý"
+        "han_viet": "quý",
+        "gloss": "đắt"
       }
     ],
     "example": {
@@ -4899,7 +5177,8 @@
       {
         "hanzi": "过",
         "pinyin": "guo",
-        "han_viet": "quá"
+        "han_viet": "quá",
+        "gloss": "(trợ từ đã từng)"
       }
     ],
     "example": {
@@ -4923,7 +5202,8 @@
       {
         "hanzi": "还",
         "pinyin": "hái",
-        "han_viet": "hoàn"
+        "han_viet": "hoàn",
+        "gloss": "trả lại"
       }
     ],
     "example": {
@@ -4947,12 +5227,14 @@
       {
         "hanzi": "孩",
         "pinyin": "hái",
-        "han_viet": "hài"
+        "han_viet": "hài",
+        "gloss": "trẻ"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -4976,12 +5258,14 @@
       {
         "hanzi": "好",
         "pinyin": "hǎo",
-        "han_viet": "hảo"
+        "han_viet": "hảo",
+        "gloss": "tốt"
       },
       {
         "hanzi": "吃",
         "pinyin": "chī",
-        "han_viet": "ngật"
+        "han_viet": "ngật",
+        "gloss": "ăn"
       }
     ],
     "example": {
@@ -5005,7 +5289,8 @@
       {
         "hanzi": "黑",
         "pinyin": "hēi",
-        "han_viet": "hắc"
+        "han_viet": "hắc",
+        "gloss": "đen"
       }
     ],
     "example": {
@@ -5029,7 +5314,8 @@
       {
         "hanzi": "红",
         "pinyin": "hóng",
-        "han_viet": "hồng"
+        "han_viet": "hồng",
+        "gloss": "đỏ"
       }
     ],
     "example": {
@@ -5053,17 +5339,20 @@
       {
         "hanzi": "火",
         "pinyin": "huǒ",
-        "han_viet": "hoả"
+        "han_viet": "hoả",
+        "gloss": "lửa"
       },
       {
         "hanzi": "车",
         "pinyin": "chē",
-        "han_viet": "xa"
+        "han_viet": "xa",
+        "gloss": "xe"
       },
       {
         "hanzi": "站",
         "pinyin": "zhàn",
-        "han_viet": "trạm"
+        "han_viet": "trạm",
+        "gloss": "đứng"
       }
     ],
     "example": {
@@ -5071,7 +5360,7 @@
       "pinyin": "Huǒchēzhàn zài nàbiān.",
       "vi": "Ga tàu hỏa ở đằng kia."
     },
-    "note": "Hán-Việt \"hỏa xa trạm\" (trạm xe lửa). Gợi nhớ theo nghĩa từng chữ."
+    "note": "Hán-Việt: hoả (lửa) + xa (xe) + trạm (ga) = ga xe lửa."
   },
   {
     "id": "hsk2-042",
@@ -5087,12 +5376,14 @@
       {
         "hanzi": "机",
         "pinyin": "jī",
-        "han_viet": "cơ"
+        "han_viet": "cơ",
+        "gloss": "máy"
       },
       {
         "hanzi": "场",
         "pinyin": "chǎng",
-        "han_viet": "trường"
+        "han_viet": "trường",
+        "gloss": "sân/trường"
       }
     ],
     "example": {
@@ -5116,12 +5407,14 @@
       {
         "hanzi": "鸡",
         "pinyin": "jī",
-        "han_viet": "kê"
+        "han_viet": "kê",
+        "gloss": "gà"
       },
       {
         "hanzi": "蛋",
         "pinyin": "dàn",
-        "han_viet": "đản"
+        "han_viet": "đản",
+        "gloss": "trứng"
       }
     ],
     "example": {
@@ -5145,7 +5438,8 @@
       {
         "hanzi": "件",
         "pinyin": "jiàn",
-        "han_viet": "kiện"
+        "han_viet": "kiện",
+        "gloss": "cái"
       }
     ],
     "example": {
@@ -5169,12 +5463,14 @@
       {
         "hanzi": "教",
         "pinyin": "jiào",
-        "han_viet": "giáo"
+        "han_viet": "giáo",
+        "gloss": "dạy"
       },
       {
         "hanzi": "室",
         "pinyin": "shì",
-        "han_viet": "thất"
+        "han_viet": "thất",
+        "gloss": "phòng"
       }
     ],
     "example": {
@@ -5198,12 +5494,14 @@
       {
         "hanzi": "姐",
         "pinyin": "jiě",
-        "han_viet": "tỷ"
+        "han_viet": "tỷ",
+        "gloss": "chị"
       },
       {
         "hanzi": "姐",
         "pinyin": "jie",
-        "han_viet": "tỷ"
+        "han_viet": "tỷ",
+        "gloss": "chị"
       }
     ],
     "example": {
@@ -5227,12 +5525,14 @@
       {
         "hanzi": "介",
         "pinyin": "jiè",
-        "han_viet": "giới"
+        "han_viet": "giới",
+        "gloss": "giới"
       },
       {
         "hanzi": "绍",
         "pinyin": "shào",
-        "han_viet": "thiệu"
+        "han_viet": "thiệu",
+        "gloss": "giới thiệu"
       }
     ],
     "example": {
@@ -5256,7 +5556,8 @@
       {
         "hanzi": "进",
         "pinyin": "jìn",
-        "han_viet": "tiến"
+        "han_viet": "tiến",
+        "gloss": "vào"
       }
     ],
     "example": {
@@ -5280,7 +5581,8 @@
       {
         "hanzi": "近",
         "pinyin": "jìn",
-        "han_viet": "cận"
+        "han_viet": "cận",
+        "gloss": "gần"
       }
     ],
     "example": {
@@ -5304,7 +5606,8 @@
       {
         "hanzi": "就",
         "pinyin": "jiù",
-        "han_viet": "tựu"
+        "han_viet": "tựu",
+        "gloss": "liền"
       }
     ],
     "example": {
@@ -5328,12 +5631,14 @@
       {
         "hanzi": "觉",
         "pinyin": "jué",
-        "han_viet": "giác"
+        "han_viet": "giác",
+        "gloss": "giác/cảm thấy"
       },
       {
         "hanzi": "得",
         "pinyin": "de",
-        "han_viet": "đắc"
+        "han_viet": "đắc",
+        "gloss": "(trợ từ mức độ)"
       }
     ],
     "example": {
@@ -5357,12 +5662,14 @@
       {
         "hanzi": "咖",
         "pinyin": "kā",
-        "han_viet": "cà"
+        "han_viet": "cà",
+        "gloss": "cà (âm)"
       },
       {
         "hanzi": "啡",
         "pinyin": "fēi",
-        "han_viet": "phê"
+        "han_viet": "phê",
+        "gloss": "phê (âm)"
       }
     ],
     "example": {
@@ -5386,12 +5693,14 @@
       {
         "hanzi": "开",
         "pinyin": "kāi",
-        "han_viet": "khai"
+        "han_viet": "khai",
+        "gloss": "mở"
       },
       {
         "hanzi": "始",
         "pinyin": "shǐ",
-        "han_viet": "thủy"
+        "han_viet": "thủy",
+        "gloss": "bắt đầu"
       }
     ],
     "example": {
@@ -5415,12 +5724,14 @@
       {
         "hanzi": "考",
         "pinyin": "kǎo",
-        "han_viet": "khảo"
+        "han_viet": "khảo",
+        "gloss": "thi/khảo"
       },
       {
         "hanzi": "试",
         "pinyin": "shì",
-        "han_viet": "thí"
+        "han_viet": "thí",
+        "gloss": "thử"
       }
     ],
     "example": {
@@ -5444,12 +5755,14 @@
       {
         "hanzi": "可",
         "pinyin": "kě",
-        "han_viet": "khả"
+        "han_viet": "khả",
+        "gloss": "có thể"
       },
       {
         "hanzi": "能",
         "pinyin": "néng",
-        "han_viet": "năng"
+        "han_viet": "năng",
+        "gloss": "có thể"
       }
     ],
     "example": {
@@ -5473,12 +5786,14 @@
       {
         "hanzi": "可",
         "pinyin": "kě",
-        "han_viet": "khả"
+        "han_viet": "khả",
+        "gloss": "có thể"
       },
       {
         "hanzi": "以",
         "pinyin": "yǐ",
-        "han_viet": "dĩ"
+        "han_viet": "dĩ",
+        "gloss": "lấy/bằng"
       }
     ],
     "example": {
@@ -5502,7 +5817,8 @@
       {
         "hanzi": "课",
         "pinyin": "kè",
-        "han_viet": "khóa"
+        "han_viet": "khóa",
+        "gloss": "bài học"
       }
     ],
     "example": {
@@ -5526,7 +5842,8 @@
       {
         "hanzi": "快",
         "pinyin": "kuài",
-        "han_viet": "khoái"
+        "han_viet": "khoái",
+        "gloss": "nhanh"
       }
     ],
     "example": {
@@ -5550,12 +5867,14 @@
       {
         "hanzi": "快",
         "pinyin": "kuài",
-        "han_viet": "khoái"
+        "han_viet": "khoái",
+        "gloss": "nhanh"
       },
       {
         "hanzi": "乐",
         "pinyin": "lè",
-        "han_viet": "lạc"
+        "han_viet": "lạc",
+        "gloss": "vui/nhạc"
       }
     ],
     "example": {
@@ -5579,7 +5898,8 @@
       {
         "hanzi": "累",
         "pinyin": "lèi",
-        "han_viet": "luỵ"
+        "han_viet": "luỵ",
+        "gloss": "mệt"
       }
     ],
     "example": {
@@ -5603,7 +5923,8 @@
       {
         "hanzi": "离",
         "pinyin": "lí",
-        "han_viet": "li"
+        "han_viet": "li",
+        "gloss": "cách"
       }
     ],
     "example": {
@@ -5627,7 +5948,8 @@
       {
         "hanzi": "两",
         "pinyin": "liǎng",
-        "han_viet": "lưỡng"
+        "han_viet": "lưỡng",
+        "gloss": "hai (2)"
       }
     ],
     "example": {
@@ -5651,7 +5973,8 @@
       {
         "hanzi": "零",
         "pinyin": "líng",
-        "han_viet": "linh"
+        "han_viet": "linh",
+        "gloss": "số không (0)"
       }
     ],
     "example": {
@@ -5675,7 +5998,8 @@
       {
         "hanzi": "路",
         "pinyin": "lù",
-        "han_viet": "lộ"
+        "han_viet": "lộ",
+        "gloss": "đường"
       }
     ],
     "example": {
@@ -5699,12 +6023,14 @@
       {
         "hanzi": "旅",
         "pinyin": "lǚ",
-        "han_viet": "lữ"
+        "han_viet": "lữ",
+        "gloss": "du lịch/lữ"
       },
       {
         "hanzi": "游",
         "pinyin": "yóu",
-        "han_viet": "du"
+        "han_viet": "du",
+        "gloss": "chơi/du"
       }
     ],
     "example": {
@@ -5728,7 +6054,8 @@
       {
         "hanzi": "卖",
         "pinyin": "mài",
-        "han_viet": "mại"
+        "han_viet": "mại",
+        "gloss": "bán"
       }
     ],
     "example": {
@@ -5752,7 +6079,8 @@
       {
         "hanzi": "慢",
         "pinyin": "màn",
-        "han_viet": "mạn"
+        "han_viet": "mạn",
+        "gloss": "chậm"
       }
     ],
     "example": {
@@ -5776,7 +6104,8 @@
       {
         "hanzi": "忙",
         "pinyin": "máng",
-        "han_viet": "mang"
+        "han_viet": "mang",
+        "gloss": "bận"
       }
     ],
     "example": {
@@ -5800,7 +6129,8 @@
       {
         "hanzi": "每",
         "pinyin": "měi",
-        "han_viet": "mỗi"
+        "han_viet": "mỗi",
+        "gloss": "mỗi"
       }
     ],
     "example": {
@@ -5824,12 +6154,14 @@
       {
         "hanzi": "妹",
         "pinyin": "mèi",
-        "han_viet": "muội"
+        "han_viet": "muội",
+        "gloss": "em gái"
       },
       {
         "hanzi": "妹",
         "pinyin": "mei",
-        "han_viet": "muội"
+        "han_viet": "muội",
+        "gloss": "em gái"
       }
     ],
     "example": {
@@ -5853,7 +6185,8 @@
       {
         "hanzi": "门",
         "pinyin": "mén",
-        "han_viet": "môn"
+        "han_viet": "môn",
+        "gloss": "cửa"
       }
     ],
     "example": {
@@ -5877,12 +6210,14 @@
       {
         "hanzi": "面",
         "pinyin": "miàn",
-        "han_viet": "diện"
+        "han_viet": "diện",
+        "gloss": "mì/mặt"
       },
       {
         "hanzi": "条",
         "pinyin": "tiáo",
-        "han_viet": "điều"
+        "han_viet": "điều",
+        "gloss": "cái"
       }
     ],
     "example": {
@@ -5906,7 +6241,8 @@
       {
         "hanzi": "男",
         "pinyin": "nán",
-        "han_viet": "nam"
+        "han_viet": "nam",
+        "gloss": "nam"
       }
     ],
     "example": {
@@ -5930,7 +6266,8 @@
       {
         "hanzi": "您",
         "pinyin": "nín",
-        "han_viet": "nâm"
+        "han_viet": "nâm",
+        "gloss": "ngài"
       }
     ],
     "example": {
@@ -5954,12 +6291,14 @@
       {
         "hanzi": "牛",
         "pinyin": "niú",
-        "han_viet": "ngưu"
+        "han_viet": "ngưu",
+        "gloss": "bò/trâu"
       },
       {
         "hanzi": "奶",
         "pinyin": "nǎi",
-        "han_viet": "nãi"
+        "han_viet": "nãi",
+        "gloss": "bà/sữa"
       }
     ],
     "example": {
@@ -5983,7 +6322,8 @@
       {
         "hanzi": "女",
         "pinyin": "nǚ",
-        "han_viet": "nữ"
+        "han_viet": "nữ",
+        "gloss": "nữ"
       }
     ],
     "example": {
@@ -6007,12 +6347,14 @@
       {
         "hanzi": "旁",
         "pinyin": "páng",
-        "han_viet": "bàng"
+        "han_viet": "bàng",
+        "gloss": "bên"
       },
       {
         "hanzi": "边",
         "pinyin": "biān",
-        "han_viet": "biên"
+        "han_viet": "biên",
+        "gloss": "bên/cạnh"
       }
     ],
     "example": {
@@ -6036,12 +6378,14 @@
       {
         "hanzi": "跑",
         "pinyin": "pǎo",
-        "han_viet": "bào"
+        "han_viet": "bào",
+        "gloss": "chạy"
       },
       {
         "hanzi": "步",
         "pinyin": "bù",
-        "han_viet": "bộ"
+        "han_viet": "bộ",
+        "gloss": "bước"
       }
     ],
     "example": {
@@ -6065,12 +6409,14 @@
       {
         "hanzi": "便",
         "pinyin": "pián",
-        "han_viet": "tiện"
+        "han_viet": "tiện",
+        "gloss": "tiện"
       },
       {
         "hanzi": "宜",
         "pinyin": "yi",
-        "han_viet": "nghi"
+        "han_viet": "nghi",
+        "gloss": "thích hợp/nghi"
       }
     ],
     "example": {
@@ -6094,7 +6440,8 @@
       {
         "hanzi": "票",
         "pinyin": "piào",
-        "han_viet": "phiếu"
+        "han_viet": "phiếu",
+        "gloss": "vé"
       }
     ],
     "example": {
@@ -6118,12 +6465,14 @@
       {
         "hanzi": "妻",
         "pinyin": "qī",
-        "han_viet": "thê"
+        "han_viet": "thê",
+        "gloss": "vợ"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -6147,12 +6496,14 @@
       {
         "hanzi": "起",
         "pinyin": "qǐ",
-        "han_viet": "khởi"
+        "han_viet": "khởi",
+        "gloss": "lên/khởi"
       },
       {
         "hanzi": "床",
         "pinyin": "chuáng",
-        "han_viet": "sàng"
+        "han_viet": "sàng",
+        "gloss": "giường"
       }
     ],
     "example": {
@@ -6176,7 +6527,8 @@
       {
         "hanzi": "千",
         "pinyin": "qiān",
-        "han_viet": "thiên"
+        "han_viet": "thiên",
+        "gloss": "nghìn (1000)"
       }
     ],
     "example": {
@@ -6200,12 +6552,14 @@
       {
         "hanzi": "铅",
         "pinyin": "qiān",
-        "han_viet": "duyên"
+        "han_viet": "duyên",
+        "gloss": "chì"
       },
       {
         "hanzi": "笔",
         "pinyin": "bǐ",
-        "han_viet": "bút"
+        "han_viet": "bút",
+        "gloss": "bút"
       }
     ],
     "example": {
@@ -6229,7 +6583,8 @@
       {
         "hanzi": "晴",
         "pinyin": "qíng",
-        "han_viet": "tình"
+        "han_viet": "tình",
+        "gloss": "nắng"
       }
     ],
     "example": {
@@ -6253,12 +6608,14 @@
       {
         "hanzi": "去",
         "pinyin": "qù",
-        "han_viet": "khứ"
+        "han_viet": "khứ",
+        "gloss": "đi"
       },
       {
         "hanzi": "年",
         "pinyin": "nián",
-        "han_viet": "niên"
+        "han_viet": "niên",
+        "gloss": "năm"
       }
     ],
     "example": {
@@ -6282,7 +6639,8 @@
       {
         "hanzi": "让",
         "pinyin": "ràng",
-        "han_viet": "nhượng"
+        "han_viet": "nhượng",
+        "gloss": "để"
       }
     ],
     "example": {
@@ -6306,7 +6664,8 @@
       {
         "hanzi": "日",
         "pinyin": "rì",
-        "han_viet": "nhật"
+        "han_viet": "nhật",
+        "gloss": "ngày"
       }
     ],
     "example": {
@@ -6330,12 +6689,14 @@
       {
         "hanzi": "上",
         "pinyin": "shàng",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       },
       {
         "hanzi": "班",
         "pinyin": "bān",
-        "han_viet": "ban"
+        "han_viet": "ban",
+        "gloss": "lớp"
       }
     ],
     "example": {
@@ -6359,12 +6720,14 @@
       {
         "hanzi": "身",
         "pinyin": "shēn",
-        "han_viet": "thân"
+        "han_viet": "thân",
+        "gloss": "thân/mình"
       },
       {
         "hanzi": "体",
         "pinyin": "tǐ",
-        "han_viet": "thể"
+        "han_viet": "thể",
+        "gloss": "thể/thân"
       }
     ],
     "example": {
@@ -6388,12 +6751,14 @@
       {
         "hanzi": "生",
         "pinyin": "shēng",
-        "han_viet": "sinh"
+        "han_viet": "sinh",
+        "gloss": "sinh/sống"
       },
       {
         "hanzi": "病",
         "pinyin": "bìng",
-        "han_viet": "bệnh"
+        "han_viet": "bệnh",
+        "gloss": "bệnh"
       }
     ],
     "example": {
@@ -6417,12 +6782,14 @@
       {
         "hanzi": "生",
         "pinyin": "shēng",
-        "han_viet": "sinh"
+        "han_viet": "sinh",
+        "gloss": "sinh/sống"
       },
       {
         "hanzi": "日",
         "pinyin": "rì",
-        "han_viet": "nhật"
+        "han_viet": "nhật",
+        "gloss": "ngày"
       }
     ],
     "example": {
@@ -6446,12 +6813,14 @@
       {
         "hanzi": "时",
         "pinyin": "shí",
-        "han_viet": "thời"
+        "han_viet": "thời",
+        "gloss": "thời/giờ"
       },
       {
         "hanzi": "间",
         "pinyin": "jiān",
-        "han_viet": "gian"
+        "han_viet": "gian",
+        "gloss": "gian/phòng"
       }
     ],
     "example": {
@@ -6475,12 +6844,14 @@
       {
         "hanzi": "事",
         "pinyin": "shì",
-        "han_viet": "sự"
+        "han_viet": "sự",
+        "gloss": "việc/sự"
       },
       {
         "hanzi": "情",
         "pinyin": "qing",
-        "han_viet": "tình"
+        "han_viet": "tình",
+        "gloss": "tình/cảm"
       }
     ],
     "example": {
@@ -6504,12 +6875,14 @@
       {
         "hanzi": "手",
         "pinyin": "shǒu",
-        "han_viet": "thủ"
+        "han_viet": "thủ",
+        "gloss": "tay"
       },
       {
         "hanzi": "表",
         "pinyin": "biǎo",
-        "han_viet": "biểu"
+        "han_viet": "biểu",
+        "gloss": "đồng hồ/bảng"
       }
     ],
     "example": {
@@ -6533,12 +6906,14 @@
       {
         "hanzi": "手",
         "pinyin": "shǒu",
-        "han_viet": "thủ"
+        "han_viet": "thủ",
+        "gloss": "tay"
       },
       {
         "hanzi": "机",
         "pinyin": "jī",
-        "han_viet": "cơ"
+        "han_viet": "cơ",
+        "gloss": "máy"
       }
     ],
     "example": {
@@ -6546,7 +6921,7 @@
       "pinyin": "Wǒ de shǒujī zài nǎr?",
       "vi": "Điện thoại của tôi ở đâu?"
     },
-    "note": "Hán-Việt \"thủ cơ\" (máy cầm tay). Tiếng Việt không dùng từ này, nhưng các chữ Hán giúp nhớ nghĩa."
+    "note": "Hán-Việt: thủ (tay) + cơ (máy) = máy cầm tay → điện thoại. (Tiếng Việt ít dùng \"thủ cơ\".)"
   },
   {
     "id": "hsk2-097",
@@ -6562,12 +6937,14 @@
       {
         "hanzi": "说",
         "pinyin": "shuō",
-        "han_viet": "thuyết"
+        "han_viet": "thuyết",
+        "gloss": "nói"
       },
       {
         "hanzi": "话",
         "pinyin": "huà",
-        "han_viet": "thoại"
+        "han_viet": "thoại",
+        "gloss": "lời nói/thoại"
       }
     ],
     "example": {
@@ -6591,7 +6968,8 @@
       {
         "hanzi": "送",
         "pinyin": "sòng",
-        "han_viet": "tống"
+        "han_viet": "tống",
+        "gloss": "tặng"
       }
     ],
     "example": {
@@ -6615,12 +6993,14 @@
       {
         "hanzi": "虽",
         "pinyin": "suī",
-        "han_viet": "tuy"
+        "han_viet": "tuy",
+        "gloss": "tuy"
       },
       {
         "hanzi": "然",
         "pinyin": "rán",
-        "han_viet": "nhiên"
+        "han_viet": "nhiên",
+        "gloss": "nhiên/vậy"
       }
     ],
     "example": {
@@ -6644,12 +7024,14 @@
       {
         "hanzi": "但",
         "pinyin": "dàn",
-        "han_viet": "đãn"
+        "han_viet": "đãn",
+        "gloss": "nhưng"
       },
       {
         "hanzi": "是",
         "pinyin": "shì",
-        "han_viet": "thị"
+        "han_viet": "thị",
+        "gloss": "là"
       }
     ],
     "example": {
@@ -6673,7 +7055,8 @@
       {
         "hanzi": "它",
         "pinyin": "tā",
-        "han_viet": "tha"
+        "han_viet": "tha",
+        "gloss": "nó (vật)"
       }
     ],
     "example": {
@@ -6697,17 +7080,20 @@
       {
         "hanzi": "踢",
         "pinyin": "tī",
-        "han_viet": "thích"
+        "han_viet": "thích",
+        "gloss": "đá"
       },
       {
         "hanzi": "足",
         "pinyin": "zú",
-        "han_viet": "túc"
+        "han_viet": "túc",
+        "gloss": "chân/bóng đá"
       },
       {
         "hanzi": "球",
         "pinyin": "qiú",
-        "han_viet": "cầu"
+        "han_viet": "cầu",
+        "gloss": "bóng"
       }
     ],
     "example": {
@@ -6731,7 +7117,8 @@
       {
         "hanzi": "题",
         "pinyin": "tí",
-        "han_viet": "đề"
+        "han_viet": "đề",
+        "gloss": "câu hỏi"
       }
     ],
     "example": {
@@ -6755,12 +7142,14 @@
       {
         "hanzi": "跳",
         "pinyin": "tiào",
-        "han_viet": "khiêu"
+        "han_viet": "khiêu",
+        "gloss": "nhảy"
       },
       {
         "hanzi": "舞",
         "pinyin": "wǔ",
-        "han_viet": "vũ"
+        "han_viet": "vũ",
+        "gloss": "múa"
       }
     ],
     "example": {
@@ -6784,7 +7173,8 @@
       {
         "hanzi": "外",
         "pinyin": "wài",
-        "han_viet": "ngoại"
+        "han_viet": "ngoại",
+        "gloss": "ngoài"
       }
     ],
     "example": {
@@ -6808,7 +7198,8 @@
       {
         "hanzi": "完",
         "pinyin": "wán",
-        "han_viet": "hoàn"
+        "han_viet": "hoàn",
+        "gloss": "xong"
       }
     ],
     "example": {
@@ -6832,7 +7223,8 @@
       {
         "hanzi": "玩",
         "pinyin": "wán",
-        "han_viet": "ngoạn"
+        "han_viet": "ngoạn",
+        "gloss": "chơi"
       }
     ],
     "example": {
@@ -6856,12 +7248,14 @@
       {
         "hanzi": "晚",
         "pinyin": "wǎn",
-        "han_viet": "vãn"
+        "han_viet": "vãn",
+        "gloss": "muộn/tối"
       },
       {
         "hanzi": "上",
         "pinyin": "shang",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       }
     ],
     "example": {
@@ -6885,7 +7279,8 @@
       {
         "hanzi": "往",
         "pinyin": "wǎng",
-        "han_viet": "vãng"
+        "han_viet": "vãng",
+        "gloss": "về phía"
       }
     ],
     "example": {
@@ -6909,17 +7304,20 @@
       {
         "hanzi": "为",
         "pinyin": "wèi",
-        "han_viet": "vi"
+        "han_viet": "vi",
+        "gloss": "vì"
       },
       {
         "hanzi": "什",
         "pinyin": "shén",
-        "han_viet": "thập"
+        "han_viet": "thập",
+        "gloss": "gì (thập)"
       },
       {
         "hanzi": "么",
         "pinyin": "me",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "(hư từ)"
       }
     ],
     "example": {
@@ -6943,7 +7341,8 @@
       {
         "hanzi": "问",
         "pinyin": "wèn",
-        "han_viet": "vấn"
+        "han_viet": "vấn",
+        "gloss": "hỏi"
       }
     ],
     "example": {
@@ -6967,12 +7366,14 @@
       {
         "hanzi": "问",
         "pinyin": "wèn",
-        "han_viet": "vấn"
+        "han_viet": "vấn",
+        "gloss": "hỏi"
       },
       {
         "hanzi": "题",
         "pinyin": "tí",
-        "han_viet": "đề"
+        "han_viet": "đề",
+        "gloss": "câu hỏi"
       }
     ],
     "example": {
@@ -6996,12 +7397,14 @@
       {
         "hanzi": "西",
         "pinyin": "xī",
-        "han_viet": "tây"
+        "han_viet": "tây",
+        "gloss": "phía tây"
       },
       {
         "hanzi": "瓜",
         "pinyin": "guā",
-        "han_viet": "qua"
+        "han_viet": "qua",
+        "gloss": "dưa"
       }
     ],
     "example": {
@@ -7025,12 +7428,14 @@
       {
         "hanzi": "希",
         "pinyin": "xī",
-        "han_viet": "hi"
+        "han_viet": "hi",
+        "gloss": "hy vọng"
       },
       {
         "hanzi": "望",
         "pinyin": "wàng",
-        "han_viet": "vọng"
+        "han_viet": "vọng",
+        "gloss": "mong"
       }
     ],
     "example": {
@@ -7054,7 +7459,8 @@
       {
         "hanzi": "洗",
         "pinyin": "xǐ",
-        "han_viet": "tẩy"
+        "han_viet": "tẩy",
+        "gloss": "rửa"
       }
     ],
     "example": {
@@ -7078,12 +7484,14 @@
       {
         "hanzi": "小",
         "pinyin": "xiǎo",
-        "han_viet": "tiểu"
+        "han_viet": "tiểu",
+        "gloss": "nhỏ"
       },
       {
         "hanzi": "时",
         "pinyin": "shí",
-        "han_viet": "thời"
+        "han_viet": "thời",
+        "gloss": "thời/giờ"
       }
     ],
     "example": {
@@ -7107,7 +7515,8 @@
       {
         "hanzi": "笑",
         "pinyin": "xiào",
-        "han_viet": "tiếu"
+        "han_viet": "tiếu",
+        "gloss": "cười"
       }
     ],
     "example": {
@@ -7131,7 +7540,8 @@
       {
         "hanzi": "新",
         "pinyin": "xīn",
-        "han_viet": "tân"
+        "han_viet": "tân",
+        "gloss": "mới"
       }
     ],
     "example": {
@@ -7155,7 +7565,8 @@
       {
         "hanzi": "姓",
         "pinyin": "xìng",
-        "han_viet": "tính"
+        "han_viet": "tính",
+        "gloss": "họ (tên họ)"
       }
     ],
     "example": {
@@ -7179,12 +7590,14 @@
       {
         "hanzi": "休",
         "pinyin": "xiū",
-        "han_viet": "hưu"
+        "han_viet": "hưu",
+        "gloss": "nghỉ"
       },
       {
         "hanzi": "息",
         "pinyin": "xi",
-        "han_viet": "tức"
+        "han_viet": "tức",
+        "gloss": "nghỉ/tin"
       }
     ],
     "example": {
@@ -7208,7 +7621,8 @@
       {
         "hanzi": "雪",
         "pinyin": "xuě",
-        "han_viet": "tuyết"
+        "han_viet": "tuyết",
+        "gloss": "tuyết"
       }
     ],
     "example": {
@@ -7232,12 +7646,14 @@
       {
         "hanzi": "颜",
         "pinyin": "yán",
-        "han_viet": "nhan"
+        "han_viet": "nhan",
+        "gloss": "màu/nhan"
       },
       {
         "hanzi": "色",
         "pinyin": "sè",
-        "han_viet": "sắc"
+        "han_viet": "sắc",
+        "gloss": "sắc/màu"
       }
     ],
     "example": {
@@ -7261,12 +7677,14 @@
       {
         "hanzi": "眼",
         "pinyin": "yǎn",
-        "han_viet": "nhãn"
+        "han_viet": "nhãn",
+        "gloss": "mắt"
       },
       {
         "hanzi": "睛",
         "pinyin": "jing",
-        "han_viet": "tình"
+        "han_viet": "tình",
+        "gloss": "mắt"
       }
     ],
     "example": {
@@ -7290,12 +7708,14 @@
       {
         "hanzi": "羊",
         "pinyin": "yáng",
-        "han_viet": "dương"
+        "han_viet": "dương",
+        "gloss": "dê/cừu"
       },
       {
         "hanzi": "肉",
         "pinyin": "ròu",
-        "han_viet": "nhục"
+        "han_viet": "nhục",
+        "gloss": "thịt"
       }
     ],
     "example": {
@@ -7319,7 +7739,8 @@
       {
         "hanzi": "药",
         "pinyin": "yào",
-        "han_viet": "dược"
+        "han_viet": "dược",
+        "gloss": "thuốc"
       }
     ],
     "example": {
@@ -7343,7 +7764,8 @@
       {
         "hanzi": "要",
         "pinyin": "yào",
-        "han_viet": "yếu"
+        "han_viet": "yếu",
+        "gloss": "muốn"
       }
     ],
     "example": {
@@ -7367,7 +7789,8 @@
       {
         "hanzi": "也",
         "pinyin": "yě",
-        "han_viet": "dã"
+        "han_viet": "dã",
+        "gloss": "cũng"
       }
     ],
     "example": {
@@ -7391,12 +7814,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "起",
         "pinyin": "qǐ",
-        "han_viet": "khởi"
+        "han_viet": "khởi",
+        "gloss": "lên/khởi"
       }
     ],
     "example": {
@@ -7420,12 +7845,14 @@
       {
         "hanzi": "已",
         "pinyin": "yǐ",
-        "han_viet": "dĩ"
+        "han_viet": "dĩ",
+        "gloss": "đã"
       },
       {
         "hanzi": "经",
         "pinyin": "jīng",
-        "han_viet": "kinh"
+        "han_viet": "kinh",
+        "gloss": "kinh/trải qua"
       }
     ],
     "example": {
@@ -7449,12 +7876,14 @@
       {
         "hanzi": "意",
         "pinyin": "yì",
-        "han_viet": "ý"
+        "han_viet": "ý",
+        "gloss": "ý"
       },
       {
         "hanzi": "思",
         "pinyin": "si",
-        "han_viet": "tư"
+        "han_viet": "tư",
+        "gloss": "nghĩ/tư"
       }
     ],
     "example": {
@@ -7478,12 +7907,14 @@
       {
         "hanzi": "因",
         "pinyin": "yīn",
-        "han_viet": "nhân"
+        "han_viet": "nhân",
+        "gloss": "vì/nguyên nhân"
       },
       {
         "hanzi": "为",
         "pinyin": "wèi",
-        "han_viet": "vi"
+        "han_viet": "vi",
+        "gloss": "vì"
       }
     ],
     "example": {
@@ -7507,12 +7938,14 @@
       {
         "hanzi": "所",
         "pinyin": "suǒ",
-        "han_viet": "sở"
+        "han_viet": "sở",
+        "gloss": "nơi/sở"
       },
       {
         "hanzi": "以",
         "pinyin": "yǐ",
-        "han_viet": "dĩ"
+        "han_viet": "dĩ",
+        "gloss": "lấy/bằng"
       }
     ],
     "example": {
@@ -7536,7 +7969,8 @@
       {
         "hanzi": "阴",
         "pinyin": "yīn",
-        "han_viet": "âm"
+        "han_viet": "âm",
+        "gloss": "âm u"
       }
     ],
     "example": {
@@ -7560,12 +7994,14 @@
       {
         "hanzi": "游",
         "pinyin": "yóu",
-        "han_viet": "du"
+        "han_viet": "du",
+        "gloss": "chơi/du"
       },
       {
         "hanzi": "泳",
         "pinyin": "yǒng",
-        "han_viet": "vịnh"
+        "han_viet": "vịnh",
+        "gloss": "bơi"
       }
     ],
     "example": {
@@ -7589,12 +8025,14 @@
       {
         "hanzi": "右",
         "pinyin": "yòu",
-        "han_viet": "hữu"
+        "han_viet": "hữu",
+        "gloss": "phải"
       },
       {
         "hanzi": "边",
         "pinyin": "bian",
-        "han_viet": "biên"
+        "han_viet": "biên",
+        "gloss": "bên/cạnh"
       }
     ],
     "example": {
@@ -7618,7 +8056,8 @@
       {
         "hanzi": "鱼",
         "pinyin": "yú",
-        "han_viet": "ngư"
+        "han_viet": "ngư",
+        "gloss": "cá"
       }
     ],
     "example": {
@@ -7642,7 +8081,8 @@
       {
         "hanzi": "远",
         "pinyin": "yuǎn",
-        "han_viet": "viễn"
+        "han_viet": "viễn",
+        "gloss": "xa"
       }
     ],
     "example": {
@@ -7666,12 +8106,14 @@
       {
         "hanzi": "运",
         "pinyin": "yùn",
-        "han_viet": "vận"
+        "han_viet": "vận",
+        "gloss": "vận/chuyển"
       },
       {
         "hanzi": "动",
         "pinyin": "dòng",
-        "han_viet": "động"
+        "han_viet": "động",
+        "gloss": "động"
       }
     ],
     "example": {
@@ -7695,7 +8137,8 @@
       {
         "hanzi": "再",
         "pinyin": "zài",
-        "han_viet": "tái"
+        "han_viet": "tái",
+        "gloss": "lại"
       }
     ],
     "example": {
@@ -7719,12 +8162,14 @@
       {
         "hanzi": "早",
         "pinyin": "zǎo",
-        "han_viet": "tảo"
+        "han_viet": "tảo",
+        "gloss": "sớm"
       },
       {
         "hanzi": "上",
         "pinyin": "shang",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       }
     ],
     "example": {
@@ -7748,12 +8193,14 @@
       {
         "hanzi": "丈",
         "pinyin": "zhàng",
-        "han_viet": "trượng"
+        "han_viet": "trượng",
+        "gloss": "trượng/chồng"
       },
       {
         "hanzi": "夫",
         "pinyin": "fu",
-        "han_viet": "phu"
+        "han_viet": "phu",
+        "gloss": "phu/chồng"
       }
     ],
     "example": {
@@ -7777,7 +8224,8 @@
       {
         "hanzi": "找",
         "pinyin": "zhǎo",
-        "han_viet": "trảo"
+        "han_viet": "trảo",
+        "gloss": "tìm"
       }
     ],
     "example": {
@@ -7801,7 +8249,8 @@
       {
         "hanzi": "着",
         "pinyin": "zhe",
-        "han_viet": "trước"
+        "han_viet": "trước",
+        "gloss": "(trợ từ đang/tiếp diễn)"
       }
     ],
     "example": {
@@ -7825,7 +8274,8 @@
       {
         "hanzi": "真",
         "pinyin": "zhēn",
-        "han_viet": "chân"
+        "han_viet": "chân",
+        "gloss": "thật"
       }
     ],
     "example": {
@@ -7849,12 +8299,14 @@
       {
         "hanzi": "正",
         "pinyin": "zhèng",
-        "han_viet": "chính"
+        "han_viet": "chính",
+        "gloss": "đang/chính"
       },
       {
         "hanzi": "在",
         "pinyin": "zài",
-        "han_viet": "tại"
+        "han_viet": "tại",
+        "gloss": "ở"
       }
     ],
     "example": {
@@ -7878,12 +8330,14 @@
       {
         "hanzi": "知",
         "pinyin": "zhī",
-        "han_viet": "tri"
+        "han_viet": "tri",
+        "gloss": "biết/tri"
       },
       {
         "hanzi": "道",
         "pinyin": "dào",
-        "han_viet": "đạo"
+        "han_viet": "đạo",
+        "gloss": "đạo/đường"
       }
     ],
     "example": {
@@ -7907,12 +8361,14 @@
       {
         "hanzi": "准",
         "pinyin": "zhǔn",
-        "han_viet": "chuẩn"
+        "han_viet": "chuẩn",
+        "gloss": "chuẩn/cho phép"
       },
       {
         "hanzi": "备",
         "pinyin": "bèi",
-        "han_viet": "bị"
+        "han_viet": "bị",
+        "gloss": "chuẩn bị"
       }
     ],
     "example": {
@@ -7936,7 +8392,8 @@
       {
         "hanzi": "走",
         "pinyin": "zǒu",
-        "han_viet": "tẩu"
+        "han_viet": "tẩu",
+        "gloss": "đi"
       }
     ],
     "example": {
@@ -7960,7 +8417,8 @@
       {
         "hanzi": "最",
         "pinyin": "zuì",
-        "han_viet": "tối"
+        "han_viet": "tối",
+        "gloss": "nhất"
       }
     ],
     "example": {
@@ -7984,12 +8442,14 @@
       {
         "hanzi": "左",
         "pinyin": "zuǒ",
-        "han_viet": "tả"
+        "han_viet": "tả",
+        "gloss": "trái"
       },
       {
         "hanzi": "边",
         "pinyin": "bian",
-        "han_viet": "biên"
+        "han_viet": "biên",
+        "gloss": "bên/cạnh"
       }
     ],
     "example": {
@@ -8013,12 +8473,14 @@
       {
         "hanzi": "阿",
         "pinyin": "ā",
-        "han_viet": "a"
+        "han_viet": "a",
+        "gloss": "a (tiền tố)"
       },
       {
         "hanzi": "姨",
         "pinyin": "yí",
-        "han_viet": "di"
+        "han_viet": "di",
+        "gloss": "dì/cô"
       }
     ],
     "example": {
@@ -8042,7 +8504,8 @@
       {
         "hanzi": "啊",
         "pinyin": "a",
-        "han_viet": "a"
+        "han_viet": "a",
+        "gloss": "à"
       }
     ],
     "example": {
@@ -8066,7 +8529,8 @@
       {
         "hanzi": "矮",
         "pinyin": "ǎi",
-        "han_viet": "ải"
+        "han_viet": "ải",
+        "gloss": "thấp"
       }
     ],
     "example": {
@@ -8090,12 +8554,14 @@
       {
         "hanzi": "爱",
         "pinyin": "ài",
-        "han_viet": "ái"
+        "han_viet": "ái",
+        "gloss": "yêu"
       },
       {
         "hanzi": "好",
         "pinyin": "hào",
-        "han_viet": "hảo"
+        "han_viet": "hảo",
+        "gloss": "tốt"
       }
     ],
     "example": {
@@ -8119,12 +8585,14 @@
       {
         "hanzi": "安",
         "pinyin": "ān",
-        "han_viet": "an"
+        "han_viet": "an",
+        "gloss": "an/yên"
       },
       {
         "hanzi": "静",
         "pinyin": "jìng",
-        "han_viet": "tĩnh"
+        "han_viet": "tĩnh",
+        "gloss": "yên tĩnh"
       }
     ],
     "example": {
@@ -8148,7 +8616,8 @@
       {
         "hanzi": "把",
         "pinyin": "bǎ",
-        "han_viet": "bả"
+        "han_viet": "bả",
+        "gloss": "(giới từ đưa tân ngữ lên trước động từ)"
       }
     ],
     "example": {
@@ -8172,7 +8641,8 @@
       {
         "hanzi": "班",
         "pinyin": "bān",
-        "han_viet": "ban"
+        "han_viet": "ban",
+        "gloss": "lớp"
       }
     ],
     "example": {
@@ -8196,7 +8666,8 @@
       {
         "hanzi": "搬",
         "pinyin": "bān",
-        "han_viet": "ban"
+        "han_viet": "ban",
+        "gloss": "chuyển"
       }
     ],
     "example": {
@@ -8220,12 +8691,14 @@
       {
         "hanzi": "办",
         "pinyin": "bàn",
-        "han_viet": "biện"
+        "han_viet": "biện",
+        "gloss": "làm/biện"
       },
       {
         "hanzi": "法",
         "pinyin": "fǎ",
-        "han_viet": "pháp"
+        "han_viet": "pháp",
+        "gloss": "pháp/cách"
       }
     ],
     "example": {
@@ -8249,17 +8722,20 @@
       {
         "hanzi": "办",
         "pinyin": "bàn",
-        "han_viet": "biện"
+        "han_viet": "biện",
+        "gloss": "làm/biện"
       },
       {
         "hanzi": "公",
         "pinyin": "gōng",
-        "han_viet": "công"
+        "han_viet": "công",
+        "gloss": "công/chung"
       },
       {
         "hanzi": "室",
         "pinyin": "shì",
-        "han_viet": "thất"
+        "han_viet": "thất",
+        "gloss": "phòng"
       }
     ],
     "example": {
@@ -8267,7 +8743,7 @@
       "pinyin": "Tā zài bàngōngshì gōngzuò.",
       "vi": "Anh ấy làm việc ở văn phòng."
     },
-    "note": "Hán-Việt \"biện công thất\"."
+    "note": "Hán-Việt: biện (làm/biện) + công (việc công) + thất (phòng) = phòng làm việc → văn phòng."
   },
   {
     "id": "hsk3-011",
@@ -8283,7 +8759,8 @@
       {
         "hanzi": "半",
         "pinyin": "bàn",
-        "han_viet": "bán"
+        "han_viet": "bán",
+        "gloss": "nửa"
       }
     ],
     "example": {
@@ -8307,12 +8784,14 @@
       {
         "hanzi": "帮",
         "pinyin": "bāng",
-        "han_viet": "bang"
+        "han_viet": "bang",
+        "gloss": "giúp/bang"
       },
       {
         "hanzi": "忙",
         "pinyin": "máng",
-        "han_viet": "mang"
+        "han_viet": "mang",
+        "gloss": "bận"
       }
     ],
     "example": {
@@ -8336,7 +8815,8 @@
       {
         "hanzi": "包",
         "pinyin": "bāo",
-        "han_viet": "bao"
+        "han_viet": "bao",
+        "gloss": "túi"
       }
     ],
     "example": {
@@ -8360,7 +8840,8 @@
       {
         "hanzi": "饱",
         "pinyin": "bǎo",
-        "han_viet": "bão"
+        "han_viet": "bão",
+        "gloss": "no"
       }
     ],
     "example": {
@@ -8384,12 +8865,14 @@
       {
         "hanzi": "北",
         "pinyin": "běi",
-        "han_viet": "bắc"
+        "han_viet": "bắc",
+        "gloss": "bắc"
       },
       {
         "hanzi": "方",
         "pinyin": "fāng",
-        "han_viet": "phương"
+        "han_viet": "phương",
+        "gloss": "phương/hướng"
       }
     ],
     "example": {
@@ -8413,7 +8896,8 @@
       {
         "hanzi": "被",
         "pinyin": "bèi",
-        "han_viet": "bị"
+        "han_viet": "bị",
+        "gloss": "bị"
       }
     ],
     "example": {
@@ -8437,12 +8921,14 @@
       {
         "hanzi": "鼻",
         "pinyin": "bí",
-        "han_viet": "tị"
+        "han_viet": "tị",
+        "gloss": "mũi"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -8466,12 +8952,14 @@
       {
         "hanzi": "比",
         "pinyin": "bǐ",
-        "han_viet": "tỉ"
+        "han_viet": "tỉ",
+        "gloss": "so với"
       },
       {
         "hanzi": "较",
         "pinyin": "jiào",
-        "han_viet": "giảo"
+        "han_viet": "giảo",
+        "gloss": "tương đối/so"
       }
     ],
     "example": {
@@ -8495,12 +8983,14 @@
       {
         "hanzi": "比",
         "pinyin": "bǐ",
-        "han_viet": "tỉ"
+        "han_viet": "tỉ",
+        "gloss": "so với"
       },
       {
         "hanzi": "赛",
         "pinyin": "sài",
-        "han_viet": "trại"
+        "han_viet": "trại",
+        "gloss": "đua/thi"
       }
     ],
     "example": {
@@ -8524,17 +9014,20 @@
       {
         "hanzi": "笔",
         "pinyin": "bǐ",
-        "han_viet": "bút"
+        "han_viet": "bút",
+        "gloss": "bút"
       },
       {
         "hanzi": "记",
         "pinyin": "jì",
-        "han_viet": "kí"
+        "han_viet": "kí",
+        "gloss": "ghi nhớ"
       },
       {
         "hanzi": "本",
         "pinyin": "běn",
-        "han_viet": "bản"
+        "han_viet": "bản",
+        "gloss": "quyển (lượng từ cho sách)"
       }
     ],
     "example": {
@@ -8558,12 +9051,14 @@
       {
         "hanzi": "必",
         "pinyin": "bì",
-        "han_viet": "tất"
+        "han_viet": "tất",
+        "gloss": "tất phải"
       },
       {
         "hanzi": "须",
         "pinyin": "xū",
-        "han_viet": "tu"
+        "han_viet": "tu",
+        "gloss": "cần"
       }
     ],
     "example": {
@@ -8587,12 +9082,14 @@
       {
         "hanzi": "变",
         "pinyin": "biàn",
-        "han_viet": "biến"
+        "han_viet": "biến",
+        "gloss": "biến/đổi"
       },
       {
         "hanzi": "化",
         "pinyin": "huà",
-        "han_viet": "hoá"
+        "han_viet": "hoá",
+        "gloss": "hoá"
       }
     ],
     "example": {
@@ -8616,12 +9113,14 @@
       {
         "hanzi": "别",
         "pinyin": "bié",
-        "han_viet": "biệt"
+        "han_viet": "biệt",
+        "gloss": "đừng"
       },
       {
         "hanzi": "人",
         "pinyin": "rén",
-        "han_viet": "nhân"
+        "han_viet": "nhân",
+        "gloss": "người"
       }
     ],
     "example": {
@@ -8645,12 +9144,14 @@
       {
         "hanzi": "冰",
         "pinyin": "bīng",
-        "han_viet": "băng"
+        "han_viet": "băng",
+        "gloss": "băng/đá"
       },
       {
         "hanzi": "箱",
         "pinyin": "xiāng",
-        "han_viet": "tương"
+        "han_viet": "tương",
+        "gloss": "hòm/tủ"
       }
     ],
     "example": {
@@ -8674,12 +9175,14 @@
       {
         "hanzi": "不",
         "pinyin": "bù",
-        "han_viet": "bất"
+        "han_viet": "bất",
+        "gloss": "không"
       },
       {
         "hanzi": "但",
         "pinyin": "dàn",
-        "han_viet": "đãn"
+        "han_viet": "đãn",
+        "gloss": "nhưng"
       }
     ],
     "example": {
@@ -8703,12 +9206,14 @@
       {
         "hanzi": "而",
         "pinyin": "ér",
-        "han_viet": "nhi"
+        "han_viet": "nhi",
+        "gloss": "mà"
       },
       {
         "hanzi": "且",
         "pinyin": "qiě",
-        "han_viet": "thả"
+        "han_viet": "thả",
+        "gloss": "vả lại"
       }
     ],
     "example": {
@@ -8732,12 +9237,14 @@
       {
         "hanzi": "菜",
         "pinyin": "cài",
-        "han_viet": "thái"
+        "han_viet": "thái",
+        "gloss": "món ăn"
       },
       {
         "hanzi": "单",
         "pinyin": "dān",
-        "han_viet": "đơn"
+        "han_viet": "đơn",
+        "gloss": "đơn/danh sách"
       }
     ],
     "example": {
@@ -8761,12 +9268,14 @@
       {
         "hanzi": "参",
         "pinyin": "cān",
-        "han_viet": "tham"
+        "han_viet": "tham",
+        "gloss": "tham gia"
       },
       {
         "hanzi": "加",
         "pinyin": "jiā",
-        "han_viet": "gia"
+        "han_viet": "gia",
+        "gloss": "thêm/gia"
       }
     ],
     "example": {
@@ -8790,7 +9299,8 @@
       {
         "hanzi": "草",
         "pinyin": "cǎo",
-        "han_viet": "thảo"
+        "han_viet": "thảo",
+        "gloss": "cỏ"
       }
     ],
     "example": {
@@ -8814,7 +9324,8 @@
       {
         "hanzi": "层",
         "pinyin": "céng",
-        "han_viet": "tằng"
+        "han_viet": "tằng",
+        "gloss": "tầng"
       }
     ],
     "example": {
@@ -8838,7 +9349,8 @@
       {
         "hanzi": "差",
         "pinyin": "chà",
-        "han_viet": "sai"
+        "han_viet": "sai",
+        "gloss": "kém"
       }
     ],
     "example": {
@@ -8862,12 +9374,14 @@
       {
         "hanzi": "超",
         "pinyin": "chāo",
-        "han_viet": "siêu"
+        "han_viet": "siêu",
+        "gloss": "siêu/vượt"
       },
       {
         "hanzi": "市",
         "pinyin": "shì",
-        "han_viet": "thị"
+        "han_viet": "thị",
+        "gloss": "chợ/thành"
       }
     ],
     "example": {
@@ -8875,7 +9389,7 @@
       "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
       "vi": "Tôi đi siêu thị mua đồ."
     },
-    "note": "Hán-Việt \"siêu thị\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: siêu (vượt) + thị (chợ) = chợ siêu (lớn) → siêu thị. Giống tiếng Việt."
   },
   {
     "id": "hsk3-033",
@@ -8891,12 +9405,14 @@
       {
         "hanzi": "衬",
         "pinyin": "chèn",
-        "han_viet": "sấn"
+        "han_viet": "sấn",
+        "gloss": "áo lót"
       },
       {
         "hanzi": "衫",
         "pinyin": "shān",
-        "han_viet": "sam"
+        "han_viet": "sam",
+        "gloss": "áo"
       }
     ],
     "example": {
@@ -8920,12 +9436,14 @@
       {
         "hanzi": "成",
         "pinyin": "chéng",
-        "han_viet": "thành"
+        "han_viet": "thành",
+        "gloss": "thành"
       },
       {
         "hanzi": "绩",
         "pinyin": "jì",
-        "han_viet": "tích"
+        "han_viet": "tích",
+        "gloss": "thành tích"
       }
     ],
     "example": {
@@ -8949,12 +9467,14 @@
       {
         "hanzi": "城",
         "pinyin": "chéng",
-        "han_viet": "thành"
+        "han_viet": "thành",
+        "gloss": "thành"
       },
       {
         "hanzi": "市",
         "pinyin": "shì",
-        "han_viet": "thị"
+        "han_viet": "thị",
+        "gloss": "chợ/thành"
       }
     ],
     "example": {
@@ -8978,12 +9498,14 @@
       {
         "hanzi": "迟",
         "pinyin": "chí",
-        "han_viet": "trì"
+        "han_viet": "trì",
+        "gloss": "muộn/trễ"
       },
       {
         "hanzi": "到",
         "pinyin": "dào",
-        "han_viet": "đáo"
+        "han_viet": "đáo",
+        "gloss": "đến"
       }
     ],
     "example": {
@@ -9007,12 +9529,14 @@
       {
         "hanzi": "除",
         "pinyin": "chú",
-        "han_viet": "trừ"
+        "han_viet": "trừ",
+        "gloss": "trừ/ngoài"
       },
       {
         "hanzi": "了",
         "pinyin": "le",
-        "han_viet": "liễu"
+        "han_viet": "liễu",
+        "gloss": "đã"
       }
     ],
     "example": {
@@ -9036,7 +9560,8 @@
       {
         "hanzi": "船",
         "pinyin": "chuán",
-        "han_viet": "thuyền"
+        "han_viet": "thuyền",
+        "gloss": "thuyền"
       }
     ],
     "example": {
@@ -9060,7 +9585,8 @@
       {
         "hanzi": "春",
         "pinyin": "chūn",
-        "han_viet": "xuân"
+        "han_viet": "xuân",
+        "gloss": "mùa xuân"
       }
     ],
     "example": {
@@ -9084,12 +9610,14 @@
       {
         "hanzi": "词",
         "pinyin": "cí",
-        "han_viet": "từ"
+        "han_viet": "từ",
+        "gloss": "từ"
       },
       {
         "hanzi": "典",
         "pinyin": "diǎn",
-        "han_viet": "điển"
+        "han_viet": "điển",
+        "gloss": "điển/sách"
       }
     ],
     "example": {
@@ -9113,12 +9641,14 @@
       {
         "hanzi": "聪",
         "pinyin": "cōng",
-        "han_viet": "thông"
+        "han_viet": "thông",
+        "gloss": "thông minh"
       },
       {
         "hanzi": "明",
         "pinyin": "míng",
-        "han_viet": "minh"
+        "han_viet": "minh",
+        "gloss": "rõ/sáng"
       }
     ],
     "example": {
@@ -9142,12 +9672,14 @@
       {
         "hanzi": "打",
         "pinyin": "dǎ",
-        "han_viet": "đả"
+        "han_viet": "đả",
+        "gloss": "đánh"
       },
       {
         "hanzi": "扫",
         "pinyin": "sǎo",
-        "han_viet": "tảo"
+        "han_viet": "tảo",
+        "gloss": "quét"
       }
     ],
     "example": {
@@ -9171,12 +9703,14 @@
       {
         "hanzi": "打",
         "pinyin": "dǎ",
-        "han_viet": "đả"
+        "han_viet": "đả",
+        "gloss": "đánh"
       },
       {
         "hanzi": "算",
         "pinyin": "suàn",
-        "han_viet": "toán"
+        "han_viet": "toán",
+        "gloss": "tính"
       }
     ],
     "example": {
@@ -9200,7 +9734,8 @@
       {
         "hanzi": "带",
         "pinyin": "dài",
-        "han_viet": "đới"
+        "han_viet": "đới",
+        "gloss": "mang"
       }
     ],
     "example": {
@@ -9224,12 +9759,14 @@
       {
         "hanzi": "担",
         "pinyin": "dān",
-        "han_viet": "đảm"
+        "han_viet": "đảm",
+        "gloss": "lo/gánh"
       },
       {
         "hanzi": "心",
         "pinyin": "xīn",
-        "han_viet": "tâm"
+        "han_viet": "tâm",
+        "gloss": "tâm/lòng"
       }
     ],
     "example": {
@@ -9253,12 +9790,14 @@
       {
         "hanzi": "蛋",
         "pinyin": "dàn",
-        "han_viet": "đản"
+        "han_viet": "đản",
+        "gloss": "trứng"
       },
       {
         "hanzi": "糕",
         "pinyin": "gāo",
-        "han_viet": "cao"
+        "han_viet": "cao",
+        "gloss": "bánh"
       }
     ],
     "example": {
@@ -9282,12 +9821,14 @@
       {
         "hanzi": "当",
         "pinyin": "dāng",
-        "han_viet": "đương"
+        "han_viet": "đương",
+        "gloss": "đang/đương"
       },
       {
         "hanzi": "然",
         "pinyin": "rán",
-        "han_viet": "nhiên"
+        "han_viet": "nhiên",
+        "gloss": "nhiên/vậy"
       }
     ],
     "example": {
@@ -9311,7 +9852,8 @@
       {
         "hanzi": "地",
         "pinyin": "de",
-        "han_viet": "địa"
+        "han_viet": "địa",
+        "gloss": "(trợ từ trạng ngữ)"
       }
     ],
     "example": {
@@ -9335,7 +9877,8 @@
       {
         "hanzi": "灯",
         "pinyin": "dēng",
-        "han_viet": "đăng"
+        "han_viet": "đăng",
+        "gloss": "đèn"
       }
     ],
     "example": {
@@ -9359,12 +9902,14 @@
       {
         "hanzi": "地",
         "pinyin": "dì",
-        "han_viet": "địa"
+        "han_viet": "địa",
+        "gloss": "(trợ từ trạng ngữ)"
       },
       {
         "hanzi": "方",
         "pinyin": "fang",
-        "han_viet": "phương"
+        "han_viet": "phương",
+        "gloss": "phương/hướng"
       }
     ],
     "example": {
@@ -9388,12 +9933,14 @@
       {
         "hanzi": "地",
         "pinyin": "dì",
-        "han_viet": "địa"
+        "han_viet": "địa",
+        "gloss": "(trợ từ trạng ngữ)"
       },
       {
         "hanzi": "铁",
         "pinyin": "tiě",
-        "han_viet": "thiết"
+        "han_viet": "thiết",
+        "gloss": "sắt"
       }
     ],
     "example": {
@@ -9401,7 +9948,7 @@
       "pinyin": "Wǒ zuò dìtiě qù shàngbān.",
       "vi": "Tôi đi làm bằng tàu điện ngầm."
     },
-    "note": "Hán-Việt \"địa thiết\"."
+    "note": "Hán-Việt: địa (đất) + thiết (sắt) = sắt dưới đất → tàu điện ngầm."
   },
   {
     "id": "hsk3-052",
@@ -9417,12 +9964,14 @@
       {
         "hanzi": "地",
         "pinyin": "dì",
-        "han_viet": "địa"
+        "han_viet": "địa",
+        "gloss": "(trợ từ trạng ngữ)"
       },
       {
         "hanzi": "图",
         "pinyin": "tú",
-        "han_viet": "đồ"
+        "han_viet": "đồ",
+        "gloss": "đồ/hình"
       }
     ],
     "example": {
@@ -9446,12 +9995,14 @@
       {
         "hanzi": "电",
         "pinyin": "diàn",
-        "han_viet": "điện"
+        "han_viet": "điện",
+        "gloss": "điện"
       },
       {
         "hanzi": "梯",
         "pinyin": "tī",
-        "han_viet": "thê"
+        "han_viet": "thê",
+        "gloss": "thang"
       }
     ],
     "example": {
@@ -9459,7 +10010,7 @@
       "pinyin": "Wǒmen zuò diàntī ba.",
       "vi": "Chúng ta đi thang máy đi."
     },
-    "note": "Hán-Việt \"điện thê\"."
+    "note": "Hán-Việt: điện (điện) + thê (thang) = thang điện."
   },
   {
     "id": "hsk3-054",
@@ -9475,22 +10026,26 @@
       {
         "hanzi": "电",
         "pinyin": "diàn",
-        "han_viet": "điện"
+        "han_viet": "điện",
+        "gloss": "điện"
       },
       {
         "hanzi": "子",
         "pinyin": "zǐ",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       },
       {
         "hanzi": "邮",
         "pinyin": "yóu",
-        "han_viet": "bưu"
+        "han_viet": "bưu",
+        "gloss": "bưu/thư"
       },
       {
         "hanzi": "件",
         "pinyin": "jiàn",
-        "han_viet": "kiện"
+        "han_viet": "kiện",
+        "gloss": "cái"
       }
     ],
     "example": {
@@ -9498,7 +10053,7 @@
       "pinyin": "Wǒ gěi nǐ fā diànzǐ yóujiàn.",
       "vi": "Tôi gửi email cho bạn."
     },
-    "note": "Hán-Việt \"điện tử bưu kiện\"."
+    "note": "Hán-Việt: điện tử (electron) + bưu (bưu/thư) + kiện (vật/gửi) = thư điện tử → email."
   },
   {
     "id": "hsk3-055",
@@ -9514,7 +10069,8 @@
       {
         "hanzi": "东",
         "pinyin": "dōng",
-        "han_viet": "đông"
+        "han_viet": "đông",
+        "gloss": "phía đông"
       }
     ],
     "example": {
@@ -9538,7 +10094,8 @@
       {
         "hanzi": "短",
         "pinyin": "duǎn",
-        "han_viet": "đoản"
+        "han_viet": "đoản",
+        "gloss": "ngắn"
       }
     ],
     "example": {
@@ -9562,7 +10119,8 @@
       {
         "hanzi": "段",
         "pinyin": "duàn",
-        "han_viet": "đoạn"
+        "han_viet": "đoạn",
+        "gloss": "đoạn"
       }
     ],
     "example": {
@@ -9586,12 +10144,14 @@
       {
         "hanzi": "锻",
         "pinyin": "duàn",
-        "han_viet": "đoán"
+        "han_viet": "đoán",
+        "gloss": "rèn"
       },
       {
         "hanzi": "炼",
         "pinyin": "liàn",
-        "han_viet": "luyện"
+        "han_viet": "luyện",
+        "gloss": "luyện"
       }
     ],
     "example": {
@@ -9615,12 +10175,14 @@
       {
         "hanzi": "多",
         "pinyin": "duō",
-        "han_viet": "đa"
+        "han_viet": "đa",
+        "gloss": "nhiều"
       },
       {
         "hanzi": "么",
         "pinyin": "me",
-        "han_viet": "ma"
+        "han_viet": "ma",
+        "gloss": "(hư từ)"
       }
     ],
     "example": {
@@ -9644,7 +10206,8 @@
       {
         "hanzi": "饿",
         "pinyin": "è",
-        "han_viet": "ngạ"
+        "han_viet": "ngạ",
+        "gloss": "đói"
       }
     ],
     "example": {
@@ -9668,12 +10231,14 @@
       {
         "hanzi": "耳",
         "pinyin": "ěr",
-        "han_viet": "nhĩ"
+        "han_viet": "nhĩ",
+        "gloss": "tai"
       },
       {
         "hanzi": "朵",
         "pinyin": "duo",
-        "han_viet": "đóa"
+        "han_viet": "đóa",
+        "gloss": "bông (lượng từ)"
       }
     ],
     "example": {
@@ -9697,7 +10262,8 @@
       {
         "hanzi": "发",
         "pinyin": "fā",
-        "han_viet": "phát"
+        "han_viet": "phát",
+        "gloss": "gửi"
       }
     ],
     "example": {
@@ -9721,12 +10287,14 @@
       {
         "hanzi": "发",
         "pinyin": "fā",
-        "han_viet": "phát"
+        "han_viet": "phát",
+        "gloss": "gửi"
       },
       {
         "hanzi": "烧",
         "pinyin": "shāo",
-        "han_viet": "thiêu"
+        "han_viet": "thiêu",
+        "gloss": "sốt/đốt"
       }
     ],
     "example": {
@@ -9750,12 +10318,14 @@
       {
         "hanzi": "发",
         "pinyin": "fā",
-        "han_viet": "phát"
+        "han_viet": "phát",
+        "gloss": "gửi"
       },
       {
         "hanzi": "现",
         "pinyin": "xiàn",
-        "han_viet": "hiện"
+        "han_viet": "hiện",
+        "gloss": "hiện/bây giờ"
       }
     ],
     "example": {
@@ -9779,12 +10349,14 @@
       {
         "hanzi": "放",
         "pinyin": "fàng",
-        "han_viet": "phóng"
+        "han_viet": "phóng",
+        "gloss": "đặt/để"
       },
       {
         "hanzi": "心",
         "pinyin": "xīn",
-        "han_viet": "tâm"
+        "han_viet": "tâm",
+        "gloss": "tâm/lòng"
       }
     ],
     "example": {
@@ -9808,7 +10380,8 @@
       {
         "hanzi": "分",
         "pinyin": "fēn",
-        "han_viet": "phân"
+        "han_viet": "phân",
+        "gloss": "phút"
       }
     ],
     "example": {
@@ -9832,12 +10405,14 @@
       {
         "hanzi": "分",
         "pinyin": "fēn",
-        "han_viet": "phân"
+        "han_viet": "phân",
+        "gloss": "phút"
       },
       {
         "hanzi": "别",
         "pinyin": "bié",
-        "han_viet": "biệt"
+        "han_viet": "biệt",
+        "gloss": "đừng"
       }
     ],
     "example": {
@@ -9861,12 +10436,14 @@
       {
         "hanzi": "复",
         "pinyin": "fù",
-        "han_viet": "phục"
+        "han_viet": "phục",
+        "gloss": "ôn lại"
       },
       {
         "hanzi": "习",
         "pinyin": "xí",
-        "han_viet": "tập"
+        "han_viet": "tập",
+        "gloss": "tập"
       }
     ],
     "example": {
@@ -9890,12 +10467,14 @@
       {
         "hanzi": "附",
         "pinyin": "fù",
-        "han_viet": "phụ"
+        "han_viet": "phụ",
+        "gloss": "gần"
       },
       {
         "hanzi": "近",
         "pinyin": "jìn",
-        "han_viet": "cận"
+        "han_viet": "cận",
+        "gloss": "gần"
       }
     ],
     "example": {
@@ -9919,12 +10498,14 @@
       {
         "hanzi": "复",
         "pinyin": "fù",
-        "han_viet": "phục"
+        "han_viet": "phục",
+        "gloss": "ôn lại"
       },
       {
         "hanzi": "杂",
         "pinyin": "zá",
-        "han_viet": "tạp"
+        "han_viet": "tạp",
+        "gloss": "tạp/lẫn"
       }
     ],
     "example": {
@@ -9948,12 +10529,14 @@
       {
         "hanzi": "干",
         "pinyin": "gān",
-        "han_viet": "can"
+        "han_viet": "can",
+        "gloss": "khô/làm"
       },
       {
         "hanzi": "净",
         "pinyin": "jìng",
-        "han_viet": "tịnh"
+        "han_viet": "tịnh",
+        "gloss": "sạch/tịnh"
       }
     ],
     "example": {
@@ -9977,12 +10560,14 @@
       {
         "hanzi": "感",
         "pinyin": "gǎn",
-        "han_viet": "cảm"
+        "han_viet": "cảm",
+        "gloss": "cảm thấy"
       },
       {
         "hanzi": "冒",
         "pinyin": "mào",
-        "han_viet": "mạo"
+        "han_viet": "mạo",
+        "gloss": "mạo/mắc"
       }
     ],
     "example": {
@@ -10006,17 +10591,20 @@
       {
         "hanzi": "感",
         "pinyin": "gǎn",
-        "han_viet": "cảm"
+        "han_viet": "cảm",
+        "gloss": "cảm thấy"
       },
       {
         "hanzi": "兴",
         "pinyin": "xìng",
-        "han_viet": "hưng"
+        "han_viet": "hưng",
+        "gloss": "hứng/vui"
       },
       {
         "hanzi": "趣",
         "pinyin": "qù",
-        "han_viet": "thú"
+        "han_viet": "thú",
+        "gloss": "thú/vui"
       }
     ],
     "example": {
@@ -10040,12 +10628,14 @@
       {
         "hanzi": "刚",
         "pinyin": "gāng",
-        "han_viet": "cương"
+        "han_viet": "cương",
+        "gloss": "vừa"
       },
       {
         "hanzi": "才",
         "pinyin": "cái",
-        "han_viet": "tài"
+        "han_viet": "tài",
+        "gloss": "mới"
       }
     ],
     "example": {
@@ -10069,12 +10659,14 @@
       {
         "hanzi": "个",
         "pinyin": "gè",
-        "han_viet": "cá"
+        "han_viet": "cá",
+        "gloss": "cái (lượng từ chung)"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -10098,12 +10690,14 @@
       {
         "hanzi": "根",
         "pinyin": "gēn",
-        "han_viet": "căn"
+        "han_viet": "căn",
+        "gloss": "gốc/căn"
       },
       {
         "hanzi": "据",
         "pinyin": "jù",
-        "han_viet": "cứ"
+        "han_viet": "cứ",
+        "gloss": "cứ/dựa"
       }
     ],
     "example": {
@@ -10127,7 +10721,8 @@
       {
         "hanzi": "跟",
         "pinyin": "gēn",
-        "han_viet": "cân"
+        "han_viet": "cân",
+        "gloss": "với"
       }
     ],
     "example": {
@@ -10151,12 +10746,14 @@
       {
         "hanzi": "公",
         "pinyin": "gōng",
-        "han_viet": "công"
+        "han_viet": "công",
+        "gloss": "công/chung"
       },
       {
         "hanzi": "园",
         "pinyin": "yuán",
-        "han_viet": "viên"
+        "han_viet": "viên",
+        "gloss": "vườn"
       }
     ],
     "example": {
@@ -10180,12 +10777,14 @@
       {
         "hanzi": "故",
         "pinyin": "gù",
-        "han_viet": "cố"
+        "han_viet": "cố",
+        "gloss": "cũ/câu chuyện"
       },
       {
         "hanzi": "事",
         "pinyin": "shi",
-        "han_viet": "sự"
+        "han_viet": "sự",
+        "gloss": "việc/sự"
       }
     ],
     "example": {
@@ -10209,12 +10808,14 @@
       {
         "hanzi": "刮",
         "pinyin": "guā",
-        "han_viet": "quát"
+        "han_viet": "quát",
+        "gloss": "thổi/quật"
       },
       {
         "hanzi": "风",
         "pinyin": "fēng",
-        "han_viet": "phong"
+        "han_viet": "phong",
+        "gloss": "gió"
       }
     ],
     "example": {
@@ -10238,7 +10839,8 @@
       {
         "hanzi": "关",
         "pinyin": "guān",
-        "han_viet": "quan"
+        "han_viet": "quan",
+        "gloss": "đóng"
       }
     ],
     "example": {
@@ -10262,12 +10864,14 @@
       {
         "hanzi": "关",
         "pinyin": "guān",
-        "han_viet": "quan"
+        "han_viet": "quan",
+        "gloss": "đóng"
       },
       {
         "hanzi": "于",
         "pinyin": "yú",
-        "han_viet": "vu"
+        "han_viet": "vu",
+        "gloss": "với/ở"
       }
     ],
     "example": {
@@ -10291,12 +10895,14 @@
       {
         "hanzi": "害",
         "pinyin": "hài",
-        "han_viet": "hại"
+        "han_viet": "hại",
+        "gloss": "hại/sợ"
       },
       {
         "hanzi": "怕",
         "pinyin": "pà",
-        "han_viet": "phạ"
+        "han_viet": "phạ",
+        "gloss": "sợ"
       }
     ],
     "example": {
@@ -10320,12 +10926,14 @@
       {
         "hanzi": "黑",
         "pinyin": "hēi",
-        "han_viet": "hắc"
+        "han_viet": "hắc",
+        "gloss": "đen"
       },
       {
         "hanzi": "板",
         "pinyin": "bǎn",
-        "han_viet": "bản"
+        "han_viet": "bản",
+        "gloss": "bảng/tấm"
       }
     ],
     "example": {
@@ -10349,12 +10957,14 @@
       {
         "hanzi": "后",
         "pinyin": "hòu",
-        "han_viet": "hậu"
+        "han_viet": "hậu",
+        "gloss": "sau"
       },
       {
         "hanzi": "来",
         "pinyin": "lái",
-        "han_viet": "lai"
+        "han_viet": "lai",
+        "gloss": "đến"
       }
     ],
     "example": {
@@ -10378,12 +10988,14 @@
       {
         "hanzi": "护",
         "pinyin": "hù",
-        "han_viet": "hộ"
+        "han_viet": "hộ",
+        "gloss": "hộ/bảo vệ"
       },
       {
         "hanzi": "照",
         "pinyin": "zhào",
-        "han_viet": "chiếu"
+        "han_viet": "chiếu",
+        "gloss": "chiếu/giấy"
       }
     ],
     "example": {
@@ -10407,7 +11019,8 @@
       {
         "hanzi": "花",
         "pinyin": "huā",
-        "han_viet": "hoa"
+        "han_viet": "hoa",
+        "gloss": "hoa"
       }
     ],
     "example": {
@@ -10431,7 +11044,8 @@
       {
         "hanzi": "画",
         "pinyin": "huà",
-        "han_viet": "hoạ"
+        "han_viet": "hoạ",
+        "gloss": "vẽ"
       }
     ],
     "example": {
@@ -10455,7 +11069,8 @@
       {
         "hanzi": "坏",
         "pinyin": "huài",
-        "han_viet": "hoại"
+        "han_viet": "hoại",
+        "gloss": "hỏng"
       }
     ],
     "example": {
@@ -10479,12 +11094,14 @@
       {
         "hanzi": "欢",
         "pinyin": "huān",
-        "han_viet": "hoan"
+        "han_viet": "hoan",
+        "gloss": "vui/hoan"
       },
       {
         "hanzi": "迎",
         "pinyin": "yíng",
-        "han_viet": "nghênh"
+        "han_viet": "nghênh",
+        "gloss": "đón"
       }
     ],
     "example": {
@@ -10508,7 +11125,8 @@
       {
         "hanzi": "还",
         "pinyin": "huán",
-        "han_viet": "hoàn"
+        "han_viet": "hoàn",
+        "gloss": "trả lại"
       }
     ],
     "example": {
@@ -10532,12 +11150,14 @@
       {
         "hanzi": "环",
         "pinyin": "huán",
-        "han_viet": "hoàn"
+        "han_viet": "hoàn",
+        "gloss": "vòng quanh"
       },
       {
         "hanzi": "境",
         "pinyin": "jìng",
-        "han_viet": "cảnh"
+        "han_viet": "cảnh",
+        "gloss": "cảnh/môi trường"
       }
     ],
     "example": {
@@ -10561,7 +11181,8 @@
       {
         "hanzi": "换",
         "pinyin": "huàn",
-        "han_viet": "hoán"
+        "han_viet": "hoán",
+        "gloss": "đổi"
       }
     ],
     "example": {
@@ -10585,12 +11206,14 @@
       {
         "hanzi": "黄",
         "pinyin": "huáng",
-        "han_viet": "hoàng"
+        "han_viet": "hoàng",
+        "gloss": "vàng/hoàng"
       },
       {
         "hanzi": "河",
         "pinyin": "hé",
-        "han_viet": "hà"
+        "han_viet": "hà",
+        "gloss": "sông"
       }
     ],
     "example": {
@@ -10614,12 +11237,14 @@
       {
         "hanzi": "回",
         "pinyin": "huí",
-        "han_viet": "hồi"
+        "han_viet": "hồi",
+        "gloss": "về"
       },
       {
         "hanzi": "答",
         "pinyin": "dá",
-        "han_viet": "đáp"
+        "han_viet": "đáp",
+        "gloss": "đáp/trả lời"
       }
     ],
     "example": {
@@ -10643,12 +11268,14 @@
       {
         "hanzi": "会",
         "pinyin": "huì",
-        "han_viet": "hội"
+        "han_viet": "hội",
+        "gloss": "biết"
       },
       {
         "hanzi": "议",
         "pinyin": "yì",
-        "han_viet": "nghị"
+        "han_viet": "nghị",
+        "gloss": "bàn/nghị"
       }
     ],
     "example": {
@@ -10672,12 +11299,14 @@
       {
         "hanzi": "或",
         "pinyin": "huò",
-        "han_viet": "hoặc"
+        "han_viet": "hoặc",
+        "gloss": "hoặc"
       },
       {
         "hanzi": "者",
         "pinyin": "zhě",
-        "han_viet": "giả"
+        "han_viet": "giả",
+        "gloss": "người/vật"
       }
     ],
     "example": {
@@ -10701,12 +11330,14 @@
       {
         "hanzi": "几",
         "pinyin": "jī",
-        "han_viet": "kỉ"
+        "han_viet": "kỉ",
+        "gloss": "mấy"
       },
       {
         "hanzi": "乎",
         "pinyin": "hū",
-        "han_viet": "hồ"
+        "han_viet": "hồ",
+        "gloss": "hồ/hầu như"
       }
     ],
     "example": {
@@ -10730,12 +11361,14 @@
       {
         "hanzi": "机",
         "pinyin": "jī",
-        "han_viet": "cơ"
+        "han_viet": "cơ",
+        "gloss": "máy"
       },
       {
         "hanzi": "会",
         "pinyin": "huì",
-        "han_viet": "hội"
+        "han_viet": "hội",
+        "gloss": "biết"
       }
     ],
     "example": {
@@ -10759,7 +11392,8 @@
       {
         "hanzi": "极",
         "pinyin": "jí",
-        "han_viet": "cực"
+        "han_viet": "cực",
+        "gloss": "cực"
       }
     ],
     "example": {
@@ -10783,12 +11417,14 @@
       {
         "hanzi": "记",
         "pinyin": "jì",
-        "han_viet": "kí"
+        "han_viet": "kí",
+        "gloss": "ghi nhớ"
       },
       {
         "hanzi": "得",
         "pinyin": "de",
-        "han_viet": "đắc"
+        "han_viet": "đắc",
+        "gloss": "(trợ từ mức độ)"
       }
     ],
     "example": {
@@ -10812,12 +11448,14 @@
       {
         "hanzi": "季",
         "pinyin": "jì",
-        "han_viet": "quý"
+        "han_viet": "quý",
+        "gloss": "mùa/quý"
       },
       {
         "hanzi": "节",
         "pinyin": "jié",
-        "han_viet": "tiết"
+        "han_viet": "tiết",
+        "gloss": "tiết/lễ"
       }
     ],
     "example": {
@@ -10841,12 +11479,14 @@
       {
         "hanzi": "检",
         "pinyin": "jiǎn",
-        "han_viet": "kiểm"
+        "han_viet": "kiểm",
+        "gloss": "kiểm/tra"
       },
       {
         "hanzi": "查",
         "pinyin": "chá",
-        "han_viet": "tra"
+        "han_viet": "tra",
+        "gloss": "tra/tìm"
       }
     ],
     "example": {
@@ -10870,12 +11510,14 @@
       {
         "hanzi": "简",
         "pinyin": "jiǎn",
-        "han_viet": "giản"
+        "han_viet": "giản",
+        "gloss": "đơn giản"
       },
       {
         "hanzi": "单",
         "pinyin": "dān",
-        "han_viet": "đơn"
+        "han_viet": "đơn",
+        "gloss": "đơn/danh sách"
       }
     ],
     "example": {
@@ -10899,12 +11541,14 @@
       {
         "hanzi": "见",
         "pinyin": "jiàn",
-        "han_viet": "kiến"
+        "han_viet": "kiến",
+        "gloss": "thấy/kiến"
       },
       {
         "hanzi": "面",
         "pinyin": "miàn",
-        "han_viet": "diện"
+        "han_viet": "diện",
+        "gloss": "mì/mặt"
       }
     ],
     "example": {
@@ -10928,12 +11572,14 @@
       {
         "hanzi": "健",
         "pinyin": "jiàn",
-        "han_viet": "kiện"
+        "han_viet": "kiện",
+        "gloss": "khoẻ/mạnh"
       },
       {
         "hanzi": "康",
         "pinyin": "kāng",
-        "han_viet": "khang"
+        "han_viet": "khang",
+        "gloss": "khoẻ"
       }
     ],
     "example": {
@@ -10957,7 +11603,8 @@
       {
         "hanzi": "讲",
         "pinyin": "jiǎng",
-        "han_viet": "giảng"
+        "han_viet": "giảng",
+        "gloss": "giảng"
       }
     ],
     "example": {
@@ -10981,7 +11628,8 @@
       {
         "hanzi": "教",
         "pinyin": "jiāo",
-        "han_viet": "giáo"
+        "han_viet": "giáo",
+        "gloss": "dạy"
       }
     ],
     "example": {
@@ -11005,7 +11653,8 @@
       {
         "hanzi": "角",
         "pinyin": "jiǎo",
-        "han_viet": "giác"
+        "han_viet": "giác",
+        "gloss": "góc"
       }
     ],
     "example": {
@@ -11029,7 +11678,8 @@
       {
         "hanzi": "脚",
         "pinyin": "jiǎo",
-        "han_viet": "cước"
+        "han_viet": "cước",
+        "gloss": "chân"
       }
     ],
     "example": {
@@ -11053,7 +11703,8 @@
       {
         "hanzi": "接",
         "pinyin": "jiē",
-        "han_viet": "tiếp"
+        "han_viet": "tiếp",
+        "gloss": "đón"
       }
     ],
     "example": {
@@ -11077,12 +11728,14 @@
       {
         "hanzi": "街",
         "pinyin": "jiē",
-        "han_viet": "nhai"
+        "han_viet": "nhai",
+        "gloss": "phố"
       },
       {
         "hanzi": "道",
         "pinyin": "dào",
-        "han_viet": "đạo"
+        "han_viet": "đạo",
+        "gloss": "đạo/đường"
       }
     ],
     "example": {
@@ -11106,12 +11759,14 @@
       {
         "hanzi": "结",
         "pinyin": "jié",
-        "han_viet": "kết"
+        "han_viet": "kết",
+        "gloss": "kết"
       },
       {
         "hanzi": "婚",
         "pinyin": "hūn",
-        "han_viet": "hôn"
+        "han_viet": "hôn",
+        "gloss": "hôn cưới"
       }
     ],
     "example": {
@@ -11135,12 +11790,14 @@
       {
         "hanzi": "结",
         "pinyin": "jié",
-        "han_viet": "kết"
+        "han_viet": "kết",
+        "gloss": "kết"
       },
       {
         "hanzi": "束",
         "pinyin": "shù",
-        "han_viet": "thúc"
+        "han_viet": "thúc",
+        "gloss": "kết thúc"
       }
     ],
     "example": {
@@ -11164,12 +11821,14 @@
       {
         "hanzi": "节",
         "pinyin": "jié",
-        "han_viet": "tiết"
+        "han_viet": "tiết",
+        "gloss": "tiết/lễ"
       },
       {
         "hanzi": "目",
         "pinyin": "mù",
-        "han_viet": "mục"
+        "han_viet": "mục",
+        "gloss": "mục"
       }
     ],
     "example": {
@@ -11193,12 +11852,14 @@
       {
         "hanzi": "节",
         "pinyin": "jié",
-        "han_viet": "tiết"
+        "han_viet": "tiết",
+        "gloss": "tiết/lễ"
       },
       {
         "hanzi": "日",
         "pinyin": "rì",
-        "han_viet": "nhật"
+        "han_viet": "nhật",
+        "gloss": "ngày"
       }
     ],
     "example": {
@@ -11222,12 +11883,14 @@
       {
         "hanzi": "解",
         "pinyin": "jiě",
-        "han_viet": "giải"
+        "han_viet": "giải",
+        "gloss": "giải/quyết"
       },
       {
         "hanzi": "决",
         "pinyin": "jué",
-        "han_viet": "quyết"
+        "han_viet": "quyết",
+        "gloss": "quyết"
       }
     ],
     "example": {
@@ -11251,7 +11914,8 @@
       {
         "hanzi": "借",
         "pinyin": "jiè",
-        "han_viet": "tá"
+        "han_viet": "tá",
+        "gloss": "mượn"
       }
     ],
     "example": {
@@ -11275,12 +11939,14 @@
       {
         "hanzi": "经",
         "pinyin": "jīng",
-        "han_viet": "kinh"
+        "han_viet": "kinh",
+        "gloss": "kinh/trải qua"
       },
       {
         "hanzi": "常",
         "pinyin": "cháng",
-        "han_viet": "thường"
+        "han_viet": "thường",
+        "gloss": "thường"
       }
     ],
     "example": {
@@ -11304,12 +11970,14 @@
       {
         "hanzi": "经",
         "pinyin": "jīng",
-        "han_viet": "kinh"
+        "han_viet": "kinh",
+        "gloss": "kinh/trải qua"
       },
       {
         "hanzi": "过",
         "pinyin": "guò",
-        "han_viet": "quá"
+        "han_viet": "quá",
+        "gloss": "(trợ từ đã từng)"
       }
     ],
     "example": {
@@ -11333,12 +12001,14 @@
       {
         "hanzi": "经",
         "pinyin": "jīng",
-        "han_viet": "kinh"
+        "han_viet": "kinh",
+        "gloss": "kinh/trải qua"
       },
       {
         "hanzi": "理",
         "pinyin": "lǐ",
-        "han_viet": "lí"
+        "han_viet": "lí",
+        "gloss": "lý/quản"
       }
     ],
     "example": {
@@ -11362,7 +12032,8 @@
       {
         "hanzi": "久",
         "pinyin": "jiǔ",
-        "han_viet": "cửu"
+        "han_viet": "cửu",
+        "gloss": "lâu (thời gian)"
       }
     ],
     "example": {
@@ -11386,7 +12057,8 @@
       {
         "hanzi": "旧",
         "pinyin": "jiù",
-        "han_viet": "cựu"
+        "han_viet": "cựu",
+        "gloss": "cũ"
       }
     ],
     "example": {
@@ -11410,12 +12082,14 @@
       {
         "hanzi": "句",
         "pinyin": "jù",
-        "han_viet": "cú"
+        "han_viet": "cú",
+        "gloss": "câu"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -11439,12 +12113,14 @@
       {
         "hanzi": "决",
         "pinyin": "jué",
-        "han_viet": "quyết"
+        "han_viet": "quyết",
+        "gloss": "quyết"
       },
       {
         "hanzi": "定",
         "pinyin": "dìng",
-        "han_viet": "định"
+        "han_viet": "định",
+        "gloss": "định"
       }
     ],
     "example": {
@@ -11468,12 +12144,14 @@
       {
         "hanzi": "可",
         "pinyin": "kě",
-        "han_viet": "khả"
+        "han_viet": "khả",
+        "gloss": "có thể"
       },
       {
         "hanzi": "爱",
         "pinyin": "ài",
-        "han_viet": "ái"
+        "han_viet": "ái",
+        "gloss": "yêu"
       }
     ],
     "example": {
@@ -11481,7 +12159,7 @@
       "pinyin": "Zhège háizi hěn kě'ài.",
       "vi": "Đứa trẻ này rất đáng yêu."
     },
-    "note": "Hán-Việt \"khả ái\" — giống tiếng Việt."
+    "note": "Hán-Việt: khả (đáng) + ái (yêu) = đáng yêu. Giống tiếng Việt \"khả ái\"."
   },
   {
     "id": "hsk3-127",
@@ -11497,7 +12175,8 @@
       {
         "hanzi": "渴",
         "pinyin": "kě",
-        "han_viet": "khát"
+        "han_viet": "khát",
+        "gloss": "khát"
       }
     ],
     "example": {
@@ -11521,7 +12200,8 @@
       {
         "hanzi": "刻",
         "pinyin": "kè",
-        "han_viet": "khắc"
+        "han_viet": "khắc",
+        "gloss": "khắc (15 phút)"
       }
     ],
     "example": {
@@ -11545,12 +12225,14 @@
       {
         "hanzi": "客",
         "pinyin": "kè",
-        "han_viet": "khách"
+        "han_viet": "khách",
+        "gloss": "khách"
       },
       {
         "hanzi": "人",
         "pinyin": "rén",
-        "han_viet": "nhân"
+        "han_viet": "nhân",
+        "gloss": "người"
       }
     ],
     "example": {
@@ -11574,12 +12256,14 @@
       {
         "hanzi": "空",
         "pinyin": "kōng",
-        "han_viet": "không"
+        "han_viet": "không",
+        "gloss": "trống/không"
       },
       {
         "hanzi": "调",
         "pinyin": "tiáo",
-        "han_viet": "điều"
+        "han_viet": "điều",
+        "gloss": "điều chỉnh"
       }
     ],
     "example": {
@@ -11587,7 +12271,7 @@
       "pinyin": "Qǐng kāi kōngtiáo.",
       "vi": "Xin bật điều hòa."
     },
-    "note": "Hán-Việt \"không điều\"."
+    "note": "Hán-Việt: không (không khí) + điều (điều chỉnh) = điều hòa không khí."
   },
   {
     "id": "hsk3-131",
@@ -11603,7 +12287,8 @@
       {
         "hanzi": "口",
         "pinyin": "kǒu",
-        "han_viet": "khẩu"
+        "han_viet": "khẩu",
+        "gloss": "miệng"
       }
     ],
     "example": {
@@ -11627,7 +12312,8 @@
       {
         "hanzi": "哭",
         "pinyin": "kū",
-        "han_viet": "khốc"
+        "han_viet": "khốc",
+        "gloss": "khóc"
       }
     ],
     "example": {
@@ -11651,12 +12337,14 @@
       {
         "hanzi": "裤",
         "pinyin": "kù",
-        "han_viet": "khố"
+        "han_viet": "khố",
+        "gloss": "quần"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -11680,12 +12368,14 @@
       {
         "hanzi": "筷",
         "pinyin": "kuài",
-        "han_viet": "khoái"
+        "han_viet": "khoái",
+        "gloss": "đũa"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -11709,7 +12399,8 @@
       {
         "hanzi": "蓝",
         "pinyin": "lán",
-        "han_viet": "lam"
+        "han_viet": "lam",
+        "gloss": "xanh lam"
       }
     ],
     "example": {
@@ -11733,7 +12424,8 @@
       {
         "hanzi": "老",
         "pinyin": "lǎo",
-        "han_viet": "lão"
+        "han_viet": "lão",
+        "gloss": "già"
       }
     ],
     "example": {
@@ -11757,12 +12449,14 @@
       {
         "hanzi": "离",
         "pinyin": "lí",
-        "han_viet": "li"
+        "han_viet": "li",
+        "gloss": "cách"
       },
       {
         "hanzi": "开",
         "pinyin": "kāi",
-        "han_viet": "khai"
+        "han_viet": "khai",
+        "gloss": "mở"
       }
     ],
     "example": {
@@ -11786,12 +12480,14 @@
       {
         "hanzi": "礼",
         "pinyin": "lǐ",
-        "han_viet": "lễ"
+        "han_viet": "lễ",
+        "gloss": "lễ"
       },
       {
         "hanzi": "物",
         "pinyin": "wù",
-        "han_viet": "vật"
+        "han_viet": "vật",
+        "gloss": "vật"
       }
     ],
     "example": {
@@ -11815,12 +12511,14 @@
       {
         "hanzi": "历",
         "pinyin": "lì",
-        "han_viet": "lịch"
+        "han_viet": "lịch",
+        "gloss": "trải/lịch"
       },
       {
         "hanzi": "史",
         "pinyin": "shǐ",
-        "han_viet": "sử"
+        "han_viet": "sử",
+        "gloss": "sử"
       }
     ],
     "example": {
@@ -11844,7 +12542,8 @@
       {
         "hanzi": "脸",
         "pinyin": "liǎn",
-        "han_viet": "kiểm"
+        "han_viet": "kiểm",
+        "gloss": "mặt"
       }
     ],
     "example": {
@@ -11868,12 +12567,14 @@
       {
         "hanzi": "练",
         "pinyin": "liàn",
-        "han_viet": "luyện"
+        "han_viet": "luyện",
+        "gloss": "luyện"
       },
       {
         "hanzi": "习",
         "pinyin": "xí",
-        "han_viet": "tập"
+        "han_viet": "tập",
+        "gloss": "tập"
       }
     ],
     "example": {
@@ -11897,7 +12598,8 @@
       {
         "hanzi": "辆",
         "pinyin": "liàng",
-        "han_viet": "lượng"
+        "han_viet": "lượng",
+        "gloss": "chiếc (lượng từ xe)"
       }
     ],
     "example": {
@@ -11921,12 +12623,14 @@
       {
         "hanzi": "聊",
         "pinyin": "liáo",
-        "han_viet": "liêu"
+        "han_viet": "liêu",
+        "gloss": "trò chuyện"
       },
       {
         "hanzi": "天",
         "pinyin": "tiān",
-        "han_viet": "thiên"
+        "han_viet": "thiên",
+        "gloss": "trời/ngày"
       }
     ],
     "example": {
@@ -11950,12 +12654,14 @@
       {
         "hanzi": "了",
         "pinyin": "liǎo",
-        "han_viet": "liễu"
+        "han_viet": "liễu",
+        "gloss": "đã"
       },
       {
         "hanzi": "解",
         "pinyin": "jiě",
-        "han_viet": "giải"
+        "han_viet": "giải",
+        "gloss": "giải/quyết"
       }
     ],
     "example": {
@@ -11979,12 +12685,14 @@
       {
         "hanzi": "邻",
         "pinyin": "lín",
-        "han_viet": "lân"
+        "han_viet": "lân",
+        "gloss": "láng giềng"
       },
       {
         "hanzi": "居",
         "pinyin": "jū",
-        "han_viet": "cư"
+        "han_viet": "cư",
+        "gloss": "cư/ở"
       }
     ],
     "example": {
@@ -12008,12 +12716,14 @@
       {
         "hanzi": "留",
         "pinyin": "liú",
-        "han_viet": "lưu"
+        "han_viet": "lưu",
+        "gloss": "lưu/ở lại"
       },
       {
         "hanzi": "学",
         "pinyin": "xué",
-        "han_viet": "học"
+        "han_viet": "học",
+        "gloss": "học"
       }
     ],
     "example": {
@@ -12037,7 +12747,8 @@
       {
         "hanzi": "楼",
         "pinyin": "lóu",
-        "han_viet": "lâu"
+        "han_viet": "lâu",
+        "gloss": "tòa nhà"
       }
     ],
     "example": {
@@ -12061,7 +12772,8 @@
       {
         "hanzi": "绿",
         "pinyin": "lǜ",
-        "han_viet": "lục"
+        "han_viet": "lục",
+        "gloss": "xanh lá"
       }
     ],
     "example": {
@@ -12085,7 +12797,8 @@
       {
         "hanzi": "马",
         "pinyin": "mǎ",
-        "han_viet": "mã"
+        "han_viet": "mã",
+        "gloss": "ngựa"
       }
     ],
     "example": {
@@ -12109,12 +12822,14 @@
       {
         "hanzi": "马",
         "pinyin": "mǎ",
-        "han_viet": "mã"
+        "han_viet": "mã",
+        "gloss": "ngựa"
       },
       {
         "hanzi": "上",
         "pinyin": "shàng",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       }
     ],
     "example": {
@@ -12138,12 +12853,14 @@
       {
         "hanzi": "满",
         "pinyin": "mǎn",
-        "han_viet": "mãn"
+        "han_viet": "mãn",
+        "gloss": "đầy/mãn"
       },
       {
         "hanzi": "意",
         "pinyin": "yì",
-        "han_viet": "ý"
+        "han_viet": "ý",
+        "gloss": "ý"
       }
     ],
     "example": {
@@ -12167,12 +12884,14 @@
       {
         "hanzi": "帽",
         "pinyin": "mào",
-        "han_viet": "mạo"
+        "han_viet": "mạo",
+        "gloss": "mũ"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -12196,7 +12915,8 @@
       {
         "hanzi": "米",
         "pinyin": "mǐ",
-        "han_viet": "mễ"
+        "han_viet": "mễ",
+        "gloss": "gạo"
       }
     ],
     "example": {
@@ -12220,12 +12940,14 @@
       {
         "hanzi": "面",
         "pinyin": "miàn",
-        "han_viet": "diện"
+        "han_viet": "diện",
+        "gloss": "mì/mặt"
       },
       {
         "hanzi": "包",
         "pinyin": "bāo",
-        "han_viet": "bao"
+        "han_viet": "bao",
+        "gloss": "túi"
       }
     ],
     "example": {
@@ -12233,7 +12955,7 @@
       "pinyin": "Wǒ zǎocān chī miànbāo.",
       "vi": "Bữa sáng tôi ăn bánh mì."
     },
-    "note": "Hán-Việt \"diện bao\"."
+    "note": "Hán-Việt: diện (mì/bột) + bao (bao/gói) = bánh mì (từ phiên âm một phần)."
   },
   {
     "id": "hsk3-155",
@@ -12249,12 +12971,14 @@
       {
         "hanzi": "明",
         "pinyin": "míng",
-        "han_viet": "minh"
+        "han_viet": "minh",
+        "gloss": "rõ/sáng"
       },
       {
         "hanzi": "白",
         "pinyin": "bai",
-        "han_viet": "bạch"
+        "han_viet": "bạch",
+        "gloss": "trắng"
       }
     ],
     "example": {
@@ -12278,7 +13002,8 @@
       {
         "hanzi": "拿",
         "pinyin": "ná",
-        "han_viet": "nã"
+        "han_viet": "nã",
+        "gloss": "cầm"
       }
     ],
     "example": {
@@ -12302,12 +13027,14 @@
       {
         "hanzi": "奶",
         "pinyin": "nǎi",
-        "han_viet": "nãi"
+        "han_viet": "nãi",
+        "gloss": "bà/sữa"
       },
       {
         "hanzi": "奶",
         "pinyin": "nai",
-        "han_viet": "nãi"
+        "han_viet": "nãi",
+        "gloss": "bà/sữa"
       }
     ],
     "example": {
@@ -12331,7 +13058,8 @@
       {
         "hanzi": "南",
         "pinyin": "nán",
-        "han_viet": "nam"
+        "han_viet": "nam",
+        "gloss": "phía nam"
       }
     ],
     "example": {
@@ -12355,12 +13083,14 @@
       {
         "hanzi": "难",
         "pinyin": "nán",
-        "han_viet": "nan"
+        "han_viet": "nan",
+        "gloss": "khó"
       },
       {
         "hanzi": "过",
         "pinyin": "guò",
-        "han_viet": "quá"
+        "han_viet": "quá",
+        "gloss": "(trợ từ đã từng)"
       }
     ],
     "example": {
@@ -12384,12 +13114,14 @@
       {
         "hanzi": "年",
         "pinyin": "nián",
-        "han_viet": "niên"
+        "han_viet": "niên",
+        "gloss": "năm"
       },
       {
         "hanzi": "级",
         "pinyin": "jí",
-        "han_viet": "cấp"
+        "han_viet": "cấp",
+        "gloss": "cấp/bậc"
       }
     ],
     "example": {
@@ -12413,12 +13145,14 @@
       {
         "hanzi": "年",
         "pinyin": "nián",
-        "han_viet": "niên"
+        "han_viet": "niên",
+        "gloss": "năm"
       },
       {
         "hanzi": "轻",
         "pinyin": "qīng",
-        "han_viet": "khinh"
+        "han_viet": "khinh",
+        "gloss": "nhẹ"
       }
     ],
     "example": {
@@ -12442,7 +13176,8 @@
       {
         "hanzi": "鸟",
         "pinyin": "niǎo",
-        "han_viet": "điểu"
+        "han_viet": "điểu",
+        "gloss": "chim"
       }
     ],
     "example": {
@@ -12466,12 +13201,14 @@
       {
         "hanzi": "努",
         "pinyin": "nǔ",
-        "han_viet": "nỗ"
+        "han_viet": "nỗ",
+        "gloss": "nỗ lực"
       },
       {
         "hanzi": "力",
         "pinyin": "lì",
-        "han_viet": "lực"
+        "han_viet": "lực",
+        "gloss": "sức/lực"
       }
     ],
     "example": {
@@ -12495,12 +13232,14 @@
       {
         "hanzi": "爬",
         "pinyin": "pá",
-        "han_viet": "ba"
+        "han_viet": "ba",
+        "gloss": "leo"
       },
       {
         "hanzi": "山",
         "pinyin": "shān",
-        "han_viet": "sơn"
+        "han_viet": "sơn",
+        "gloss": "núi"
       }
     ],
     "example": {
@@ -12524,12 +13263,14 @@
       {
         "hanzi": "盘",
         "pinyin": "pán",
-        "han_viet": "bàn"
+        "han_viet": "bàn",
+        "gloss": "đĩa/mâm"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -12553,7 +13294,8 @@
       {
         "hanzi": "胖",
         "pinyin": "pàng",
-        "han_viet": "bàn"
+        "han_viet": "bàn",
+        "gloss": "béo"
       }
     ],
     "example": {
@@ -12577,12 +13319,14 @@
       {
         "hanzi": "皮",
         "pinyin": "pí",
-        "han_viet": "bì"
+        "han_viet": "bì",
+        "gloss": "da"
       },
       {
         "hanzi": "鞋",
         "pinyin": "xié",
-        "han_viet": "hài"
+        "han_viet": "hài",
+        "gloss": "giày"
       }
     ],
     "example": {
@@ -12606,12 +13350,14 @@
       {
         "hanzi": "啤",
         "pinyin": "pí",
-        "han_viet": "bì"
+        "han_viet": "bì",
+        "gloss": "bia"
       },
       {
         "hanzi": "酒",
         "pinyin": "jiǔ",
-        "han_viet": "tửu"
+        "han_viet": "tửu",
+        "gloss": "rượu"
       }
     ],
     "example": {
@@ -12619,7 +13365,7 @@
       "pinyin": "Tā xǐhuan hē píjiǔ.",
       "vi": "Anh ấy thích uống bia."
     },
-    "note": "Hán-Việt \"bì tửu\"."
+    "note": "Hán-Việt: bì tửu. Từ phiên âm \"beer\"; ghi để nhớ chữ, không phải nghĩa ghép."
   },
   {
     "id": "hsk3-169",
@@ -12635,12 +13381,14 @@
       {
         "hanzi": "瓶",
         "pinyin": "píng",
-        "han_viet": "bình"
+        "han_viet": "bình",
+        "gloss": "chai/lọ"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -12664,12 +13412,14 @@
       {
         "hanzi": "其",
         "pinyin": "qí",
-        "han_viet": "kì"
+        "han_viet": "kì",
+        "gloss": "kì/khác"
       },
       {
         "hanzi": "实",
         "pinyin": "shí",
-        "han_viet": "thực"
+        "han_viet": "thực",
+        "gloss": "thực/thật"
       }
     ],
     "example": {
@@ -12693,12 +13443,14 @@
       {
         "hanzi": "其",
         "pinyin": "qí",
-        "han_viet": "kì"
+        "han_viet": "kì",
+        "gloss": "kì/khác"
       },
       {
         "hanzi": "他",
         "pinyin": "tā",
-        "han_viet": "tha"
+        "han_viet": "tha",
+        "gloss": "anh ấy"
       }
     ],
     "example": {
@@ -12722,12 +13474,14 @@
       {
         "hanzi": "奇",
         "pinyin": "qí",
-        "han_viet": "kì"
+        "han_viet": "kì",
+        "gloss": "kỳ lạ"
       },
       {
         "hanzi": "怪",
         "pinyin": "guài",
-        "han_viet": "quái"
+        "han_viet": "quái",
+        "gloss": "quái/lạ"
       }
     ],
     "example": {
@@ -12751,7 +13505,8 @@
       {
         "hanzi": "骑",
         "pinyin": "qí",
-        "han_viet": "kỵ"
+        "han_viet": "kỵ",
+        "gloss": "cưỡi"
       }
     ],
     "example": {
@@ -12775,12 +13530,14 @@
       {
         "hanzi": "起",
         "pinyin": "qǐ",
-        "han_viet": "khởi"
+        "han_viet": "khởi",
+        "gloss": "lên/khởi"
       },
       {
         "hanzi": "飞",
         "pinyin": "fēi",
-        "han_viet": "phi"
+        "han_viet": "phi",
+        "gloss": "bay"
       }
     ],
     "example": {
@@ -12804,12 +13561,14 @@
       {
         "hanzi": "起",
         "pinyin": "qǐ",
-        "han_viet": "khởi"
+        "han_viet": "khởi",
+        "gloss": "lên/khởi"
       },
       {
         "hanzi": "来",
         "pinyin": "lái",
-        "han_viet": "lai"
+        "han_viet": "lai",
+        "gloss": "đến"
       }
     ],
     "example": {
@@ -12833,12 +13592,14 @@
       {
         "hanzi": "清",
         "pinyin": "qīng",
-        "han_viet": "thanh"
+        "han_viet": "thanh",
+        "gloss": "rõ/thanh"
       },
       {
         "hanzi": "楚",
         "pinyin": "chu",
-        "han_viet": "sở"
+        "han_viet": "sở",
+        "gloss": "rõ ràng"
       }
     ],
     "example": {
@@ -12862,12 +13623,14 @@
       {
         "hanzi": "请",
         "pinyin": "qǐng",
-        "han_viet": "thỉnh"
+        "han_viet": "thỉnh",
+        "gloss": "mời"
       },
       {
         "hanzi": "假",
         "pinyin": "jià",
-        "han_viet": "giả"
+        "han_viet": "giả",
+        "gloss": "nghỉ/giả"
       }
     ],
     "example": {
@@ -12891,7 +13654,8 @@
       {
         "hanzi": "秋",
         "pinyin": "qiū",
-        "han_viet": "thu"
+        "han_viet": "thu",
+        "gloss": "mùa thu"
       }
     ],
     "example": {
@@ -12915,12 +13679,14 @@
       {
         "hanzi": "裙",
         "pinyin": "qún",
-        "han_viet": "quần"
+        "han_viet": "quần",
+        "gloss": "váy"
       },
       {
         "hanzi": "子",
         "pinyin": "zi",
-        "han_viet": "tử"
+        "han_viet": "tử",
+        "gloss": "con/tử (hậu tố)"
       }
     ],
     "example": {
@@ -12944,12 +13710,14 @@
       {
         "hanzi": "然",
         "pinyin": "rán",
-        "han_viet": "nhiên"
+        "han_viet": "nhiên",
+        "gloss": "nhiên/vậy"
       },
       {
         "hanzi": "后",
         "pinyin": "hòu",
-        "han_viet": "hậu"
+        "han_viet": "hậu",
+        "gloss": "sau"
       }
     ],
     "example": {
@@ -12973,12 +13741,14 @@
       {
         "hanzi": "热",
         "pinyin": "rè",
-        "han_viet": "nhiệt"
+        "han_viet": "nhiệt",
+        "gloss": "nóng"
       },
       {
         "hanzi": "情",
         "pinyin": "qíng",
-        "han_viet": "tình"
+        "han_viet": "tình",
+        "gloss": "tình/cảm"
       }
     ],
     "example": {
@@ -13002,12 +13772,14 @@
       {
         "hanzi": "认",
         "pinyin": "rèn",
-        "han_viet": "nhận"
+        "han_viet": "nhận",
+        "gloss": "nhận/cho rằng"
       },
       {
         "hanzi": "为",
         "pinyin": "wéi",
-        "han_viet": "vi"
+        "han_viet": "vi",
+        "gloss": "vì"
       }
     ],
     "example": {
@@ -13031,12 +13803,14 @@
       {
         "hanzi": "认",
         "pinyin": "rèn",
-        "han_viet": "nhận"
+        "han_viet": "nhận",
+        "gloss": "nhận/cho rằng"
       },
       {
         "hanzi": "真",
         "pinyin": "zhēn",
-        "han_viet": "chân"
+        "han_viet": "chân",
+        "gloss": "thật"
       }
     ],
     "example": {
@@ -13060,12 +13834,14 @@
       {
         "hanzi": "容",
         "pinyin": "róng",
-        "han_viet": "dung"
+        "han_viet": "dung",
+        "gloss": "dung/dễ"
       },
       {
         "hanzi": "易",
         "pinyin": "yì",
-        "han_viet": "dị"
+        "han_viet": "dị",
+        "gloss": "dễ"
       }
     ],
     "example": {
@@ -13089,12 +13865,14 @@
       {
         "hanzi": "如",
         "pinyin": "rú",
-        "han_viet": "như"
+        "han_viet": "như",
+        "gloss": "như"
       },
       {
         "hanzi": "果",
         "pinyin": "guǒ",
-        "han_viet": "quả"
+        "han_viet": "quả",
+        "gloss": "quả/kết quả"
       }
     ],
     "example": {
@@ -13118,7 +13896,8 @@
       {
         "hanzi": "伞",
         "pinyin": "sǎn",
-        "han_viet": "tản"
+        "han_viet": "tản",
+        "gloss": "ô"
       }
     ],
     "example": {
@@ -13142,12 +13921,14 @@
       {
         "hanzi": "上",
         "pinyin": "shàng",
-        "han_viet": "thượng"
+        "han_viet": "thượng",
+        "gloss": "trên"
       },
       {
         "hanzi": "网",
         "pinyin": "wǎng",
-        "han_viet": "võng"
+        "han_viet": "võng",
+        "gloss": "mạng/lưới"
       }
     ],
     "example": {
@@ -13171,12 +13952,14 @@
       {
         "hanzi": "生",
         "pinyin": "shēng",
-        "han_viet": "sinh"
+        "han_viet": "sinh",
+        "gloss": "sinh/sống"
       },
       {
         "hanzi": "气",
         "pinyin": "qì",
-        "han_viet": "khí"
+        "han_viet": "khí",
+        "gloss": "khí/tức"
       }
     ],
     "example": {
@@ -13200,12 +13983,14 @@
       {
         "hanzi": "声",
         "pinyin": "shēng",
-        "han_viet": "thanh"
+        "han_viet": "thanh",
+        "gloss": "tiếng/âm"
       },
       {
         "hanzi": "音",
         "pinyin": "yīn",
-        "han_viet": "âm"
+        "han_viet": "âm",
+        "gloss": "âm/thanh"
       }
     ],
     "example": {
@@ -13229,12 +14014,14 @@
       {
         "hanzi": "世",
         "pinyin": "shì",
-        "han_viet": "thế"
+        "han_viet": "thế",
+        "gloss": "thế giới"
       },
       {
         "hanzi": "界",
         "pinyin": "jiè",
-        "han_viet": "giới"
+        "han_viet": "giới",
+        "gloss": "giới/ranh giới"
       }
     ],
     "example": {
@@ -13258,7 +14045,8 @@
       {
         "hanzi": "试",
         "pinyin": "shì",
-        "han_viet": "thí"
+        "han_viet": "thí",
+        "gloss": "thử"
       }
     ],
     "example": {
@@ -13282,7 +14070,8 @@
       {
         "hanzi": "瘦",
         "pinyin": "shòu",
-        "han_viet": "sấu"
+        "han_viet": "sấu",
+        "gloss": "gầy"
       }
     ],
     "example": {
@@ -13306,12 +14095,14 @@
       {
         "hanzi": "叔",
         "pinyin": "shū",
-        "han_viet": "thúc"
+        "han_viet": "thúc",
+        "gloss": "chú/cậu"
       },
       {
         "hanzi": "叔",
         "pinyin": "shu",
-        "han_viet": "thúc"
+        "han_viet": "thúc",
+        "gloss": "chú/cậu"
       }
     ],
     "example": {
@@ -13335,12 +14126,14 @@
       {
         "hanzi": "舒",
         "pinyin": "shū",
-        "han_viet": "thư"
+        "han_viet": "thư",
+        "gloss": "thoải mái"
       },
       {
         "hanzi": "服",
         "pinyin": "fu",
-        "han_viet": "phục"
+        "han_viet": "phục",
+        "gloss": "phục vụ"
       }
     ],
     "example": {
@@ -13364,7 +14157,8 @@
       {
         "hanzi": "树",
         "pinyin": "shù",
-        "han_viet": "thụ"
+        "han_viet": "thụ",
+        "gloss": "cây"
       }
     ],
     "example": {
@@ -13388,12 +14182,14 @@
       {
         "hanzi": "数",
         "pinyin": "shù",
-        "han_viet": "số"
+        "han_viet": "số",
+        "gloss": "số"
       },
       {
         "hanzi": "学",
         "pinyin": "xué",
-        "han_viet": "học"
+        "han_viet": "học",
+        "gloss": "học"
       }
     ],
     "example": {
@@ -13417,12 +14213,14 @@
       {
         "hanzi": "刷",
         "pinyin": "shuā",
-        "han_viet": "xoát"
+        "han_viet": "xoát",
+        "gloss": "chải/đánh"
       },
       {
         "hanzi": "牙",
         "pinyin": "yá",
-        "han_viet": "nha"
+        "han_viet": "nha",
+        "gloss": "răng"
       }
     ],
     "example": {
@@ -13446,7 +14244,8 @@
       {
         "hanzi": "双",
         "pinyin": "shuāng",
-        "han_viet": "song"
+        "han_viet": "song",
+        "gloss": "đôi"
       }
     ],
     "example": {
@@ -13470,12 +14269,14 @@
       {
         "hanzi": "水",
         "pinyin": "shuǐ",
-        "han_viet": "thủy"
+        "han_viet": "thủy",
+        "gloss": "nước"
       },
       {
         "hanzi": "平",
         "pinyin": "píng",
-        "han_viet": "bình"
+        "han_viet": "bình",
+        "gloss": "bằng"
       }
     ],
     "example": {
@@ -13499,12 +14300,14 @@
       {
         "hanzi": "司",
         "pinyin": "sī",
-        "han_viet": "ti"
+        "han_viet": "ti",
+        "gloss": "ti/công ty"
       },
       {
         "hanzi": "机",
         "pinyin": "jī",
-        "han_viet": "cơ"
+        "han_viet": "cơ",
+        "gloss": "máy"
       }
     ],
     "example": {
@@ -13528,12 +14331,14 @@
       {
         "hanzi": "太",
         "pinyin": "tài",
-        "han_viet": "thái"
+        "han_viet": "thái",
+        "gloss": "quá"
       },
       {
         "hanzi": "阳",
         "pinyin": "yáng",
-        "han_viet": "dương"
+        "han_viet": "dương",
+        "gloss": "dương/mặt trời"
       }
     ],
     "example": {
@@ -13557,12 +14362,14 @@
       {
         "hanzi": "特",
         "pinyin": "tè",
-        "han_viet": "đặc"
+        "han_viet": "đặc",
+        "gloss": "đặc biệt"
       },
       {
         "hanzi": "别",
         "pinyin": "bié",
-        "han_viet": "biệt"
+        "han_viet": "biệt",
+        "gloss": "đừng"
       }
     ],
     "example": {
@@ -13586,7 +14393,8 @@
       {
         "hanzi": "疼",
         "pinyin": "téng",
-        "han_viet": "đông"
+        "han_viet": "đông",
+        "gloss": "đau"
       }
     ],
     "example": {
@@ -13610,12 +14418,14 @@
       {
         "hanzi": "提",
         "pinyin": "tí",
-        "han_viet": "đề"
+        "han_viet": "đề",
+        "gloss": "nâng/cao"
       },
       {
         "hanzi": "高",
         "pinyin": "gāo",
-        "han_viet": "cao"
+        "han_viet": "cao",
+        "gloss": "cao"
       }
     ],
     "example": {
@@ -13639,12 +14449,14 @@
       {
         "hanzi": "体",
         "pinyin": "tǐ",
-        "han_viet": "thể"
+        "han_viet": "thể",
+        "gloss": "thể/thân"
       },
       {
         "hanzi": "育",
         "pinyin": "yù",
-        "han_viet": "dục"
+        "han_viet": "dục",
+        "gloss": "dục/giáo dục"
       }
     ],
     "example": {
@@ -13668,7 +14480,8 @@
       {
         "hanzi": "甜",
         "pinyin": "tián",
-        "han_viet": "điềm"
+        "han_viet": "điềm",
+        "gloss": "ngọt"
       }
     ],
     "example": {
@@ -13692,7 +14505,8 @@
       {
         "hanzi": "条",
         "pinyin": "tiáo",
-        "han_viet": "điều"
+        "han_viet": "điều",
+        "gloss": "cái"
       }
     ],
     "example": {
@@ -13716,12 +14530,14 @@
       {
         "hanzi": "同",
         "pinyin": "tóng",
-        "han_viet": "đồng"
+        "han_viet": "đồng",
+        "gloss": "cùng/đồng"
       },
       {
         "hanzi": "事",
         "pinyin": "shì",
-        "han_viet": "sự"
+        "han_viet": "sự",
+        "gloss": "việc/sự"
       }
     ],
     "example": {
@@ -13745,12 +14561,14 @@
       {
         "hanzi": "同",
         "pinyin": "tóng",
-        "han_viet": "đồng"
+        "han_viet": "đồng",
+        "gloss": "cùng/đồng"
       },
       {
         "hanzi": "意",
         "pinyin": "yì",
-        "han_viet": "ý"
+        "han_viet": "ý",
+        "gloss": "ý"
       }
     ],
     "example": {
@@ -13774,12 +14592,14 @@
       {
         "hanzi": "头",
         "pinyin": "tóu",
-        "han_viet": "đầu"
+        "han_viet": "đầu",
+        "gloss": "đầu"
       },
       {
         "hanzi": "发",
         "pinyin": "fa",
-        "han_viet": "phát"
+        "han_viet": "phát",
+        "gloss": "gửi"
       }
     ],
     "example": {
@@ -13803,12 +14623,14 @@
       {
         "hanzi": "突",
         "pinyin": "tū",
-        "han_viet": "đột"
+        "han_viet": "đột",
+        "gloss": "đột ngột"
       },
       {
         "hanzi": "然",
         "pinyin": "rán",
-        "han_viet": "nhiên"
+        "han_viet": "nhiên",
+        "gloss": "nhiên/vậy"
       }
     ],
     "example": {
@@ -13832,17 +14654,20 @@
       {
         "hanzi": "图",
         "pinyin": "tú",
-        "han_viet": "đồ"
+        "han_viet": "đồ",
+        "gloss": "đồ/hình"
       },
       {
         "hanzi": "书",
         "pinyin": "shū",
-        "han_viet": "thư"
+        "han_viet": "thư",
+        "gloss": "sách"
       },
       {
         "hanzi": "馆",
         "pinyin": "guǎn",
-        "han_viet": "quán"
+        "han_viet": "quán",
+        "gloss": "quán"
       }
     ],
     "example": {
@@ -13850,7 +14675,7 @@
       "pinyin": "Wǒ qù túshūguǎn jiè shū.",
       "vi": "Tôi đi thư viện mượn sách."
     },
-    "note": "Hán-Việt \"đồ thư quán\" — gần với \"thư viện\"."
+    "note": "Hán-Việt: đồ (hình/sách) + thư (sách) + quán (quán/nơi) = nơi sách → thư viện."
   },
   {
     "id": "hsk3-213",
@@ -13866,7 +14691,8 @@
       {
         "hanzi": "腿",
         "pinyin": "tuǐ",
-        "han_viet": "thối"
+        "han_viet": "thối",
+        "gloss": "chân"
       }
     ],
     "example": {
@@ -13890,12 +14716,14 @@
       {
         "hanzi": "完",
         "pinyin": "wán",
-        "han_viet": "hoàn"
+        "han_viet": "hoàn",
+        "gloss": "xong"
       },
       {
         "hanzi": "成",
         "pinyin": "chéng",
-        "han_viet": "thành"
+        "han_viet": "thành",
+        "gloss": "thành"
       }
     ],
     "example": {
@@ -13919,7 +14747,8 @@
       {
         "hanzi": "碗",
         "pinyin": "wǎn",
-        "han_viet": "oản"
+        "han_viet": "oản",
+        "gloss": "bát"
       }
     ],
     "example": {
@@ -13943,7 +14772,8 @@
       {
         "hanzi": "万",
         "pinyin": "wàn",
-        "han_viet": "vạn"
+        "han_viet": "vạn",
+        "gloss": "vạn"
       }
     ],
     "example": {
@@ -13967,12 +14797,14 @@
       {
         "hanzi": "忘",
         "pinyin": "wàng",
-        "han_viet": "vong"
+        "han_viet": "vong",
+        "gloss": "quên"
       },
       {
         "hanzi": "记",
         "pinyin": "jì",
-        "han_viet": "kí"
+        "han_viet": "kí",
+        "gloss": "ghi nhớ"
       }
     ],
     "example": {
@@ -13996,7 +14828,8 @@
       {
         "hanzi": "为",
         "pinyin": "wèi",
-        "han_viet": "vi"
+        "han_viet": "vi",
+        "gloss": "vì"
       }
     ],
     "example": {
@@ -14020,12 +14853,14 @@
       {
         "hanzi": "为",
         "pinyin": "wèi",
-        "han_viet": "vi"
+        "han_viet": "vi",
+        "gloss": "vì"
       },
       {
         "hanzi": "了",
         "pinyin": "le",
-        "han_viet": "liễu"
+        "han_viet": "liễu",
+        "gloss": "đã"
       }
     ],
     "example": {
@@ -14049,7 +14884,8 @@
       {
         "hanzi": "位",
         "pinyin": "wèi",
-        "han_viet": "vị"
+        "han_viet": "vị",
+        "gloss": "vị (lượng từ lịch sự cho người)"
       }
     ],
     "example": {
@@ -14073,12 +14909,14 @@
       {
         "hanzi": "文",
         "pinyin": "wén",
-        "han_viet": "văn"
+        "han_viet": "văn",
+        "gloss": "văn"
       },
       {
         "hanzi": "化",
         "pinyin": "huà",
-        "han_viet": "hoá"
+        "han_viet": "hoá",
+        "gloss": "hoá"
       }
     ],
     "example": {
@@ -14102,7 +14940,8 @@
       {
         "hanzi": "西",
         "pinyin": "xī",
-        "han_viet": "tây"
+        "han_viet": "tây",
+        "gloss": "phía tây"
       }
     ],
     "example": {
@@ -14126,17 +14965,20 @@
       {
         "hanzi": "洗",
         "pinyin": "xǐ",
-        "han_viet": "tẩy"
+        "han_viet": "tẩy",
+        "gloss": "rửa"
       },
       {
         "hanzi": "手",
         "pinyin": "shǒu",
-        "han_viet": "thủ"
+        "han_viet": "thủ",
+        "gloss": "tay"
       },
       {
         "hanzi": "间",
         "pinyin": "jiān",
-        "han_viet": "gian"
+        "han_viet": "gian",
+        "gloss": "gian/phòng"
       }
     ],
     "example": {
@@ -14144,7 +14986,7 @@
       "pinyin": "Qǐngwèn xǐshǒujiān zài nǎr?",
       "vi": "Xin hỏi nhà vệ sinh ở đâu?"
     },
-    "note": "Hán-Việt \"tẩy thủ gian\"."
+    "note": "Hán-Việt: tẩy (rửa) + thủ (tay) + gian (phòng) = phòng rửa tay → nhà vệ sinh."
   },
   {
     "id": "hsk3-224",
@@ -14160,12 +15002,14 @@
       {
         "hanzi": "洗",
         "pinyin": "xǐ",
-        "han_viet": "tẩy"
+        "han_viet": "tẩy",
+        "gloss": "rửa"
       },
       {
         "hanzi": "澡",
         "pinyin": "zǎo",
-        "han_viet": "tảo"
+        "han_viet": "tảo",
+        "gloss": "tắm"
       }
     ],
     "example": {
@@ -14189,7 +15033,8 @@
       {
         "hanzi": "夏",
         "pinyin": "xià",
-        "han_viet": "hạ"
+        "han_viet": "hạ",
+        "gloss": "mùa hè"
       }
     ],
     "example": {
@@ -14213,7 +15058,8 @@
       {
         "hanzi": "先",
         "pinyin": "xiān",
-        "han_viet": "tiên"
+        "han_viet": "tiên",
+        "gloss": "trước"
       }
     ],
     "example": {
@@ -14237,12 +15083,14 @@
       {
         "hanzi": "相",
         "pinyin": "xiāng",
-        "han_viet": "tương"
+        "han_viet": "tương",
+        "gloss": "tương/cùng"
       },
       {
         "hanzi": "信",
         "pinyin": "xìn",
-        "han_viet": "tín"
+        "han_viet": "tín",
+        "gloss": "tin"
       }
     ],
     "example": {
@@ -14266,12 +15114,14 @@
       {
         "hanzi": "香",
         "pinyin": "xiāng",
-        "han_viet": "hương"
+        "han_viet": "hương",
+        "gloss": "thơm"
       },
       {
         "hanzi": "蕉",
         "pinyin": "jiāo",
-        "han_viet": "tiêu"
+        "han_viet": "tiêu",
+        "gloss": "chuối"
       }
     ],
     "example": {
@@ -14295,7 +15145,8 @@
       {
         "hanzi": "向",
         "pinyin": "xiàng",
-        "han_viet": "hướng"
+        "han_viet": "hướng",
+        "gloss": "hướng về"
       }
     ],
     "example": {
@@ -14319,7 +15170,8 @@
       {
         "hanzi": "像",
         "pinyin": "xiàng",
-        "han_viet": "tượng"
+        "han_viet": "tượng",
+        "gloss": "giống như"
       }
     ],
     "example": {
@@ -14343,12 +15195,14 @@
       {
         "hanzi": "小",
         "pinyin": "xiǎo",
-        "han_viet": "tiểu"
+        "han_viet": "tiểu",
+        "gloss": "nhỏ"
       },
       {
         "hanzi": "心",
         "pinyin": "xīn",
-        "han_viet": "tâm"
+        "han_viet": "tâm",
+        "gloss": "tâm/lòng"
       }
     ],
     "example": {
@@ -14372,12 +15226,14 @@
       {
         "hanzi": "校",
         "pinyin": "xiào",
-        "han_viet": "hiệu"
+        "han_viet": "hiệu",
+        "gloss": "trường"
       },
       {
         "hanzi": "长",
         "pinyin": "zhǎng",
-        "han_viet": "trường"
+        "han_viet": "trường",
+        "gloss": "dài"
       }
     ],
     "example": {
@@ -14401,12 +15257,14 @@
       {
         "hanzi": "新",
         "pinyin": "xīn",
-        "han_viet": "tân"
+        "han_viet": "tân",
+        "gloss": "mới"
       },
       {
         "hanzi": "闻",
         "pinyin": "wén",
-        "han_viet": "văn"
+        "han_viet": "văn",
+        "gloss": "nghe/tin"
       }
     ],
     "example": {
@@ -14430,12 +15288,14 @@
       {
         "hanzi": "新",
         "pinyin": "xīn",
-        "han_viet": "tân"
+        "han_viet": "tân",
+        "gloss": "mới"
       },
       {
         "hanzi": "鲜",
         "pinyin": "xiān",
-        "han_viet": "tiên"
+        "han_viet": "tiên",
+        "gloss": "tươi"
       }
     ],
     "example": {
@@ -14459,17 +15319,20 @@
       {
         "hanzi": "信",
         "pinyin": "xìn",
-        "han_viet": "tín"
+        "han_viet": "tín",
+        "gloss": "tin"
       },
       {
         "hanzi": "用",
         "pinyin": "yòng",
-        "han_viet": "dụng"
+        "han_viet": "dụng",
+        "gloss": "dùng"
       },
       {
         "hanzi": "卡",
         "pinyin": "kǎ",
-        "han_viet": "tạp"
+        "han_viet": "tạp",
+        "gloss": "thẻ"
       }
     ],
     "example": {
@@ -14493,17 +15356,20 @@
       {
         "hanzi": "行",
         "pinyin": "xíng",
-        "han_viet": "hành"
+        "han_viet": "hành",
+        "gloss": "đi/hàng"
       },
       {
         "hanzi": "李",
         "pinyin": "lǐ",
-        "han_viet": "Lí"
+        "han_viet": "Lí",
+        "gloss": "(họ Lý)"
       },
       {
         "hanzi": "箱",
         "pinyin": "xiāng",
-        "han_viet": "tương"
+        "han_viet": "tương",
+        "gloss": "hòm/tủ"
       }
     ],
     "example": {
@@ -14511,7 +15377,7 @@
       "pinyin": "Wǒ de xínglǐxiāng hěn zhòng.",
       "vi": "Vali của tôi rất nặng."
     },
-    "note": "Hán-Việt \"hành lí tương\" — gần với tiếng Việt \"hành lý\"."
+    "note": "Hán-Việt: hành (đi) + lí (hành lý) + tương (hòm) = hòm hành lý → vali."
   },
   {
     "id": "hsk3-237",
@@ -14527,12 +15393,14 @@
       {
         "hanzi": "熊",
         "pinyin": "xióng",
-        "han_viet": "hùng"
+        "han_viet": "hùng",
+        "gloss": "gấu"
       },
       {
         "hanzi": "猫",
         "pinyin": "māo",
-        "han_viet": "miêu"
+        "han_viet": "miêu",
+        "gloss": "mèo"
       }
     ],
     "example": {
@@ -14556,12 +15424,14 @@
       {
         "hanzi": "需",
         "pinyin": "xū",
-        "han_viet": "nhu"
+        "han_viet": "nhu",
+        "gloss": "cần"
       },
       {
         "hanzi": "要",
         "pinyin": "yào",
-        "han_viet": "yếu"
+        "han_viet": "yếu",
+        "gloss": "muốn"
       }
     ],
     "example": {
@@ -14585,12 +15455,14 @@
       {
         "hanzi": "选",
         "pinyin": "xuǎn",
-        "han_viet": "tuyển"
+        "han_viet": "tuyển",
+        "gloss": "chọn"
       },
       {
         "hanzi": "择",
         "pinyin": "zé",
-        "han_viet": "trạch"
+        "han_viet": "trạch",
+        "gloss": "chọn"
       }
     ],
     "example": {
@@ -14614,12 +15486,14 @@
       {
         "hanzi": "要",
         "pinyin": "yāo",
-        "han_viet": "yếu"
+        "han_viet": "yếu",
+        "gloss": "muốn"
       },
       {
         "hanzi": "求",
         "pinyin": "qiú",
-        "han_viet": "cầu"
+        "han_viet": "cầu",
+        "gloss": "cầu/yêu cầu"
       }
     ],
     "example": {
@@ -14643,12 +15517,14 @@
       {
         "hanzi": "爷",
         "pinyin": "yé",
-        "han_viet": "gia"
+        "han_viet": "gia",
+        "gloss": "ông"
       },
       {
         "hanzi": "爷",
         "pinyin": "ye",
-        "han_viet": "gia"
+        "han_viet": "gia",
+        "gloss": "ông"
       }
     ],
     "example": {
@@ -14672,12 +15548,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "定",
         "pinyin": "dìng",
-        "han_viet": "định"
+        "han_viet": "định",
+        "gloss": "định"
       }
     ],
     "example": {
@@ -14701,12 +15579,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "共",
         "pinyin": "gòng",
-        "han_viet": "cộng"
+        "han_viet": "cộng",
+        "gloss": "cùng/cộng"
       }
     ],
     "example": {
@@ -14730,17 +15610,20 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "会",
         "pinyin": "huì",
-        "han_viet": "hội"
+        "han_viet": "hội",
+        "gloss": "biết"
       },
       {
         "hanzi": "儿",
         "pinyin": "er",
-        "han_viet": "nhi"
+        "han_viet": "nhi",
+        "gloss": "nhi/con (hậu tố)"
       }
     ],
     "example": {
@@ -14764,12 +15647,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "样",
         "pinyin": "yàng",
-        "han_viet": "dạng"
+        "han_viet": "dạng",
+        "gloss": "dạng/giống"
       }
     ],
     "example": {
@@ -14793,12 +15678,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "直",
         "pinyin": "zhí",
-        "han_viet": "trực"
+        "han_viet": "trực",
+        "gloss": "thẳng/suốt"
       }
     ],
     "example": {
@@ -14822,12 +15709,14 @@
       {
         "hanzi": "以",
         "pinyin": "yǐ",
-        "han_viet": "dĩ"
+        "han_viet": "dĩ",
+        "gloss": "lấy/bằng"
       },
       {
         "hanzi": "前",
         "pinyin": "qián",
-        "han_viet": "tiền"
+        "han_viet": "tiền",
+        "gloss": "trước"
       }
     ],
     "example": {
@@ -14851,12 +15740,14 @@
       {
         "hanzi": "音",
         "pinyin": "yīn",
-        "han_viet": "âm"
+        "han_viet": "âm",
+        "gloss": "âm/thanh"
       },
       {
         "hanzi": "乐",
         "pinyin": "yuè",
-        "han_viet": "lạc"
+        "han_viet": "lạc",
+        "gloss": "vui/nhạc"
       }
     ],
     "example": {
@@ -14880,12 +15771,14 @@
       {
         "hanzi": "银",
         "pinyin": "yín",
-        "han_viet": "ngân"
+        "han_viet": "ngân",
+        "gloss": "bạc/ngân"
       },
       {
         "hanzi": "行",
         "pinyin": "háng",
-        "han_viet": "hành"
+        "han_viet": "hành",
+        "gloss": "đi/hàng"
       }
     ],
     "example": {
@@ -14893,7 +15786,7 @@
       "pinyin": "Yínháng zài xuéxiào pángbiān.",
       "vi": "Ngân hàng ở bên cạnh trường."
     },
-    "note": "Hán-Việt \"ngân hàng\" — giống hệt tiếng Việt."
+    "note": "Hán-Việt: ngân (bạc/tiền) + hàng (hàng/ngành) = ngân hàng. Giống tiếng Việt."
   },
   {
     "id": "hsk3-250",
@@ -14909,12 +15802,14 @@
       {
         "hanzi": "饮",
         "pinyin": "yǐn",
-        "han_viet": "ẩm"
+        "han_viet": "ẩm",
+        "gloss": "uống"
       },
       {
         "hanzi": "料",
         "pinyin": "liào",
-        "han_viet": "liệu"
+        "han_viet": "liệu",
+        "gloss": "vật liệu"
       }
     ],
     "example": {
@@ -14938,12 +15833,14 @@
       {
         "hanzi": "应",
         "pinyin": "yīng",
-        "han_viet": "ưng"
+        "han_viet": "ưng",
+        "gloss": "ứng/nên"
       },
       {
         "hanzi": "该",
         "pinyin": "gāi",
-        "han_viet": "cai"
+        "han_viet": "cai",
+        "gloss": "nên"
       }
     ],
     "example": {
@@ -14967,12 +15864,14 @@
       {
         "hanzi": "影",
         "pinyin": "yǐng",
-        "han_viet": "ảnh"
+        "han_viet": "ảnh",
+        "gloss": "ảnh/bóng"
       },
       {
         "hanzi": "响",
         "pinyin": "xiǎng",
-        "han_viet": "hưởng"
+        "han_viet": "hưởng",
+        "gloss": "ảnh hưởng/tiếng"
       }
     ],
     "example": {
@@ -14996,7 +15895,8 @@
       {
         "hanzi": "用",
         "pinyin": "yòng",
-        "han_viet": "dụng"
+        "han_viet": "dụng",
+        "gloss": "dùng"
       }
     ],
     "example": {
@@ -15020,12 +15920,14 @@
       {
         "hanzi": "游",
         "pinyin": "yóu",
-        "han_viet": "du"
+        "han_viet": "du",
+        "gloss": "chơi/du"
       },
       {
         "hanzi": "戏",
         "pinyin": "xì",
-        "han_viet": "hí"
+        "han_viet": "hí",
+        "gloss": "kịch/trò chơi"
       }
     ],
     "example": {
@@ -15049,12 +15951,14 @@
       {
         "hanzi": "有",
         "pinyin": "yǒu",
-        "han_viet": "hữu"
+        "han_viet": "hữu",
+        "gloss": "có"
       },
       {
         "hanzi": "名",
         "pinyin": "míng",
-        "han_viet": "danh"
+        "han_viet": "danh",
+        "gloss": "tên/danh"
       }
     ],
     "example": {
@@ -15078,7 +15982,8 @@
       {
         "hanzi": "又",
         "pinyin": "yòu",
-        "han_viet": "hựu"
+        "han_viet": "hựu",
+        "gloss": "lại"
       }
     ],
     "example": {
@@ -15102,12 +16007,14 @@
       {
         "hanzi": "遇",
         "pinyin": "yù",
-        "han_viet": "ngộ"
+        "han_viet": "ngộ",
+        "gloss": "gặp"
       },
       {
         "hanzi": "到",
         "pinyin": "dào",
-        "han_viet": "đáo"
+        "han_viet": "đáo",
+        "gloss": "đến"
       }
     ],
     "example": {
@@ -15131,7 +16038,8 @@
       {
         "hanzi": "元",
         "pinyin": "yuán",
-        "han_viet": "nguyên"
+        "han_viet": "nguyên",
+        "gloss": "đồng (tiền tệ)"
       }
     ],
     "example": {
@@ -15155,12 +16063,14 @@
       {
         "hanzi": "愿",
         "pinyin": "yuàn",
-        "han_viet": "nguyện"
+        "han_viet": "nguyện",
+        "gloss": "nguyện"
       },
       {
         "hanzi": "意",
         "pinyin": "yì",
-        "han_viet": "ý"
+        "han_viet": "ý",
+        "gloss": "ý"
       }
     ],
     "example": {
@@ -15184,12 +16094,14 @@
       {
         "hanzi": "月",
         "pinyin": "yuè",
-        "han_viet": "nguyệt"
+        "han_viet": "nguyệt",
+        "gloss": "tháng"
       },
       {
         "hanzi": "亮",
         "pinyin": "liang",
-        "han_viet": "lượng"
+        "han_viet": "lượng",
+        "gloss": "trăng/sáng"
       }
     ],
     "example": {
@@ -15213,7 +16125,8 @@
       {
         "hanzi": "越",
         "pinyin": "yuè",
-        "han_viet": "việt"
+        "han_viet": "việt",
+        "gloss": "càng"
       }
     ],
     "example": {
@@ -15237,7 +16150,8 @@
       {
         "hanzi": "张",
         "pinyin": "zhāng",
-        "han_viet": "trương"
+        "han_viet": "trương",
+        "gloss": "tờ (lượng từ cho giấy"
       }
     ],
     "example": {
@@ -15261,7 +16175,8 @@
       {
         "hanzi": "站",
         "pinyin": "zhàn",
-        "han_viet": "trạm"
+        "han_viet": "trạm",
+        "gloss": "đứng"
       }
     ],
     "example": {
@@ -15285,12 +16200,14 @@
       {
         "hanzi": "着",
         "pinyin": "zháo",
-        "han_viet": "trước"
+        "han_viet": "trước",
+        "gloss": "(trợ từ đang/tiếp diễn)"
       },
       {
         "hanzi": "急",
         "pinyin": "jí",
-        "han_viet": "cấp"
+        "han_viet": "cấp",
+        "gloss": "gấp"
       }
     ],
     "example": {
@@ -15314,12 +16231,14 @@
       {
         "hanzi": "照",
         "pinyin": "zhào",
-        "han_viet": "chiếu"
+        "han_viet": "chiếu",
+        "gloss": "chiếu/giấy"
       },
       {
         "hanzi": "顾",
         "pinyin": "gù",
-        "han_viet": "cố"
+        "han_viet": "cố",
+        "gloss": "coi/chăm sóc"
       }
     ],
     "example": {
@@ -15343,12 +16262,14 @@
       {
         "hanzi": "照",
         "pinyin": "zhào",
-        "han_viet": "chiếu"
+        "han_viet": "chiếu",
+        "gloss": "chiếu/giấy"
       },
       {
         "hanzi": "片",
         "pinyin": "piàn",
-        "han_viet": "phiến"
+        "han_viet": "phiến",
+        "gloss": "tấm/ảnh"
       }
     ],
     "example": {
@@ -15372,17 +16293,20 @@
       {
         "hanzi": "照",
         "pinyin": "zhào",
-        "han_viet": "chiếu"
+        "han_viet": "chiếu",
+        "gloss": "chiếu/giấy"
       },
       {
         "hanzi": "相",
         "pinyin": "xiàng",
-        "han_viet": "tương"
+        "han_viet": "tương",
+        "gloss": "tương/cùng"
       },
       {
         "hanzi": "机",
         "pinyin": "jī",
-        "han_viet": "cơ"
+        "han_viet": "cơ",
+        "gloss": "máy"
       }
     ],
     "example": {
@@ -15390,7 +16314,7 @@
       "pinyin": "Wǒ mǎi le yì tái zhàoxiàngjī.",
       "vi": "Tôi đã mua một chiếc máy ảnh."
     },
-    "note": "Hán-Việt \"chiếu tướng cơ\"."
+    "note": "Hán-Việt: chiếu (chiếu) + tướng (hình) + cơ (máy) = máy chụp hình → máy ảnh."
   },
   {
     "id": "hsk3-268",
@@ -15406,7 +16330,8 @@
       {
         "hanzi": "只",
         "pinyin": "zhǐ",
-        "han_viet": "chỉ"
+        "han_viet": "chỉ",
+        "gloss": "chỉ"
       }
     ],
     "example": {
@@ -15430,12 +16355,14 @@
       {
         "hanzi": "只",
         "pinyin": "zhǐ",
-        "han_viet": "chỉ"
+        "han_viet": "chỉ",
+        "gloss": "chỉ"
       },
       {
         "hanzi": "有",
         "pinyin": "yǒu",
-        "han_viet": "hữu"
+        "han_viet": "hữu",
+        "gloss": "có"
       }
     ],
     "example": {
@@ -15459,7 +16386,8 @@
       {
         "hanzi": "才",
         "pinyin": "cái",
-        "han_viet": "tài"
+        "han_viet": "tài",
+        "gloss": "mới"
       }
     ],
     "example": {
@@ -15483,12 +16411,14 @@
       {
         "hanzi": "中",
         "pinyin": "zhōng",
-        "han_viet": "trung"
+        "han_viet": "trung",
+        "gloss": "giữa/trung"
       },
       {
         "hanzi": "间",
         "pinyin": "jiān",
-        "han_viet": "gian"
+        "han_viet": "gian",
+        "gloss": "gian/phòng"
       }
     ],
     "example": {
@@ -15512,12 +16442,14 @@
       {
         "hanzi": "中",
         "pinyin": "zhōng",
-        "han_viet": "trung"
+        "han_viet": "trung",
+        "gloss": "giữa/trung"
       },
       {
         "hanzi": "文",
         "pinyin": "wén",
-        "han_viet": "văn"
+        "han_viet": "văn",
+        "gloss": "văn"
       }
     ],
     "example": {
@@ -15541,12 +16473,14 @@
       {
         "hanzi": "终",
         "pinyin": "zhōng",
-        "han_viet": "chung"
+        "han_viet": "chung",
+        "gloss": "cuối cùng"
       },
       {
         "hanzi": "于",
         "pinyin": "yú",
-        "han_viet": "vu"
+        "han_viet": "vu",
+        "gloss": "với/ở"
       }
     ],
     "example": {
@@ -15570,7 +16504,8 @@
       {
         "hanzi": "种",
         "pinyin": "zhǒng",
-        "han_viet": "chủng"
+        "han_viet": "chủng",
+        "gloss": "loại"
       }
     ],
     "example": {
@@ -15594,12 +16529,14 @@
       {
         "hanzi": "重",
         "pinyin": "zhòng",
-        "han_viet": "trọng"
+        "han_viet": "trọng",
+        "gloss": "nặng/trọng"
       },
       {
         "hanzi": "要",
         "pinyin": "yào",
-        "han_viet": "yếu"
+        "han_viet": "yếu",
+        "gloss": "muốn"
       }
     ],
     "example": {
@@ -15623,12 +16560,14 @@
       {
         "hanzi": "周",
         "pinyin": "zhōu",
-        "han_viet": "chu"
+        "han_viet": "chu",
+        "gloss": "tuần/chu"
       },
       {
         "hanzi": "末",
         "pinyin": "mò",
-        "han_viet": "mạt"
+        "han_viet": "mạt",
+        "gloss": "mạt/cuối"
       }
     ],
     "example": {
@@ -15652,12 +16591,14 @@
       {
         "hanzi": "主",
         "pinyin": "zhǔ",
-        "han_viet": "chủ"
+        "han_viet": "chủ",
+        "gloss": "chủ/chính"
       },
       {
         "hanzi": "要",
         "pinyin": "yào",
-        "han_viet": "yếu"
+        "han_viet": "yếu",
+        "gloss": "muốn"
       }
     ],
     "example": {
@@ -15681,12 +16622,14 @@
       {
         "hanzi": "注",
         "pinyin": "zhù",
-        "han_viet": "chú"
+        "han_viet": "chú",
+        "gloss": "chú/để ý"
       },
       {
         "hanzi": "意",
         "pinyin": "yì",
-        "han_viet": "ý"
+        "han_viet": "ý",
+        "gloss": "ý"
       }
     ],
     "example": {
@@ -15710,12 +16653,14 @@
       {
         "hanzi": "自",
         "pinyin": "zì",
-        "han_viet": "tự"
+        "han_viet": "tự",
+        "gloss": "tự"
       },
       {
         "hanzi": "己",
         "pinyin": "jǐ",
-        "han_viet": "kỉ"
+        "han_viet": "kỉ",
+        "gloss": "mình"
       }
     ],
     "example": {
@@ -15739,17 +16684,20 @@
       {
         "hanzi": "自",
         "pinyin": "zì",
-        "han_viet": "tự"
+        "han_viet": "tự",
+        "gloss": "tự"
       },
       {
         "hanzi": "行",
         "pinyin": "xíng",
-        "han_viet": "hành"
+        "han_viet": "hành",
+        "gloss": "đi/hàng"
       },
       {
         "hanzi": "车",
         "pinyin": "chē",
-        "han_viet": "xa"
+        "han_viet": "xa",
+        "gloss": "xe"
       }
     ],
     "example": {
@@ -15757,7 +16705,7 @@
       "pinyin": "Wǒ qí zìxíngchē shàngbān.",
       "vi": "Tôi đạp xe đi làm."
     },
-    "note": "Hán-Việt \"tự hành xa\"."
+    "note": "Hán-Việt: tự (tự) + hành (đi) + xa (xe) = xe tự đi → xe đạp."
   },
   {
     "id": "hsk3-281",
@@ -15773,12 +16721,14 @@
       {
         "hanzi": "总",
         "pinyin": "zǒng",
-        "han_viet": "tổng"
+        "han_viet": "tổng",
+        "gloss": "tổng/luôn"
       },
       {
         "hanzi": "是",
         "pinyin": "shì",
-        "han_viet": "thị"
+        "han_viet": "thị",
+        "gloss": "là"
       }
     ],
     "example": {
@@ -15802,7 +16752,8 @@
       {
         "hanzi": "嘴",
         "pinyin": "zuǐ",
-        "han_viet": "chủy"
+        "han_viet": "chủy",
+        "gloss": "miệng"
       }
     ],
     "example": {
@@ -15826,12 +16777,14 @@
       {
         "hanzi": "最",
         "pinyin": "zuì",
-        "han_viet": "tối"
+        "han_viet": "tối",
+        "gloss": "nhất"
       },
       {
         "hanzi": "近",
         "pinyin": "jìn",
-        "han_viet": "cận"
+        "han_viet": "cận",
+        "gloss": "gần"
       }
     ],
     "example": {
@@ -15855,12 +16808,14 @@
       {
         "hanzi": "作",
         "pinyin": "zuò",
-        "han_viet": "tác"
+        "han_viet": "tác",
+        "gloss": "làm"
       },
       {
         "hanzi": "业",
         "pinyin": "yè",
-        "han_viet": "nghiệp"
+        "han_viet": "nghiệp",
+        "gloss": "nghiệp/việc"
       }
     ],
     "example": {
@@ -15884,12 +16839,14 @@
       {
         "hanzi": "作",
         "pinyin": "zuò",
-        "han_viet": "tác"
+        "han_viet": "tác",
+        "gloss": "làm"
       },
       {
         "hanzi": "用",
         "pinyin": "yòng",
-        "han_viet": "dụng"
+        "han_viet": "dụng",
+        "gloss": "dùng"
       }
     ],
     "example": {
@@ -15913,7 +16870,8 @@
       {
         "hanzi": "冬",
         "pinyin": "dōng",
-        "han_viet": "đông"
+        "han_viet": "đông",
+        "gloss": "mùa đông"
       }
     ],
     "example": {
@@ -15937,12 +16895,14 @@
       {
         "hanzi": "动",
         "pinyin": "dòng",
-        "han_viet": "động"
+        "han_viet": "động",
+        "gloss": "động"
       },
       {
         "hanzi": "物",
         "pinyin": "wù",
-        "han_viet": "vật"
+        "han_viet": "vật",
+        "gloss": "vật"
       }
     ],
     "example": {
@@ -15966,7 +16926,8 @@
       {
         "hanzi": "更",
         "pinyin": "gèng",
-        "han_viet": "canh"
+        "han_viet": "canh",
+        "gloss": "hơn"
       }
     ],
     "example": {
@@ -15990,7 +16951,8 @@
       {
         "hanzi": "难",
         "pinyin": "nán",
-        "han_viet": "nan"
+        "han_viet": "nan",
+        "gloss": "khó"
       }
     ],
     "example": {
@@ -16014,12 +16976,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "般",
         "pinyin": "bān",
-        "han_viet": "ban"
+        "han_viet": "ban",
+        "gloss": "loại/như"
       }
     ],
     "example": {
@@ -16043,12 +17007,14 @@
       {
         "hanzi": "一",
         "pinyin": "yī",
-        "han_viet": "nhất"
+        "han_viet": "nhất",
+        "gloss": "một (1)"
       },
       {
         "hanzi": "边",
         "pinyin": "biān",
-        "han_viet": "biên"
+        "han_viet": "biên",
+        "gloss": "bên/cạnh"
       }
     ],
     "example": {
@@ -16072,7 +17038,8 @@
       {
         "hanzi": "北",
         "pinyin": "běi",
-        "han_viet": "bắc"
+        "han_viet": "bắc",
+        "gloss": "bắc"
       }
     ],
     "example": {
